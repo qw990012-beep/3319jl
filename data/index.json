@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T20:30:54",
+ "version": "2026-12-14T13:41:32",
  "chapters": [
   {
    "order": 1,
@@ -7,39 +7,9 @@
    "title": "薪火品第一",
    "audio": "ch003.mp3",
    "manifest": "ch003.json",
-   "duration": 254.0,
-   "size": 297137,
-   "rev": "1a0ef6d882c4"
-  },
-  {
-   "order": 2,
-   "id": 6,
-   "title": "待時品第二",
-   "audio": "ch006.mp3",
-   "manifest": "ch006.json",
-   "duration": 88.52,
-   "size": 96844,
-   "rev": "53435ddb9da6"
-  },
-  {
-   "order": 3,
-   "id": 7,
-   "title": "開緣品第三",
-   "audio": "ch007.mp3",
-   "manifest": "ch007.json",
-   "duration": 100.91,
-   "size": 115912,
-   "rev": "24df34d4d63d"
-  },
-  {
-   "order": 87,
-   "id": 91,
-   "title": "無字品第八十七",
-   "audio": "ch091.mp3",
-   "manifest": "ch091.json",
-   "duration": 269.089,
-   "size": 305048,
-   "rev": "f5d05e207b30"
+   "duration": 350.533,
+   "size": 1674949,
+   "rev": "5b6a5b11212b"
   }
  ],
  "rareChars": {
