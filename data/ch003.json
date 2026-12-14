@@ -1,0 +1,630 @@
+{
+ "order": 1,
+ "id": 3,
+ "title": "薪火品第一",
+ "audio": "ch003.mp3",
+ "duration": 254.0,
+ "engine": "fake",
+ "voice": "fake",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "薪火品第一",
+     "speech": null,
+     "start": 0.0,
+     "end": 0.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如是十方如來，十方如去，做如如十方事，十方諸佛菩薩，摩訶薩，三界聖仙，願於白陽萬八，於一切有情盡登聖域佛土。",
+     "speech": "如是十方如來，十方如去，做如如十方事，十方諸佛菩薩，摩訶薩，三界聖仙，願於白陽萬八，於一切有情盡登聖域佛度。",
+     "start": 1.5,
+     "end": 11.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "登聖域佛土，即非聖域佛土，是名聖域佛土。",
+     "speech": "登聖域佛度，即非聖域佛度，是名聖域佛度。",
+     "start": 11.82,
+     "end": 15.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖本自然故無域，佛即如如亦非土，聖域佛土，一切清淨，無名無言，說佛非佛，言聖非聖，娑婆有情非情，是相非相，有言則差，出口則非，是名非名，藉以名相以顯相，故名聖域佛土。",
+     "speech": "聖本自然故無域，佛即如如亦非度，聖域佛度，一切清淨，無名無言，說佛非佛，言聖非聖，娑婆有情非情，是象非象，有言則差，出口則非，是名非名，藉以名相以顯象，故名聖域佛度。",
+     "start": 16.02,
+     "end": 30.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時甲子師於泰京，曼谷城中華南峯，為神人開緣，菩薩天人等，神一切，人一切。",
+     "speech": null,
+     "start": 31.56,
+     "end": 38.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一時機緣成熟與吾有緣，圓妙自薦，圓普台灣中部山湖人氏，妙一南屏林氏女。",
+     "speech": null,
+     "start": 38.64,
+     "end": 44.94
+    },
+    {
+     "text": "中元甲寅，運逢巽蠱，白陽二祖，孫祖母親召見，普携人參，叩拜孫祖。",
+     "speech": null,
+     "start": 45.19,
+     "end": 50.95
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：藥可治病否？",
+     "speech": null,
+     "start": 51.55,
+     "end": 53.17
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：不也。",
+     "speech": null,
+     "start": 53.77,
+     "end": 54.85
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：何也？",
+     "speech": null,
+     "start": 55.45,
+     "end": 56.53
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：藥乃助人康復體能，非藥之治也。",
+     "speech": null,
+     "start": 57.13,
+     "end": 60.37
+    },
+    {
+     "text": "若人康復無能，投藥無效。",
+     "speech": null,
+     "start": 60.62,
+     "end": 62.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：佛度人乎？",
+     "speech": null,
+     "start": 63.38,
+     "end": 64.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：不也。",
+     "speech": null,
+     "start": 65.42,
+     "end": 66.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：何之不能？",
+     "speech": null,
+     "start": 67.1,
+     "end": 68.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：若胎生，若卵生，若濕生，若化生，若有色，若無色，若有想，若無想，若非有想，若非無想，佛皆令入無餘涅槃而滅度之，如是滅度，無量無數無邊眾生，實無得滅度者，何以故？",
+     "speech": null,
+     "start": 69.14,
+     "end": 84.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾生自度，非佛所度，亦不可度，引復自然名謂度，若有所度，是著我相、人相、眾生相、壽者相。",
+     "speech": "眾生自度，非佛所度，亦不可度，引復自然名謂度，若有所度，是啄我相、人相、眾生相、壽者相。",
+     "start": 84.68,
+     "end": 92.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：汝名何稱？",
+     "speech": null,
+     "start": 93.2,
+     "end": 94.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：道尚不可名，名可名，非常名，是名非名。",
+     "speech": null,
+     "start": 95.24,
+     "end": 99.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：俗名何也？",
+     "speech": null,
+     "start": 99.8,
+     "end": 101.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：道本自然，聖俗隨緣，強名分別耳。",
+     "speech": null,
+     "start": 101.84,
+     "end": 105.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：陳某某是稱乎？",
+     "speech": null,
+     "start": 105.86,
+     "end": 107.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：乃凡俗識別而已耳。",
+     "speech": null,
+     "start": 108.26,
+     "end": 110.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：今從何方來？",
+     "speech": null,
+     "start": 111.02,
+     "end": 112.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：無所從來，無所從去。",
+     "speech": null,
+     "start": 113.24,
+     "end": 115.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：來者何為？",
+     "speech": null,
+     "start": 116.18,
+     "end": 117.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：十方來，十方去，該作十方事。",
+     "speech": null,
+     "start": 118.22,
+     "end": 121.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：何謂修道？",
+     "speech": null,
+     "start": 121.88,
+     "end": 123.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：道不必修，而心染故修，既言修，則去妄想，因有妄想心，故本然面目真良心不能實現。",
+     "speech": null,
+     "start": 123.92,
+     "end": 131.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：汝可以傳道，正法眼藏由汝護持，敕汝為白陽三祖，善自護持，遞傳將來，無令斷絕，法號圓普，天運甲子蠻貊開起。",
+     "speech": null,
+     "start": 132.08,
+     "end": 141.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "俗名暫隱，從後十載，處於道中，不得洩露，恐人害汝。",
+     "speech": null,
+     "start": 142.58,
+     "end": 147.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：可易為陳家平否？",
+     "speech": null,
+     "start": 147.68,
+     "end": 149.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：善哉！",
+     "speech": null,
+     "start": 150.26,
+     "end": 151.34
+    },
+    {
+     "text": "善哉！",
+     "speech": null,
+     "start": 151.59,
+     "end": 152.13
+    },
+    {
+     "text": "錦囊一封，交汝接承，不得違誤。",
+     "speech": null,
+     "start": 152.38,
+     "end": 155.08
+    },
+    {
+     "text": "囊文",
+     "speech": null,
+     "start": 155.33,
+     "end": 155.69
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "file": "20191126111906_37049.jpg",
+   "note": "第一品囊文原稿照片（直排詩）"
+  },
+  {
+   "type": "image",
+   "file": "20191013001735_75630.gif",
+   "note": "第一品「文下戳記」，戳記圖片"
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：可有師母否？",
+     "speech": null,
+     "start": 156.29,
+     "end": 157.91
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：然也，文下戳記是也。",
+     "speech": null,
+     "start": 158.51,
+     "end": 160.85
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：何方得知？",
+     "speech": null,
+     "start": 161.45,
+     "end": 162.89
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：時至即現。",
+     "speech": null,
+     "start": 163.49,
+     "end": 164.93
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "圓普南方赤精古佛分靈化身，十三祖時，已接南方火盤，謂五行火祖。",
+     "speech": null,
+     "start": 165.53,
+     "end": 171.11
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "火則心德，其色赤，其性剛，白羊應運，赤精分靈關聖，上元甲子執掌九五中天。",
+     "speech": null,
+     "start": 171.71,
+     "end": 178.19
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "在宋分靈濟公，民國分靈天然，執道十八。",
+     "speech": null,
+     "start": 178.79,
+     "end": 182.21
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "南華帝君，灶君，同是火德分靈，現今圓普，如是火德赤精之靈。",
+     "speech": null,
+     "start": 182.81,
+     "end": 188.03
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "火德初分神農，是名赤帝，無世不出，人天火部同為其道，知乎？",
+     "speech": null,
+     "start": 188.63,
+     "end": 193.85
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：明也。",
+     "speech": null,
+     "start": 194.45,
+     "end": 195.53
+    },
+    {
+     "text": "母親大人，尚有聖諭囑咐否？",
+     "speech": null,
+     "start": 195.78,
+     "end": 198.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：白陽萬八天盤，彌勒古佛執掌，萬八道盤坎離水火既濟，是故火德赤精，水德南海，同為萬八秋期普度收圓一大主持。",
+     "speech": null,
+     "start": 198.72,
+     "end": 208.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "十八道盤，八大金剛，二十八宿護法，十九道盤，白陽三祖，二十八宿，十星護法。",
+     "speech": "十八道盤，八大金剛，二十八秀護法，十九道盤，白陽三祖，二十八秀，十星護法。",
+     "start": 209.22,
+     "end": 215.88
+    },
+    {
+     "text": "天意既定，助道廣澤以為首，三界十方，諸天神聖，同助道盤，末後大事明白，同報[[IMG:20250126223235_83982.png]]情。",
+     "speech": "天意既定，助道廣澤以為首，三界十方，諸天神聖，同助道盤，末後大事明白，同報母情。",
+     "start": 216.13,
+     "end": 223.33
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：聖諭囑咐，普當遵命。",
+     "speech": null,
+     "start": 223.93,
+     "end": 226.27
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：聽吾偈曰：",
+     "speech": null,
+     "start": 226.87,
+     "end": 228.31
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如是我聞十方通　　一佛二佛千佛同",
+     "speech": null,
+     "start": 228.91,
+     "end": 231.79
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "迷人不識問菩薩　　佛法三千一句亡",
+     "speech": null,
+     "start": 232.39,
+     "end": 235.27
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普！",
+     "speech": null,
+     "start": 235.87,
+     "end": 236.23
+    },
+    {
+     "text": "其義云何？",
+     "speech": null,
+     "start": 236.48,
+     "end": 237.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：此三教共通頓法法門，子曰：一言以蔽之，曰：思無邪。",
+     "speech": null,
+     "start": 237.98,
+     "end": 243.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：既明聖意，去也休也，禪宗一指禪，十年之後由汝大行，蠻貊開起，不得有誤。",
+     "speech": null,
+     "start": 243.62,
+     "end": 250.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普曰：拜謝恩命，辭叩而別。",
+     "speech": null,
+     "start": 251.06,
+     "end": 253.4
+    }
+   ]
+  }
+ ]
+}
