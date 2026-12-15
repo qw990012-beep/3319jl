@@ -1,0 +1,7 @@
+tools/audio*/
+tools/pron_test/
+tools/raw_html/
+*_out.txt
+*.wav
+__pycache__/
+*.pyc
