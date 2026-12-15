@@ -1,0 +1,456 @@
+{
+ "order": 79,
+ "id": 83,
+ "title": "頓悟品第七十九",
+ "audio": "ch083.mp3",
+ "duration": 306.898,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "頓悟品第七十九",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.532
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "夫古聖人全天，窮之陰陽，流化至命，溯而無盡，明其體達其用而臻於斯文也。",
+     "speech": null,
+     "start": 3.132,
+     "end": 11.824
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今之以訛傳訛，若履深淵，誘躍深淵，為邪言正，處暗說光，餓鬼傳道。",
+     "speech": null,
+     "start": 12.424,
+     "end": 20.284
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "損不足而益有餘者道之賊，修身齊家治國平天下如是。",
+     "speech": null,
+     "start": 20.884,
+     "end": 27.056
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人所見，凡夫所見有異，若眸子不見物非無物，迷人不見佛亦非無佛耳！",
+     "speech": null,
+     "start": 27.656,
+     "end": 35.713
+    },
+    {
+     "text": "故聖人流化使命，作輟以常，遊息以時，若是而已矣！",
+     "speech": null,
+     "start": 35.963,
+     "end": 41.997
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "深思聖人所則者天，流化於世而無為，若天地自然生化，名之為誠。",
+     "speech": "深思聖人所則者天，流化於世而無惟，若天地自然生化，名之為誠。",
+     "start": 42.597,
+     "end": 50.251
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修子志道，若天生物不舉，地育物無住，成道無言，道亦無可修。",
+     "speech": null,
+     "start": 50.851,
+     "end": 57.964
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "著相修道，成敗相隨，修道道亡，進德德失，若解經經亡如是也。",
+     "speech": "啄相修道，成敗相隨，修道道亡，進德德失，若解經經亡如是也。",
+     "start": 58.564,
+     "end": 65.876
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時諸子侍側，奉茗果品以洗塵，拭巾解垢，菩薩欲窮法要，以何為要？",
+     "speech": null,
+     "start": 66.476,
+     "end": 74.276
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師母：叉以水果敬師。",
+     "speech": null,
+     "start": 74.876,
+     "end": 77.732
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師：不語，臂膊運以，狀似小兒。",
+     "speech": null,
+     "start": 78.332,
+     "end": 82.627
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師母：開懷微笑，眾見大笑。",
+     "speech": null,
+     "start": 83.227,
+     "end": 86.847
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：迷人不識問菩薩，佛法三千一句亡。",
+     "speech": null,
+     "start": 87.447,
+     "end": 92.373
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：動靜不待造作，嬰兒亦如是，我聞乎？",
+     "speech": "母曰：動靜不代造作，嬰兒亦如是，我聞乎？",
+     "start": 92.973,
+     "end": 97.999
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白雪曰：祖師臂運若孩，昔釋尊拈花，頭陀頓悟，破顏微笑，如是否？",
+     "speech": null,
+     "start": 98.599,
+     "end": 106.527
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 107.127,
+     "end": 109.076
+    },
+    {
+     "text": "迷者五車不盡，悟者不言則窮，白雪！",
+     "speech": null,
+     "start": 109.326,
+     "end": 113.598
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪曰：是！",
+     "speech": null,
+     "start": 114.198,
+     "end": 115.99
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：是者誰？",
+     "speech": null,
+     "start": 116.59,
+     "end": 118.788
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白雪：不答！",
+     "speech": null,
+     "start": 119.388,
+     "end": 121.354
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：白雪悟了，但願證悟。",
+     "speech": null,
+     "start": 121.954,
+     "end": 125.506
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修文曰：請益禪機，乞祖開示。",
+     "speech": null,
+     "start": 126.106,
+     "end": 129.931
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：明滅未盡，禪則有機。",
+     "speech": null,
+     "start": 130.531,
+     "end": 134.055
+    },
+    {
+     "text": "眾生多障，為學生障，輪轉六道，不得其門而入，譬如水盛漏桶，欲求其滿，終不可得。",
+     "speech": null,
+     "start": 134.305,
+     "end": 143.848
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "理氣象流行不滯，是名全天。",
+     "speech": null,
+     "start": 144.448,
+     "end": 148.06
+    },
+    {
+     "text": "清淨不起，無有虛妄煩惱，滅却有為道德，一念不生，動遏隨順，無有禪機法門。",
+     "speech": null,
+     "start": 148.31,
+     "end": 157.038
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文曰：聞祖師法音，悟佛隨心成，業力隨心造，念念生滅，為修道生滅障。",
+     "speech": null,
+     "start": 157.638,
+     "end": 165.856
+    },
+    {
+     "text": "昔修水道，其流不暢，其中有塞，人心有礙，色塵居中，佛不可見。",
+     "speech": null,
+     "start": 166.106,
+     "end": 173.727
+    },
+    {
+     "text": "理氣象一貫流行，修道順隨，則天流行，窮以人生，其初云何？",
+     "speech": null,
+     "start": 173.977,
+     "end": 181.173
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：知人知天，知天知道。",
+     "speech": null,
+     "start": 181.773,
+     "end": 185.268
+    },
+    {
+     "text": "人之初秉陰陽而五行，氣衛榮血，五臟秉五行各有所司，心竅於腦司神，肝於目而司視，肺司氣於軀，脾納穀而司消化，腎於耳而司聽，各具所司。",
+     "speech": null,
+     "start": 185.518,
+     "end": 201.511
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人之初生，性本於天，物以為性，氣而化象，蘊育石穴，萬八為人；地心藏火，地殼高溫漸冷，日月照射，雨露滋潤，五行氣包混蘊，萬物叢生而後人生人。",
+     "speech": null,
+     "start": 202.111,
+     "end": 218.533
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文曰：遠之於逝，近之於眸，上下察無不悟。",
+     "speech": null,
+     "start": 219.133,
+     "end": 224.3
+    },
+    {
+     "text": "舍利子未審云何？",
+     "speech": null,
+     "start": 224.55,
+     "end": 227.034
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：修道持戒，心動下行而象，荼毘佛身，珠狀之物，亦云佛身骨肉髮膚之貴言。",
+     "speech": null,
+     "start": 227.634,
+     "end": 237.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "志道貴色若空，貴空若色；今之學者，以精氣下行所化物象，奉為佛寶，善賈以沽，非道流行，巧偽為道耳！",
+     "speech": null,
+     "start": 237.6,
+     "end": 249.358
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一念謬，萬念空，作禍遊善，功德林著火，錯綜失序。",
+     "speech": null,
+     "start": 249.958,
+     "end": 256.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文曰：胎教云何？",
+     "speech": null,
+     "start": 256.62,
+     "end": 259.135
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：昔芬淑一曲宿憂鬱，理氣相續，氣形相續也。",
+     "speech": null,
+     "start": 259.735,
+     "end": 265.641
+    },
+    {
+     "text": "夫胎教有若五行相生，母悅而子無憂，顛倒根塵相續，妄見不清，纏縛心煩，發明虛空，根塵不染，故有胎教。",
+     "speech": null,
+     "start": 265.891,
+     "end": 277.89
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文曰：聖人教化，不可不知，斷根而樹倒，斷惑而生智慧，生死障滅則超生了死。",
+     "speech": "文曰：聖人教化，不可不知，斷根而樹倒，斷惑而生智慧，生死障滅則超生暸死。",
+     "start": 278.49,
+     "end": 287.643
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾生妄想，故佛不見。",
+     "speech": null,
+     "start": 288.243,
+     "end": 291.147
+    },
+    {
+     "text": "無光自有暗處，無慧便成愚痴，聲由音成，高從下起，前由後現，無雲萬里天，無執全體現。",
+     "speech": null,
+     "start": 291.397,
+     "end": 301.555
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾聞已，有悟有不悟，作禮而退。",
+     "speech": null,
+     "start": 302.155,
+     "end": 306.298
+    }
+   ]
+  }
+ ]
+}

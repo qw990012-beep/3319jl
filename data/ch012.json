@@ -1,0 +1,424 @@
+{
+ "order": 8,
+ "id": 12,
+ "title": "談心品第八",
+ "audio": "ch012.mp3",
+ "duration": 206.821,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "談心品第八",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.036
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是日祖遊普門寺，遇僧俗多人，談論性理，有仁得者，其是泰皇御敕封高僧，御敕教授師阿闍黎，與受戒阿闍黎，御封拍阿莊真達摩康那提，迦羅毘沙門吉作，僧務會副主席，為當地甚有造就高僧。",
+     "speech": null,
+     "start": 2.636,
+     "end": 23.491
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "論畢續與祖闊談多時，談及性心題要，所謂不識本心學法無益，仁得知之，以為在家維摩相稱敬，問及何宗？",
+     "speech": null,
+     "start": 24.091,
+     "end": 35.961
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：宗則無宗，惟會佛心來遲。",
+     "speech": null,
+     "start": 36.561,
+     "end": 40.712
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "僧曰：該是禪宗否？",
+     "speech": null,
+     "start": 41.312,
+     "end": 44.066
+    },
+    {
+     "text": "臨濟否？",
+     "speech": null,
+     "start": 44.316,
+     "end": 45.751
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：說禪非禪，非禪亦非，佛動靜自如，沒有造作，直心流露名為禪，佛本無宗，三昧本非造作，何有禪與臨濟！",
+     "speech": null,
+     "start": 46.351,
+     "end": 58.843
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "僧曰：如何是西來意？",
+     "speech": null,
+     "start": 59.443,
+     "end": 62.331
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：問者是誰？",
+     "speech": null,
+     "start": 62.931,
+     "end": 65.322
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "僧曰：西來本無意，不生不死，不增不減，不色不空，何來之意？",
+     "speech": null,
+     "start": 65.922,
+     "end": 73.131
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：無意誰來作答？",
+     "speech": null,
+     "start": 73.731,
+     "end": 76.524
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "僧曰：其意云何？",
+     "speech": null,
+     "start": 77.124,
+     "end": 79.631
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：汝說甚麼？",
+     "speech": null,
+     "start": 80.231,
+     "end": 82.489
+    },
+    {
+     "text": "汝說甚麼？",
+     "speech": null,
+     "start": 82.739,
+     "end": 84.315
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "偈曰：",
+     "speech": null,
+     "start": 84.915,
+     "end": 86.197
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "空中一飛蚊　 飛來又飛去",
+     "speech": null,
+     "start": 86.797,
+     "end": 89.859
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不昧本來人　請汝高著眼",
+     "speech": null,
+     "start": 90.459,
+     "end": 93.421
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "僧曰：晤！",
+     "speech": null,
+     "start": 94.021,
+     "end": 95.753
+    },
+    {
+     "text": "晤！",
+     "speech": null,
+     "start": 96.003,
+     "end": 97.003
+    },
+    {
+     "text": "令寺內沙彌奉茗。",
+     "speech": null,
+     "start": 97.253,
+     "end": 99.652
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖嘗曰：韻味香醇，令人垂涎，何也？",
+     "speech": null,
+     "start": 100.252,
+     "end": 104.679
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "僧曰：武夷耳！",
+     "speech": null,
+     "start": 105.279,
+     "end": 107.416
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：悟！",
+     "speech": null,
+     "start": 108.016,
+     "end": 109.681
+    },
+    {
+     "text": "悟！",
+     "speech": null,
+     "start": 109.931,
+     "end": 110.931
+    },
+    {
+     "text": "人莫不飲食也，鮮能知味焉，聞其味者誰？",
+     "speech": null,
+     "start": 111.181,
+     "end": 116.059
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "僧曰：性可名言否？",
+     "speech": null,
+     "start": 116.659,
+     "end": 119.334
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：湄南河水可吞否？",
+     "speech": null,
+     "start": 119.934,
+     "end": 123.004
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "僧曰：可吞而不了。",
+     "speech": null,
+     "start": 123.604,
+     "end": 126.191
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：可言而不及，一口能了湄南水，一言可破性名言，欲悟性是啥！",
+     "speech": null,
+     "start": 126.791,
+     "end": 134.223
+    },
+    {
+     "text": "扇扇扇子，喝喝茶。",
+     "speech": null,
+     "start": 134.473,
+     "end": 137.247
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "僧曰：阿彌陀佛！",
+     "speech": null,
+     "start": 137.847,
+     "end": 140.333
+    },
+    {
+     "text": "阿彌陀佛！",
+     "speech": null,
+     "start": 140.583,
+     "end": 142.363
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：阿彌陀佛，淨土信仰也，義譯無量壽，則無有生滅者，佛曰：從西方過十萬億佛土，其土有佛，號阿彌陀佛。",
+     "speech": "祖曰：阿彌陀佛，淨度信仰也，義譯無量壽，則無有生滅者，佛曰：從西方過十萬億佛度，其土有佛，號阿彌陀佛。",
+     "start": 142.963,
+     "end": 155.294
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "華語謂無量壽佛住於十萬億佛土之上，何以計之，十則十字，統之四端兼乎萬善，經緯交叉真理出矣。",
+     "speech": "華語謂無量壽佛住於十萬億佛度之上，何以計之，十則十字，統之四端兼乎萬善，經緯交叉真理出矣。",
+     "start": 155.894,
+     "end": 166.827
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "悟之十，行之十，十方如來，十方如去，性心通矣。",
+     "speech": null,
+     "start": 167.427,
+     "end": 173.474
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "阿彌陀佛在天謂理，其壽無量，非理不能；賦人曰性，其壽無量，非性不能。",
+     "speech": null,
+     "start": 174.074,
+     "end": 182.417
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人人具足，人人平等，天之道也，普濟三天，莫非人人阿彌陀佛。",
+     "speech": null,
+     "start": 183.017,
+     "end": 190.165
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "阿彌陀佛今現說法，在十字路口為眾說法，良心現矣！",
+     "speech": null,
+     "start": 190.765,
+     "end": 196.865
+    },
+    {
+     "text": "善哉！",
+     "speech": null,
+     "start": 197.115,
+     "end": 198.432
+    },
+    {
+     "text": "善哉！",
+     "speech": null,
+     "start": 198.682,
+     "end": 199.999
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "僧曰：阿彌陀佛！",
+     "speech": null,
+     "start": 200.599,
+     "end": 203.086
+    },
+    {
+     "text": "善哉！",
+     "speech": null,
+     "start": 203.336,
+     "end": 204.653
+    },
+    {
+     "text": "善哉！",
+     "speech": null,
+     "start": 204.903,
+     "end": 206.221
+    }
+   ]
+  }
+ ]
+}

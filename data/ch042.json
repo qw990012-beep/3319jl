@@ -1,0 +1,206 @@
+{
+ "order": 38,
+ "id": 42,
+ "title": "泰南遊品第三十八",
+ "audio": "ch042.mp3",
+ "duration": 140.026,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "泰南遊品第三十八",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.673
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天運乎日月星辰，孰為司機，常乎！",
+     "speech": null,
+     "start": 3.273,
+     "end": 7.572
+    },
+    {
+     "text": "或孰為閒而拂乎！",
+     "speech": null,
+     "start": 7.822,
+     "end": 10.273
+    },
+    {
+     "text": "其機象也有兆，故聖人百世可知也。",
+     "speech": null,
+     "start": 10.523,
+     "end": 14.775
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "其運也常而不律，雖不律而不違也。",
+     "speech": null,
+     "start": 15.375,
+     "end": 19.473
+    },
+    {
+     "text": "自性亦若是，不戒而不犯，常也不約而同，不勉而中，樞機天然。",
+     "speech": null,
+     "start": 19.723,
+     "end": 26.975
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是人則天之常，應以時，應以運，若是天行，不時不勤，不時不遏，不時不食，遊也有方，起止如是，天之行也。",
+     "speech": null,
+     "start": 27.575,
+     "end": 39.406
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三陽開泰，傳燈鼎泰，泰畿逢鴻泰，三三也。",
+     "speech": null,
+     "start": 40.006,
+     "end": 45.269
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖宗梵剎，建作夫婦，稛載營利，犒勞僕夫，旌使泰南遊，屢乞三祖參與，祖辭之梵剎木鐸未振，修子徘迴梵牆外望，燃眉之急，南遊無心。",
+     "speech": null,
+     "start": 45.869,
+     "end": 60.928
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "建作夫婦因慰祖心，發奮圖強，是日度眾，點道六十有八，數迎玄機，九宮六八為足。",
+     "speech": null,
+     "start": 61.528,
+     "end": 71.003
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天象與！",
+     "speech": null,
+     "start": 71.603,
+     "end": 73.772
+    },
+    {
+     "text": "天象與！",
+     "speech": null,
+     "start": 74.022,
+     "end": 75.513
+    },
+    {
+     "text": "吾道可行，可以南遊矣！",
+     "speech": null,
+     "start": 75.763,
+     "end": 78.765
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "千里訪師記、天時曉鐘出，南遊開道，修子陸續接線，道長樹仁、聖宗堂主，雖廢時忘寢數天，不亦樂乎！",
+     "speech": "千里訪師記、天時曉鐘出，南遊開道，修子陸續接線，道掌樹仁、聖宗堂主，雖廢時忘寢數天，不亦樂乎！",
+     "start": 79.365,
+     "end": 91.15
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：時也運也，氣數所趕，人力不可當也，若悟玄機，可以明矣！",
+     "speech": null,
+     "start": 91.75,
+     "end": 98.854
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：假日南遊，乘客三三，春風得意，同舟共濟，乘風破浪，同登南海天堂與普吉。",
+     "speech": null,
+     "start": 99.454,
+     "end": 108.895
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：南海普吉，百姓純樸，無憂無慮，乃吾家鄉。",
+     "speech": null,
+     "start": 109.495,
+     "end": 115.339
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：若登普吉，可見太陽下山。",
+     "speech": null,
+     "start": 115.939,
+     "end": 120.037
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "樹仁有悟，興也三三，同歌小小羊兒要回家。",
+     "speech": null,
+     "start": 120.637,
+     "end": 125.953
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "歸途登上最後一班船，佛心聚餐，快樂旅遊，全賴司機駕駛辛勞，成功背後不知流下多少汗珠，人生旅途豈非如是乎！",
+     "speech": null,
+     "start": 126.553,
+     "end": 139.426
+    }
+   ]
+  }
+ ]
+}

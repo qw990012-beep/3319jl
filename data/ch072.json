@@ -1,0 +1,567 @@
+{
+ "order": 68,
+ "id": 72,
+ "title": "取捨自然品第六十八",
+ "audio": "ch072.mp3",
+ "duration": 314.814,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "取捨自然品第六十八",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.884
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昔孟母為子三遷，五龍法會三遷，勞動帶班聖子，皆為法會不可有所破壞，二遷於清邁飯店，臨時佛堂，班員心情嚴肅，會場幽雅，悟者處處無非道場。",
+     "speech": null,
+     "start": 3.484,
+     "end": 19.521
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "裊裊香煙，聖樂之聲，溫養修子，感若天和，師徒興也！",
+     "speech": null,
+     "start": 20.121,
+     "end": 26.498
+    },
+    {
+     "text": "共勉一詩曰：",
+     "speech": null,
+     "start": 26.748,
+     "end": 28.734
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "急流石敢當      法味大家嘗",
+     "speech": null,
+     "start": 29.334,
+     "end": 32.532
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎泰真修子      疾風驗志昂",
+     "speech": null,
+     "start": 33.132,
+     "end": 36.327
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：昔孟子云：為指不若人者，不遠秦楚之路。",
+     "speech": null,
+     "start": 36.927,
+     "end": 42.389
+    },
+    {
+     "text": "今諸子臺泰之路，未審何為？",
+     "speech": null,
+     "start": 42.639,
+     "end": 46.226
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：為尋放失之觀音佛母也。",
+     "speech": null,
+     "start": 46.826,
+     "end": 50.603
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：不失本心，無佛亦無有眾生，臺泰之路莫非為觀音堂主人不在位乎！",
+     "speech": null,
+     "start": 51.203,
+     "end": 59.334
+    },
+    {
+     "text": "爾為己乎？",
+     "speech": null,
+     "start": 59.584,
+     "end": 61.251
+    },
+    {
+     "text": "為人乎？",
+     "speech": null,
+     "start": 61.501,
+     "end": 62.919
+    },
+    {
+     "text": "盈君！",
+     "speech": null,
+     "start": 63.169,
+     "end": 64.418
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "君曰：有無量眾生，所以有為己亦有為人，此路為眾生而來。",
+     "speech": null,
+     "start": 65.018,
+     "end": 71.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：陳恆志為法會錄影，錄影機電池耗盡之時，未審如何？",
+     "speech": null,
+     "start": 72.12,
+     "end": 78.843
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "志曰：更新之。",
+     "speech": null,
+     "start": 79.443,
+     "end": 81.626
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：還有乎？",
+     "speech": null,
+     "start": 82.226,
+     "end": 84.328
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：充電。",
+     "speech": null,
+     "start": 84.928,
+     "end": 86.884
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：可也，未若直入電源，惟莫錯出入為要。",
+     "speech": null,
+     "start": 87.484,
+     "end": 92.839
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：不入祖師室，何攝祖師心，非攝祖師心，何能為人？",
+     "speech": null,
+     "start": 93.439,
+     "end": 100.085
+    },
+    {
+     "text": "何能為己？",
+     "speech": null,
+     "start": 100.335,
+     "end": 101.987
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛為眾生出現，諸子不為己來，恆志為法會錄影亦若是乎！",
+     "speech": null,
+     "start": 102.587,
+     "end": 109.129
+    },
+    {
+     "text": "修道成己，行道成人。",
+     "speech": null,
+     "start": 109.379,
+     "end": 112.341
+    },
+    {
+     "text": "陳火容！",
+     "speech": null,
+     "start": 112.591,
+     "end": 114.114
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 114.364,
+     "end": 115.991
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "容曰：成己成人皆為全眾生，心不塞者直覺直行，自然出納，雖成人即成己。",
+     "speech": null,
+     "start": 116.591,
+     "end": 125.245
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：兩者莫執也，為成己或為成人，非吾人本覺，妄心出現，即入輪盤旋轉。",
+     "speech": null,
+     "start": 125.845,
+     "end": 134.465
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：佛為眾生出現，眾生為成佛修辦，其意云何？",
+     "speech": null,
+     "start": 135.065,
+     "end": 141.133
+    },
+    {
+     "text": "余澤昌！",
+     "speech": null,
+     "start": 141.383,
+     "end": 142.926
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昌曰：佛為眾生出現乃本覺流行，眾生為成佛修辦即妄心動念。",
+     "speech": null,
+     "start": 143.526,
+     "end": 150.79
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：修辦不為己，何用？",
+     "speech": null,
+     "start": 151.39,
+     "end": 154.634
+    },
+    {
+     "text": "蕭盈元！",
+     "speech": null,
+     "start": 154.884,
+     "end": 156.435
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "元曰：人秉天命之性，本自具足覺性，天理出納，得不得，不得得也。",
+     "speech": null,
+     "start": 157.035,
+     "end": 164.621
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：今師徒暢心，未審諸子感應乎？",
+     "speech": null,
+     "start": 165.221,
+     "end": 169.734
+    },
+    {
+     "text": "賴光明！",
+     "speech": null,
+     "start": 169.984,
+     "end": 171.508
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明曰：黃欵道師患高血壓症，多年未癒，與吾同行開荒泰北清萊，在老象塘崇明觀音堂，是日祖師蒞臨，慈悲關懷，問及近況如何？",
+     "speech": null,
+     "start": 172.108,
+     "end": 186.287
+    },
+    {
+     "text": "黃欵道師曰：近來血壓偏高十多，而光明道師偏低十多。",
+     "speech": null,
+     "start": 186.537,
+     "end": 193.029
+    },
+    {
+     "text": "祖師開金言：既一高一低，不如平均罷了！",
+     "speech": null,
+     "start": 193.279,
+     "end": 198.094
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二天量之，果然平均了，不可思議之妙，道真理真天命真之證也。",
+     "speech": null,
+     "start": 198.694,
+     "end": 206.247
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：非師之所能，誠之感應也。",
+     "speech": null,
+     "start": 206.847,
+     "end": 210.837
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：雖有感應不可執，取捨應自然。",
+     "speech": null,
+     "start": 211.437,
+     "end": 215.824
+    },
+    {
+     "text": "執心外之法不能了，所以却心外之法，執心內之法不能了，所以却心內之法，無非法縛。",
+     "speech": null,
+     "start": 216.074,
+     "end": 225.186
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "知解修子為求超生，以理縛理，即障於理，超生不得耳！",
+     "speech": null,
+     "start": 225.786,
+     "end": 232.01
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "取不了，捨不了，覺迷亦不了，入其相者非常，靜觀隨緣，若青山綠水，無有造作者，何處不現那個，其誰也？",
+     "speech": "取不了，捨不了，覺迷亦不了，入其象者非常，靜觀隨緣，若青山綠水，無有造作者，何處不現那個，其誰也？",
+     "start": 232.61,
+     "end": 244.181
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：門外白色雛雞，相者誰也？",
+     "speech": null,
+     "start": 244.781,
+     "end": 248.764
+    },
+    {
+     "text": "盈君！",
+     "speech": null,
+     "start": 249.014,
+     "end": 250.263
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "君曰：我所說者人所說也。",
+     "speech": null,
+     "start": 250.863,
+     "end": 254.147
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時張錫村即從座起，拍掌一聲，不語。",
+     "speech": null,
+     "start": 254.747,
+     "end": 259.404
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：莫非有所悟乎？",
+     "speech": null,
+     "start": 260.004,
+     "end": 262.789
+    },
+    {
+     "text": "是耶非耶！",
+     "speech": null,
+     "start": 263.039,
+     "end": 264.779
+    },
+    {
+     "text": "境悟不同，涵意雖殊，無非那個。",
+     "speech": null,
+     "start": 265.029,
+     "end": 268.971
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "靖心、淨蓮市場買菜，母令選豌，擇捏上品。",
+     "speech": null,
+     "start": 269.571,
+     "end": 274.791
+    },
+    {
+     "text": "祖曰：己所不欲勿施於人，劣者沽與誰？",
+     "speech": null,
+     "start": 275.041,
+     "end": 279.577
+    },
+    {
+     "text": "諸子！",
+     "speech": null,
+     "start": 279.827,
+     "end": 281.041
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 281.291,
+     "end": 282.917
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：因見解不同，捏選豌豆，有若考拔聖賢；不分優劣，若普度群生，是法平等，無有高下，不分貴賤。",
+     "speech": null,
+     "start": 283.517,
+     "end": 294.867
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 295.467,
+     "end": 297.416
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 297.666,
+     "end": 298.943
+    },
+    {
+     "text": "考拔聖賢，有若選豌，擇捏上品，棄其質劣也。",
+     "speech": null,
+     "start": 299.193,
+     "end": 304.755
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普濟群生，是法平等，無有高下，不分貴賤。",
+     "speech": null,
+     "start": 305.355,
+     "end": 310.63
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：擇善而固執者也。",
+     "speech": null,
+     "start": 311.23,
+     "end": 314.214
+    }
+   ]
+  }
+ ]
+}

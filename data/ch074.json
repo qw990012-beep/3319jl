@@ -1,0 +1,483 @@
+{
+ "order": 70,
+ "id": 74,
+ "title": "五化品第七十",
+ "audio": "ch074.mp3",
+ "duration": 348.913,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五化品第七十",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.177
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天地生成，氣化萬物，繁衍不息，盡從五化。",
+     "speech": null,
+     "start": 2.777,
+     "end": 8.668
+    },
+    {
+     "text": "人事窮通，達用全生，不談修道，直入其中，動靜乃真。",
+     "speech": null,
+     "start": 8.918,
+     "end": 15.443
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五化體用，聖人謂易，其常不易，其易有常，天道乃真。",
+     "speech": null,
+     "start": 16.043,
+     "end": 22.332
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "包羲氏觀天地之序，測日月星辰之度，推萬彙生生之則，取河圖之象，述萬象之源，畫先天八卦，通五化至誠之神，盡從其體。",
+     "speech": null,
+     "start": 22.932,
+     "end": 36.658
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "神農黃帝，會而紹闡其體，唐虞演習，連山歸藏，莫非令人全生。",
+     "speech": null,
+     "start": 37.258,
+     "end": 44.777
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文王囚於羑里，取洛之象，悟坎離代坤乾之用，九宮八卦成，復加纂序，繫辭，乾坤之易也。",
+     "speech": null,
+     "start": 45.377,
+     "end": 55.281
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "周公紹陳其義，孔子集諸聖之大成以作傳，易道大備，莫非五化之理備矣！",
+     "speech": null,
+     "start": 55.881,
+     "end": 63.993
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今闡五化，諸子若能明天人道德之固有，符以三才之一，則無忝所生。",
+     "speech": null,
+     "start": 64.593,
+     "end": 72.345
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五者二也，天地氣化之體也。",
+     "speech": null,
+     "start": 72.945,
+     "end": 76.379
+    },
+    {
+     "text": "聖人點畫，若河圖之象，其五則二，其二則五，陽陰奇偶也。",
+     "speech": null,
+     "start": 76.629,
+     "end": 83.413
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天數五，地數五，天一地二，天三地四，天五地六，天七地八，天九地十也。",
+     "speech": "天數五，第數五，天一地二，天三第四，天五第六，天七地八，天九第十也。",
+     "start": 84.013,
+     "end": 92.205
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一二三四五為生，六七八九十為成，故天一生水地六成之。",
+     "speech": null,
+     "start": 92.805,
+     "end": 99.317
+    },
+    {
+     "text": "地二生火，天七成之。",
+     "speech": null,
+     "start": 99.567,
+     "end": 102.561
+    },
+    {
+     "text": "天三生木，地八成之。",
+     "speech": null,
+     "start": 102.811,
+     "end": 105.736
+    },
+    {
+     "text": "地四生金，天九成之。",
+     "speech": null,
+     "start": 105.986,
+     "end": 109.068
+    },
+    {
+     "text": "天五生土，地十成之。",
+     "speech": null,
+     "start": 109.318,
+     "end": 112.255
+    },
+    {
+     "text": "此鬼神之抱負也。",
+     "speech": null,
+     "start": 112.505,
+     "end": 114.911
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "河圖點象，一六共宗為水居北，二七同道為火居南，三八為朋為木居東與東南，四九為友為金居西與西北，五十相守為土居中，顯於東北西南。",
+     "speech": null,
+     "start": 115.511,
+     "end": 130.721
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天一三五七九，地二四六八十，天二十有五，地三十，天地生成，萬物繁衍，盡在其化。",
+     "speech": null,
+     "start": 131.321,
+     "end": 140.951
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "其體無形，其理無名，一而十也。",
+     "speech": null,
+     "start": 141.551,
+     "end": 145.416
+    },
+    {
+     "text": "凡五十有五，聖人為萬有生滅之代數也。",
+     "speech": null,
+     "start": 145.666,
+     "end": 150.279
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天一地六合而水成，五行如是，土立其中，四方歸之，五十在中，知其天命者四方數全也。",
+     "speech": null,
+     "start": 150.879,
+     "end": 160.871
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一三五七九，二四六八十，聖人以奇用九，以偶用六，河圖終始也。",
+     "speech": null,
+     "start": 161.471,
+     "end": 168.982
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "陽極陰生，陰極陽生，必返之道，故陽始一而終九，返則始四而終六。",
+     "speech": null,
+     "start": 169.582,
+     "end": 177.16
+    },
+    {
+     "text": "乾九坤六取之以為用。",
+     "speech": null,
+     "start": 177.41,
+     "end": 180.307
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "玄黃未判，氣數已備，其信無相，萬物生成，賴其周流，聖人全民，則之以理，一言以蔽之，曰：陰陽五行。",
+     "speech": null,
+     "start": 180.907,
+     "end": 192.468
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "象之體以河，氣化於用以洛，載九履一，左三右七，二四為肩，六八為足。",
+     "speech": null,
+     "start": 193.068,
+     "end": 201.306
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "其體常而不變，其用變而有常，體用之名雖異，其本同源。",
+     "speech": null,
+     "start": 201.906,
+     "end": 208.664
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "叁天兩地，奇偶也，故奇以叁相乘，得之震離兌坎，偶以兩相乘，得之巽艮乾坤，陽順陰逆，變而有常。",
+     "speech": null,
+     "start": 209.264,
+     "end": 220.748
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人則之大體於河，變化之用於洛，河列五方，洛列九位，明天地之大體，知變化之有常，聖人則之，則之聖人。",
+     "speech": null,
+     "start": 221.348,
+     "end": 233.287
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一白水，二黑土，三碧木，四綠木，五黃土，六白金，七赤金，八白土，九紫火，氣數流行，興衰見之，今七赤兌金當令。",
+     "speech": null,
+     "start": 233.887,
+     "end": 247.03
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地運行，五行周流，生剋制化，萬物生息以此，二十八宿之度，奇偶倚之則生，剋而則殺，萬彙生息之數，盡在其中。",
+     "speech": "天地運行，五行周流，生剋制化，萬物生息以此，二十八秀之度，奇偶倚之則生，剋而則殺，萬彙生息之數，盡在其中。",
+     "start": 247.63,
+     "end": 260.678
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東方蒼龍，北方玄武，西方白虎，南方朱雀，其度三百六十，感召應天地陰陽之剛柔，運行不已，施布萬物也。",
+     "speech": null,
+     "start": 261.278,
+     "end": 273.179
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "丹天之氣，經牛女癸度而至西北戊分，故化火。",
+     "speech": null,
+     "start": 273.779,
+     "end": 279.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "黅天之氣，經心尾甲度而至東南己分，故化土。",
+     "speech": null,
+     "start": 279.8,
+     "end": 285.233
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "蒼天之氣，經危室壬度而至南方丁分，故化木。",
+     "speech": null,
+     "start": 285.833,
+     "end": 291.234
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "素天之氣，經亢氐乙度而至西方庚分，故化金。",
+     "speech": null,
+     "start": 291.834,
+     "end": 297.31
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "玄天之氣，經張翼丙度而至西方辛分，故化水。",
+     "speech": null,
+     "start": 297.91,
+     "end": 303.464
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "陰陽二氣走動，經二十八宿度而五化五行，周流萬物。",
+     "speech": "陰陽二氣走動，經二十八秀度而五化五行，周流萬物。",
+     "start": 304.064,
+     "end": 310.058
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "木則四方放射，剋土生火。",
+     "speech": null,
+     "start": 310.658,
+     "end": 314.102
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "火則炎上，剋金生土。",
+     "speech": null,
+     "start": 314.702,
+     "end": 317.745
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "土則左右穿梭，剋水生金。",
+     "speech": null,
+     "start": 318.345,
+     "end": 321.958
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "金則向中凝聚，剋木生水。",
+     "speech": null,
+     "start": 322.558,
+     "end": 326.103
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "水則向下滲透，剋火生木。",
+     "speech": null,
+     "start": 326.703,
+     "end": 330.228
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盈虧之道，二五鬼神，周流有七，剛柔相等，妙盡旋機。",
+     "speech": null,
+     "start": 330.828,
+     "end": 337.149
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "法會圓滿，大眾感恩，齊發大願，則天地五化之周流，剛柔施布娑婆，推行八覺，期世界大同。",
+     "speech": null,
+     "start": 337.749,
+     "end": 348.313
+    }
+   ]
+  }
+ ]
+}

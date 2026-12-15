@@ -1,0 +1,106 @@
+{
+ "order": 37,
+ "id": 41,
+ "title": "山水品第三十七",
+ "audio": "ch041.mp3",
+ "duration": 69.666,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "山水品第三十七",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.479
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時道師金盆，泰京領受法旨，聆悟隨師轉輪，雖名隨師轉輪，本該自轉，至誠雖不息，學識若不窮，不足以轉輪，是故函乞祖師為其開示：智者樂水，仁者樂山二義。",
+     "speech": "時道師金盆，泰京領受法旨，聆悟隨師轉輪，雖名隨師轉輪，本該自轉，至誠雖不息，學識若不窮，不足以轉輪，是故函乞祖師為其開示：智者藥水，仁者樂山二義。",
+     "start": 3.079,
+     "end": 20.783
+    },
+    {
+     "text": "祖書解惑，令母作言。",
+     "speech": null,
+     "start": 21.033,
+     "end": 23.909
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：祖師出世承命，為修子證道，所以立命也。",
+     "speech": null,
+     "start": 24.509,
+     "end": 30.023
+    },
+    {
+     "text": "儒聖夫子，則天之數，水之為智，山之為仁，若佛在靈山莫遠求乎！",
+     "speech": null,
+     "start": 30.273,
+     "end": 37.894
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "水為智藏者命也，修身立命，知命者不失智也。",
+     "speech": null,
+     "start": 38.494,
+     "end": 43.787
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "山之為性者神也，屋漏之神，西北古佛天真不愧，所以明悟知止。",
+     "speech": null,
+     "start": 44.387,
+     "end": 51.628
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "止於屋漏不愧，是為仁，故知止耳！",
+     "speech": null,
+     "start": 52.228,
+     "end": 56.347
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "樂山止於仁，樂水止於智，知性立命也。",
+     "speech": "樂山止於仁，藥水止於智，知性立命也。",
+     "start": 56.947,
+     "end": 61.434
+    },
+    {
+     "text": "知性則知天，所以不失仁，知命則知行，所以不失智，其斯之謂與。",
+     "speech": null,
+     "start": 61.684,
+     "end": 69.066
+    }
+   ]
+  }
+ ]
+}

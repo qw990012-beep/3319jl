@@ -1,0 +1,228 @@
+{
+ "order": 3,
+ "id": 7,
+ "title": "開緣品第三",
+ "audio": "ch007.mp3",
+ "duration": 140.354,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "開緣品第三",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.054
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三盤道脈，鼎運開泰，甲子之歲，師於泰畿華南峯，當地仕紳有德，盛情懇請，並求解困，是事圓滿，發願開堂度眾，神蹟感應，護法顯景，信仰加深，法會遂成。",
+     "speech": null,
+     "start": 2.654,
+     "end": 20.483
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是時善德，請祖開示，叩懇給與解脫法門，願乞三祖解其心中積壓，使心清淨無塞，自當專心效勞天道。",
+     "speech": "是時善德，請祖開示，叩懇給與解脫法門，願乞三祖解其心中積壓，使心清淨無瑟，自當專心效勞天道。",
+     "start": 21.083,
+     "end": 32.544
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：是誰縛汝？",
+     "speech": null,
+     "start": 33.144,
+     "end": 35.608
+    },
+    {
+     "text": "是誰困汝？",
+     "speech": null,
+     "start": 35.858,
+     "end": 37.63
+    },
+    {
+     "text": "是誰擾汝？",
+     "speech": null,
+     "start": 37.88,
+     "end": 39.627
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "善德曰：無人縛我，無人困我，更無人擾我，只為情感所困於心而已矣！",
+     "speech": null,
+     "start": 40.227,
+     "end": 47.879
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：無人縛汝，無人困汝，更無人擾汝，此則已矣，何必更求乎解脫？",
+     "speech": null,
+     "start": 48.479,
+     "end": 56.221
+    },
+    {
+     "text": "情感所縛，自古酒不醉人而人自醉，色不迷人而人自迷。",
+     "speech": null,
+     "start": 56.471,
+     "end": 62.744
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 63.344,
+     "end": 65.038
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "解鈴仍是繫鈴人  心中無縛解何因",
+     "speech": null,
+     "start": 65.638,
+     "end": 69.729
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛法非法強言說  絕邪棄正休絕塵",
+     "speech": null,
+     "start": 70.329,
+     "end": 74.653
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心本無邪亦無正  亦無善惡亦無嗔",
+     "speech": null,
+     "start": 75.253,
+     "end": 79.17
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如如自由無三界  迷悟總是大痴人",
+     "speech": null,
+     "start": 79.77,
+     "end": 83.823
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾生若問修行路  佛在靈山不知因",
+     "speech": null,
+     "start": 84.423,
+     "end": 88.507
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "十方來兮十方去  怎稱天國與凡塵",
+     "speech": null,
+     "start": 89.107,
+     "end": 93.338
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾生求佛覓佛，萬劫不見佛，不知自性本自清淨，不知自性本自絕塵。",
+     "speech": null,
+     "start": 93.938,
+     "end": 101.861
+    },
+    {
+     "text": "一念無邪自性佛現，一念妄想佛亦眾生。",
+     "speech": null,
+     "start": 102.111,
+     "end": 106.873
+    },
+    {
+     "text": "佛與眾生，一念之別耳！",
+     "speech": null,
+     "start": 107.123,
+     "end": 110.206
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自性本道，求道則失道對待，非重新求得之道，天地之始也無名，道為識別強名，因有對待，亦有佛名，眾生之對待耳！",
+     "speech": "自性本道，求道則失道對代，非重新求得之道，天地之始也無名，道為識別強名，因有對代，亦有佛名，眾生之對代耳！",
+     "start": 110.806,
+     "end": 123.531
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾生執相故有佛，自心有佛故有眾生，天地自然，迷悟盡出人心分別相，大眾明否？",
+     "speech": null,
+     "start": 124.131,
+     "end": 133.341
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾皆默然，善德會心，誓願放下情縛，作禮而退。",
+     "speech": null,
+     "start": 133.941,
+     "end": 139.754
+    }
+   ]
+  }
+ ]
+}

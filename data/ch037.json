@@ -1,0 +1,213 @@
+{
+ "order": 33,
+ "id": 37,
+ "title": "定律品第三十三",
+ "audio": "ch037.mp3",
+ "duration": 114.652,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "定律品第三十三",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.484
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是時初夜分，大眾饍畢，聽興猶濃，人生難得幾回，師徒心連，俱聚一堂，大眾伏乞祖師聖示，祖師升座，令師母作言。",
+     "speech": null,
+     "start": 3.084,
+     "end": 16.071
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：佛落因果否？",
+     "speech": null,
+     "start": 16.671,
+     "end": 19.263
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：不昧因果。",
+     "speech": null,
+     "start": 19.863,
+     "end": 22.297
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：善哉！",
+     "speech": null,
+     "start": 22.897,
+     "end": 24.866
+    },
+    {
+     "text": "善哉！",
+     "speech": null,
+     "start": 25.116,
+     "end": 26.433
+    },
+    {
+     "text": "非佛不落，是不昧耳！",
+     "speech": null,
+     "start": 26.683,
+     "end": 29.499
+    },
+    {
+     "text": "不落則大道無公，天地無律。",
+     "speech": null,
+     "start": 29.749,
+     "end": 33.35
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "公者律也，律也者果報也。",
+     "speech": null,
+     "start": 33.95,
+     "end": 37.1
+    },
+    {
+     "text": "植因如何，果報如何，是律也。",
+     "speech": null,
+     "start": 37.35,
+     "end": 41.038
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "故律之於天地，聖佛不可昧。",
+     "speech": null,
+     "start": 41.638,
+     "end": 45.211
+    },
+    {
+     "text": "之於人間，王侯庶子不可昧。",
+     "speech": null,
+     "start": 45.461,
+     "end": 48.953
+    },
+    {
+     "text": "故天道蒞天下之為公，其公不昧，果報是律。",
+     "speech": null,
+     "start": 49.203,
+     "end": 54.335
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "其不昧者不逃避也。",
+     "speech": null,
+     "start": 54.935,
+     "end": 57.454
+    },
+    {
+     "text": "不可避故菩薩畏因，因則果源，果則因成。",
+     "speech": null,
+     "start": 57.704,
+     "end": 62.756
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾生迷昧，植因避果，求神問卜，逃避因果，不可能也，不知佛尚不昧，何況人乎！",
+     "speech": null,
+     "start": 63.356,
+     "end": 72.239
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "欲避其果，莫過無因，天地定律，故愚者求佛，賢者求心。",
+     "speech": null,
+     "start": 72.839,
+     "end": 79.457
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：今之同道，幸甚沾得天恩師德，並列門牆，三生之幸。",
+     "speech": null,
+     "start": 80.057,
+     "end": 87.045
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "惜哉二盤修子，未識天運轉機者眾，尚在捕風捉影，而不知止。",
+     "speech": null,
+     "start": 87.645,
+     "end": 94.652
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "甚有無中生有，捏詞譭謗者，植下彌天罪因，枉為多年修持，前功盡棄。",
+     "speech": null,
+     "start": 95.252,
+     "end": 103.361
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：願天慈憫，不加其罪，莫失救生船期，早登道岸，勿作遊子。",
+     "speech": null,
+     "start": 103.961,
+     "end": 111.547
+    },
+    {
+     "text": "阿彌十佛天元。",
+     "speech": null,
+     "start": 111.797,
+     "end": 114.052
+    }
+   ]
+  }
+ ]
+}

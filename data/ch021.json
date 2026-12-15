@@ -1,0 +1,548 @@
+{
+ "order": 17,
+ "id": 21,
+ "title": "性命品第十七",
+ "audio": "ch021.mp3",
+ "duration": 350.346,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "性命品第十七",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.195
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一時師母在星洲十樓毘廬，由道師樹仁領星洲諸大眾，晉謁慈母，伏乞開示。",
+     "speech": null,
+     "start": 2.795,
+     "end": 11.346
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時有孫鼎勝、陳賜昌、宋星慶、孫毓梵、李泰銘、陳清湖、吳天來、陳韻卿等十方諸大眾，經過十字路口至勿洛，由玄關直趨十樓毘廬，時毘廬戶牖開豁，燈光如是光明，照徹內外十方。",
+     "speech": null,
+     "start": 11.946,
+     "end": 31.848
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "十方如是光明，無有內外，相在爾室，祖師自在其中如如。",
+     "speech": null,
+     "start": 32.448,
+     "end": 39.192
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：諸大眾遠道而來，經十字路口，登上十層樓閣，入室毘廬否？",
+     "speech": null,
+     "start": 39.792,
+     "end": 47.116
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：然也。",
+     "speech": null,
+     "start": 47.716,
+     "end": 49.605
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：返家然乎如是出毘廬，經原道十字路口否？",
+     "speech": null,
+     "start": 50.205,
+     "end": 55.769
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：然也。",
+     "speech": null,
+     "start": 56.369,
+     "end": 58.257
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：往返之道，乘車乎，步行乎，兩者何疾？",
+     "speech": null,
+     "start": 58.857,
+     "end": 64.25
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：當然車疾於步行。",
+     "speech": null,
+     "start": 64.85,
+     "end": 68.016
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：疾緩之道猶法中之頓漸耳，頓漸之道，無頓漸之縛，明心見性不難。",
+     "speech": null,
+     "start": 68.616,
+     "end": 76.739
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁！",
+     "speech": null,
+     "start": 77.339,
+     "end": 78.385
+    },
+    {
+     "text": "爾說師母講道否？",
+     "speech": null,
+     "start": 78.635,
+     "end": 81.074
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：講則非也，屢見師母大人不言，以身許道，動靜合乎道，非以言也。",
+     "speech": null,
+     "start": 81.674,
+     "end": 89.574
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：毓梵！",
+     "speech": null,
+     "start": 90.174,
+     "end": 92.062
+    },
+    {
+     "text": "母講道乎？",
+     "speech": null,
+     "start": 92.312,
+     "end": 94.007
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "梵曰：不能，道可道非常道。",
+     "speech": null,
+     "start": 94.607,
+     "end": 98.23
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：如是！",
+     "speech": null,
+     "start": 98.83,
+     "end": 100.758
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 101.008,
+     "end": 102.285
+    },
+    {
+     "text": "樹仁提筆。",
+     "speech": null,
+     "start": 102.535,
+     "end": 104.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 104.84,
+     "end": 106.534
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大道本無言　　出口便非然",
+     "speech": null,
+     "start": 107.134,
+     "end": 110.284
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "只在不言中　　開闔致先天",
+     "speech": null,
+     "start": 110.884,
+     "end": 114.047
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "前三祖蒞星，有一道師請示：師母能否上台講道？",
+     "speech": null,
+     "start": 114.647,
+     "end": 120.319
+    },
+    {
+     "text": "祖曰：能上講台，以前亦如是上台。",
+     "speech": null,
+     "start": 120.569,
+     "end": 124.841
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母聞其言，妙哉！",
+     "speech": null,
+     "start": 125.441,
+     "end": 127.832
+    },
+    {
+     "text": "妙哉！",
+     "speech": null,
+     "start": 128.082,
+     "end": 129.357
+    },
+    {
+     "text": "母能上不能講，若能之則是謗佛，自古及今，無量千萬佛，如是恆沙諸佛，無有一佛，無有一聖講道，吾道亦然。",
+     "speech": null,
+     "start": 129.607,
+     "end": 141.548
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道本自然妙不可道，理則無形名亦非然，說是則非，說非亦非，冥冥中自有動靜，開闔中自然，強名曰道，強名曰理。",
+     "speech": null,
+     "start": 142.148,
+     "end": 154.592
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母今無道無理可說，強言性命雙修，修性修命之道，出乎言語，似非性命之道耳！",
+     "speech": null,
+     "start": 155.192,
+     "end": 164.028
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道者理也，賦人之謂性，是諸大眾本來面目，虛空同體，虛空同在，在陰陽之中出乎陰陽，五行之中出乎五行，至聖非凡，非聖非凡，說修則不中用，是謂謗佛。",
+     "speech": null,
+     "start": 164.628,
+     "end": 181.882
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "性無涅盤生死，三界如如一貫，眾生著真起妄，相縛顛倒，不能自解故言修，若一真一切真，無妄可對，無真可說，則不必修也。",
+     "speech": null,
+     "start": 182.482,
+     "end": 196.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若言修則修心，非修性，性則天理自然，一塵不染，不必修證。",
+     "speech": null,
+     "start": 196.66,
+     "end": 203.889
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "根塵相吻心有染，則性不現，根塵雙脫，心復如如自然，則性現矣，名謂明心見性。",
+     "speech": null,
+     "start": 204.489,
+     "end": 213.921
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "命也者天命，生命，使命也。",
+     "speech": null,
+     "start": 214.521,
+     "end": 217.953
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天命謂天理，天之能長且久，惟有此命；人之頂天立地守天理，不違天時，不背道運，是謂遵天理守天命。",
+     "speech": null,
+     "start": 218.553,
+     "end": 229.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "生命謂天理軀體和合，無形之能，役於有形之相依也。",
+     "speech": null,
+     "start": 230.44,
+     "end": 236.346
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人之充實而有光輝，生命價值無可比擬，人生盡頭同乎一道，貴與賤，殊於光輝與否也。",
+     "speech": null,
+     "start": 236.946,
+     "end": 246.493
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盡道而死者正命也，桎梏而死者非正命也，人生數十，留芳千古，臭名萬世，盡從生命之光輝有否也。",
+     "speech": null,
+     "start": 247.093,
+     "end": 257.945
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "牛犬豕畜，耕作堆肥，死而留皮以為用，其生命價值，人若不善，不如畜乎！",
+     "speech": null,
+     "start": 258.545,
+     "end": 267.039
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "使命謂行之明命也，天之命也運行日月，星宿不亂，根繫於道；地之命也長養萬物，載華嶽而不重，振河海而不洩，根繫於天；人之命也各盡其責，尊德性而道問學，各正性命，一貫有序，根繫於天地。",
+     "speech": null,
+     "start": 267.639,
+     "end": 288.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛度盡有情為使命，祖師亦復如是，道師協祖普濟三天為使命，人盡其才，各盡其職，是謂使命。",
+     "speech": null,
+     "start": 288.94,
+     "end": 299.584
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天命遵守，生命自有光輝，使命之圓滿，名謂修命，命之圓滿，性現矣！",
+     "speech": null,
+     "start": 300.184,
+     "end": 307.976
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 308.576,
+     "end": 310.271
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "性命自然豈修持　　講道言修謗佛兒",
+     "speech": null,
+     "start": 310.871,
+     "end": 315.097
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "風雲暴雨遮日面　　妄想塵勞蒙毘廬",
+     "speech": null,
+     "start": 315.697,
+     "end": 319.73
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲雨散盡太陽見　　塵妄雙脫佛身現",
+     "speech": null,
+     "start": 320.33,
+     "end": 324.517
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一棒當頭明體用　　恢復如如大自然",
+     "speech": null,
+     "start": 325.117,
+     "end": 329.106
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自性本圓明　　　　若能率性行",
+     "speech": null,
+     "start": 329.706,
+     "end": 332.864
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不說修性命　　　　亦無佛道成",
+     "speech": null,
+     "start": 333.464,
+     "end": 336.67
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "願大眾頓悟性命根源，明體達用，名謂見性，見性名謂成佛。",
+     "speech": null,
+     "start": 337.27,
+     "end": 344.034
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾聞開示，無不省悟，皆大歡喜，作禮而回。",
+     "speech": null,
+     "start": 344.634,
+     "end": 349.746
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "order": 54,
+ "id": 58,
+ "title": "在家出家品第五十四",
+ "audio": "ch058.mp3",
+ "duration": 76.324,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "在家出家品第五十四",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.916
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "赤兔法會圓滿，三明四暗全，明成火虎，暗立赤兔，理數至而三四全也。",
+     "speech": null,
+     "start": 3.516,
+     "end": 11.578
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖職人事，各就崗位而司其責，為生死事大，普度群生。",
+     "speech": null,
+     "start": 12.178,
+     "end": 18.728
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "樞機院率主理，集三明修子六組，在堯黌聖道院，將身歷法會之見證，沐浴同道，開證覺班二天。",
+     "speech": null,
+     "start": 19.328,
+     "end": 29.871
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎光禹德開荒泰北，北辰闇然而日章於寶島，一季未盡，拓開佛堂十多。",
+     "speech": null,
+     "start": 30.471,
+     "end": 38.445
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明命主理德雄，為證覺同道，越洋電請祖師以覺修子，在家出家之道。",
+     "speech": null,
+     "start": 39.045,
+     "end": 46.671
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：修子執縛，所以歸家無期，自古修者以為出家無家，執縛也。",
+     "speech": null,
+     "start": 47.271,
+     "end": 54.713
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "在家出家猶然，出家是乎？",
+     "speech": null,
+     "start": 55.313,
+     "end": 58.708
+    },
+    {
+     "text": "在家是乎？",
+     "speech": null,
+     "start": 58.958,
+     "end": 60.717
+    },
+    {
+     "text": "明乎佛聖不出家，亦不在家，佛聖無家，天下皆我家，所以無域。",
+     "speech": null,
+     "start": 60.967,
+     "end": 68.305
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無域是域，無三界，何處出家，是故佛聖不出家，亦不在家。",
+     "speech": null,
+     "start": 68.905,
+     "end": 75.724
+    }
+   ]
+  }
+ ]
+}

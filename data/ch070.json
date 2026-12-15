@@ -1,0 +1,311 @@
+{
+ "order": 66,
+ "id": 70,
+ "title": "十誡品第六十六",
+ "audio": "ch070.mp3",
+ "duration": 173.468,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "十誡品第六十六",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.434
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：陰陽為化無方，鬼神無約，其運也常，聖人養之無約，其行若是。",
+     "speech": null,
+     "start": 3.034,
+     "end": 11.002
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人無約不違則聖，家亦如是則齊，你我他如是，世界大同也。",
+     "speech": null,
+     "start": 11.602,
+     "end": 18.315
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天道臨之，約之未能也。",
+     "speech": null,
+     "start": 18.915,
+     "end": 21.849
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "吾奉",
+     "speech": null,
+     "start": 22.449,
+     "end": 23.658
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明明上帝無量清虛至尊至聖三界十方萬靈真宰，為天下修子定誡十則：生、倫、情、節、儀、淨、財、權、政、辨。",
+     "speech": null,
+     "start": 24.258,
+     "end": 36.635
+    },
+    {
+     "text": "及其至也，若天運樞機不約，則見天道矣！",
+     "speech": null,
+     "start": 36.885,
+     "end": 41.831
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "生：互不相坑，互不相害。",
+     "speech": null,
+     "start": 42.431,
+     "end": 45.782
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "倫：長幼有序，倫次不逆。",
+     "speech": null,
+     "start": 46.382,
+     "end": 49.656
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "情：動而不礙天理，不獨親其親，不獨子其子。",
+     "speech": null,
+     "start": 50.256,
+     "end": 55.69
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "節：致中和，無過無不及。",
+     "speech": null,
+     "start": 56.29,
+     "end": 59.596
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "儀：容止脫俗，文質彬彬。",
+     "speech": null,
+     "start": 60.196,
+     "end": 63.628
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "淨：三業清淨，不履邪淫之徑。",
+     "speech": null,
+     "start": 64.228,
+     "end": 68.085
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "財：取之有道，費之有道。",
+     "speech": null,
+     "start": 68.685,
+     "end": 71.989
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "權：是法平等，一視同仁。",
+     "speech": null,
+     "start": 72.589,
+     "end": 75.928
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "政：不涉政治，不涉國策。",
+     "speech": null,
+     "start": 76.528,
+     "end": 79.962
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "辨：道教明辨，是非分明，公私聖凡分清，不攻異端。",
+     "speech": null,
+     "start": 80.562,
+     "end": 86.843
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人動而與陽化，靜而與陰恬，順自然運動休息，故無有戒律。",
+     "speech": null,
+     "start": 87.443,
+     "end": 94.491
+    },
+    {
+     "text": "無戒不犯，憂患不侵，聖人無所養，及其至也。",
+     "speech": null,
+     "start": 94.741,
+     "end": 100.11
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凡事有則，違其則誡，故修子當慎審人與人間關係，則不塞聖賢之路。",
+     "speech": null,
+     "start": 100.71,
+     "end": 108.549
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "猿山野穴居，無有積食之糧，其生也日受風霜，如有能養若人者，甚於人者，甚於子女者，猿則免風霜憂患。",
+     "speech": null,
+     "start": 109.149,
+     "end": 120.489
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人若問之：猿！",
+     "speech": null,
+     "start": 121.089,
+     "end": 123.219
+    },
+    {
+     "text": "樂乎？",
+     "speech": null,
+     "start": 123.469,
+     "end": 124.683
+    },
+    {
+     "text": "猿若能言，必曰：不樂，痛之甚！",
+     "speech": null,
+     "start": 124.933,
+     "end": 128.976
+    },
+    {
+     "text": "雖有衣食若人，猿亦不欲，不如放猿歸山，雖生也日受風霜，樂有自然。",
+     "speech": null,
+     "start": 129.226,
+     "end": 137.101
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人養猿，雖護愛無微不至，甚於人類，非猿所欲，是故誡者律己，慎審人與人間，不患人之不欲也。",
+     "speech": null,
+     "start": 137.701,
+     "end": 148.121
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人之生也正道，則倫情節儀，淨財權政辨，自然合理。",
+     "speech": null,
+     "start": 148.721,
+     "end": 154.904
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "學為明理，誡欲培德，德本固有，何以培之！",
+     "speech": null,
+     "start": 155.504,
+     "end": 160.563
+    },
+    {
+     "text": "遠乎全真也。",
+     "speech": null,
+     "start": 160.813,
+     "end": 162.741
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明理謂之才，無悖謂之德，仰揆天度，俯察地數，中審人物，循之其生也全真，不可誡。",
+     "speech": null,
+     "start": 163.341,
+     "end": 172.868
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "order": 6,
+ "id": 10,
+ "title": "三期品第六",
+ "audio": "ch010.mp3",
+ "duration": 242.318,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三期品第六",
+     "speech": null,
+     "start": 0.0,
+     "end": 1.996
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是時祖在華南峯開緣，有善智識者，恭請三祖開示三期，並求淺釋。",
+     "speech": null,
+     "start": 2.596,
+     "end": 10.431
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：聽吾偈曰：",
+     "speech": null,
+     "start": 11.031,
+     "end": 13.409
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道本自然無色彩     非黃非紅非青白",
+     "speech": null,
+     "start": 14.009,
+     "end": 18.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "更無深淺分別性     一葉知秋四時明",
+     "speech": null,
+     "start": 18.8,
+     "end": 22.964
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "迷人未悟本心，見有深淺，故有分別，悟則非智非愚，非正非邪，庸言庸行，天理盈然，沒有深淺。",
+     "speech": null,
+     "start": 23.564,
+     "end": 34.228
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "此會聽眾雖寡，八部天龍，神祇數萬，齊集此會，共沐天恩聖會。",
+     "speech": "此會聽眾雖寡，八部天龍，神奇數萬，齊集此會，共沐天恩聖會。",
+     "start": 34.828,
+     "end": 42.399
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白陽三天道運，人鬼仙同赴此盤開泰，神一切，人一切，欲從此盤以達真詮。",
+     "speech": null,
+     "start": 42.999,
+     "end": 51.566
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "法會講錄，流佈將來，為白陽修子，作九六寶筏也。",
+     "speech": null,
+     "start": 52.166,
+     "end": 57.951
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時運迭轉，隨時間日有所更，青紅白黑四期，陰陽消長四時革耳！",
+     "speech": null,
+     "start": 58.551,
+     "end": 66.022
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地開闔，不離四時演革，動則演之，演則革之，四時異氣，動靜之道，開闔之理，盡在其中，察乎自然，知天之行也。",
+     "speech": null,
+     "start": 66.622,
+     "end": 79.488
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "語大天地莫能載，語小莫能破，妙也聖人不可道，俗也夫婦之愚可知焉。",
+     "speech": null,
+     "start": 80.088,
+     "end": 87.761
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時有十二，四刻一時，故一分為四。",
+     "speech": null,
+     "start": 88.361,
+     "end": 92.565
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "日有十二，四時一日，少陽太陽，少陰太陰，故一分為四。",
+     "speech": null,
+     "start": 93.165,
+     "end": 99.595
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "晝夜各二，二陽二陰，初日後日，初夜後夜，故一分為四。",
+     "speech": null,
+     "start": 100.195,
+     "end": 106.556
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "月有三十，上下弦各圓缺其半，故一分為四。",
+     "speech": null,
+     "start": 107.156,
+     "end": 112.363
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "年有十二，四季一年，故一分為四。",
+     "speech": null,
+     "start": 112.963,
+     "end": 117.114
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地開闔四，元會運世，年月日時，萬彙往復之道四，春夏秋冬，青紅白黑，成住壞空成矣！",
+     "speech": null,
+     "start": 117.714,
+     "end": 127.892
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "少陽為春為東木，為甲乙其色青，故曰青陽期。",
+     "speech": null,
+     "start": 128.492,
+     "end": 133.941
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "太陽為夏為南火，為丙丁其色紅，故曰紅陽期。",
+     "speech": null,
+     "start": 134.541,
+     "end": 140.017
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "少陰為秋為西金，為庚辛其色白，故曰白陽期。",
+     "speech": null,
+     "start": 140.617,
+     "end": 146.078
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "太陰為冬為北水，為壬癸其色黑，故曰黑陰期。",
+     "speech": null,
+     "start": 146.678,
+     "end": 152.099
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三十日一月，十二月一年，三十年一世，十二世一運，三十運一會，十二會一元。",
+     "speech": null,
+     "start": 152.699,
+     "end": 161.542
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "子復丑臨，寅泰卯大壯，辰夬巳乾，午姤未遯，申否酉觀，戌剝亥坤，週而復始，循環不已，一為四也。",
+     "speech": "子復丑臨，寅泰卯大壯，辰怪巳前，午姤未遯，申匹酉慣，戌鉢亥坤，週而復始，循環不已，一為四也。",
+     "start": 162.142,
+     "end": 173.357
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一青為成，若青少之年，似萬物之生也。",
+     "speech": null,
+     "start": 173.957,
+     "end": 178.671
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二紅為住，若壯強之年，似萬物之長也。",
+     "speech": "二紅為住，若壯強之年，似萬物之掌也。",
+     "start": 179.271,
+     "end": 184.014
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三白為壞，若老弱之年，似萬物之收也。",
+     "speech": null,
+     "start": 184.614,
+     "end": 189.323
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "四黑為空，若死衰之年，似萬物之藏也。",
+     "speech": null,
+     "start": 189.923,
+     "end": 194.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天五地五，二五相交，萬物資生，性命全矣。",
+     "speech": null,
+     "start": 195.38,
+     "end": 200.392
+    },
+    {
+     "text": "鬼神之德天五地五也。",
+     "speech": null,
+     "start": 200.642,
+     "end": 203.415
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二五推，窮變造化，故成四時，青紅白黑現，此之動靜自然，謂天演九六。",
+     "speech": null,
+     "start": 204.015,
+     "end": 212.398
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "物得其理而後氣，一生二長，三收四藏，而後生已，鬼神之謂德也。",
+     "speech": "物得其理而後氣，一生二掌，三收四鑶，而後生已，鬼神之謂德也。",
+     "start": 212.998,
+     "end": 220.544
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "相由心生，有從無生，革而萬物隨變，叟額生皺痕，白弱期運，萬彙隨白矣。",
+     "speech": null,
+     "start": 221.144,
+     "end": 229.832
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仰俯所由，天時知矣！",
+     "speech": null,
+     "start": 230.432,
+     "end": 233.295
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是時大眾有悟，明白泰運，天地萬物人生，由此四期而輪轉，作禮而退。",
+     "speech": null,
+     "start": 233.895,
+     "end": 241.718
+    }
+   ]
+  }
+ ]
+}

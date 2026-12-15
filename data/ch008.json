@@ -1,0 +1,1188 @@
+{
+ "order": 4,
+ "id": 8,
+ "title": "道統品第四",
+ "audio": "ch008.mp3",
+ "duration": 784.478,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道統品第四",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.11
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是日善德請祖開示道統，因有二盤盧某，領眾遊說全家效勞二盤，所解道統不令善德滿意，故請三祖重釋。",
+     "speech": null,
+     "start": 2.71,
+     "end": 14.238
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天地真理，本末相繫，質之本在氣，氣之本在理，理氣質一貫相通，謂道之一貫流行。",
+     "speech": null,
+     "start": 14.838,
+     "end": 24.742
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地人三才，根繫於道，道為萬彙樞軸中心，發育萬物，其名雖異而理一也。",
+     "speech": null,
+     "start": 25.342,
+     "end": 33.775
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "宇宙虛空，大而無名，強名曰一，一，無之動象，一則一切，一切則一，一而二，二實為一，二曰陰陽，陰陽謂坤乾，陰陽合德，剛柔有體，惟有此二，萬物生生無不出於此二之相推也。",
+     "speech": null,
+     "start": 34.375,
+     "end": 53.344
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二而四，四而八，八八六十有四，化而萬彙萬殊，皆統歸於一焉。",
+     "speech": null,
+     "start": 53.944,
+     "end": 61.249
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "家有長而戶成，民有君國體在而百姓有賴，社會安泰也。",
+     "speech": "家有掌而戶成，民有君國體在而百姓有賴，社會安泰也。",
+     "start": 61.849,
+     "end": 68.165
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自古及今，教之宗在道，此為道之命脈，名曰道統。",
+     "speech": null,
+     "start": 68.765,
+     "end": 74.588
+    },
+    {
+     "text": "天地有道，故四時有序，國有君，體制分明，是故道脈相承，延綿不絕，天地正理焉。",
+     "speech": null,
+     "start": 74.838,
+     "end": 84.273
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修道之根在道統，道統根繫於天，道統有序，心法可證，師生有印，道統綿綿。",
+     "speech": null,
+     "start": 84.873,
+     "end": 93.721
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道統有繼，師生道相繫，心法不謬，證道有賴。",
+     "speech": null,
+     "start": 94.321,
+     "end": 99.805
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "正法眼藏，涅槃妙心，印合三教聖人共旨道體，則可證道，雖名證道，不言之教盡從師生之自然心境。",
+     "speech": null,
+     "start": 100.405,
+     "end": 111.688
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道統之相續，如是天地定理，往復不窮之謂七，窮則變，變則通，通則久，反復之道，天之行也。",
+     "speech": null,
+     "start": 112.288,
+     "end": 123.032
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "窮則變者，事至終而有反復，惟於理，舊汰也新復矣！",
+     "speech": null,
+     "start": 123.632,
+     "end": 129.652
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地至真，惟有往來不窮故通也。",
+     "speech": null,
+     "start": 130.252,
+     "end": 134.086
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不窮則通故能久，是故窮變通久之道，天地陰陽造化之真而不絕也。",
+     "speech": null,
+     "start": 134.686,
+     "end": 142.357
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "然道統仍有往復不窮，窮變通久之真，恆久不絕之天道耳！",
+     "speech": null,
+     "start": 142.957,
+     "end": 149.494
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "日中則昃，月盈則食，天地盈虛，與時消息，是故天地真理恆久之道，聖人以其道而持之，天下化成，觀其恆也，天地萬物之情見矣！",
+     "speech": null,
+     "start": 150.094,
+     "end": 164.384
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一窮變二，二窮變三，是故二盤終，三盤起則順天應命之道，是謂變則通，無變不通也。",
+     "speech": null,
+     "start": 164.984,
+     "end": 174.785
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一窮不二，則二盤不起，二窮不三，則三盤不起，道脈之綿延早絕，師生無繼也。",
+     "speech": null,
+     "start": 175.385,
+     "end": 184.248
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一而二，二而三，無令斷絕，是謂通，通則人心通天理，大道悠久。",
+     "speech": null,
+     "start": 184.848,
+     "end": 192.439
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "久則時間無量，大則空間無有，是名超生，不生不滅名謂涅槃。",
+     "speech": null,
+     "start": 193.039,
+     "end": 200.311
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大則逝，逝則遠，遠則返，三者歸根之道，是謂復命，此天地之常，致其常天地久矣！",
+     "speech": null,
+     "start": 200.911,
+     "end": 210.411
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "萬物並作，以觀其復，夫物芸芸，各歸其根，歸根曰靜，靜曰復命，復命曰常。",
+     "speech": null,
+     "start": 211.011,
+     "end": 219.602
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "致其常，道統無令斷絕耳！",
+     "speech": null,
+     "start": 220.202,
+     "end": 223.647
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地往復則常，七日來復，天行致常，復見天地之心，修道同致其道，大同之世見矣！",
+     "speech": null,
+     "start": 224.247,
+     "end": 233.815
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無往則不復，天地恆久於往復，於是終始之往復無窮，是謂循環反復，天之行也不息。",
+     "speech": null,
+     "start": 234.415,
+     "end": 243.821
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一陰一陽之謂道，往復恆常之謂德，陰陽相應，窮變通久，易而有常，天恆行也。",
+     "speech": null,
+     "start": 244.421,
+     "end": 253.141
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天恆行，天行健，君子行健，可自強不息，不息故久，久則與天地參矣！",
+     "speech": null,
+     "start": 253.741,
+     "end": 261.931
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三曹諸真，十方菩薩摩訶薩，得道大德，徹悟常往常復之道，順天之道應乎人間，十方來去如如，盡將所會，迴施一切有情，天之行也。",
+     "speech": null,
+     "start": 262.531,
+     "end": 277.271
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道統有繼，三曹有證，天地可參，若會聖意，頓悟有門，即得解脫，即證自在菩薩如來，所謂菩薩如來，即非菩薩如來，是名自在菩薩如來，所謂證則權設，尚在對治之門。",
+     "speech": null,
+     "start": 277.871,
+     "end": 296.254
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道統命脈，猶天地萬物之根，物失根無以生，修道失根無以證，名謂失一。",
+     "speech": null,
+     "start": 296.854,
+     "end": 304.81
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天失一無以清，將恐裂。",
+     "speech": null,
+     "start": 305.41,
+     "end": 308.404
+    },
+    {
+     "text": "地失一無以寧，將恐壞。",
+     "speech": null,
+     "start": 308.654,
+     "end": 311.664
+    },
+    {
+     "text": "神失一無以靈，將恐歇。",
+     "speech": null,
+     "start": 311.914,
+     "end": 314.963
+    },
+    {
+     "text": "谷失一無以盈，將恐竭。",
+     "speech": null,
+     "start": 315.213,
+     "end": 318.303
+    },
+    {
+     "text": "萬物失一無以生，將恐滅。",
+     "speech": null,
+     "start": 318.553,
+     "end": 321.716
+    },
+    {
+     "text": "修道失一則失道統無以證，將恐墜。",
+     "speech": null,
+     "start": 321.966,
+     "end": 326.22
+    },
+    {
+     "text": "故得其根以生，失其根無以生，將恐滅。",
+     "speech": null,
+     "start": 326.47,
+     "end": 331.235
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道統根繫祖師，祖師根繫於天，是故上天之道，隨祖師證道明道，則不墜也。",
+     "speech": null,
+     "start": 331.835,
+     "end": 340.305
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道脈相承，歷代祖師脈脈相傳，心心相印，不立文字，教外別傳，年代久遠，古佛應世，為數之甚，不便詳計。",
+     "speech": null,
+     "start": 340.905,
+     "end": 352.98
+    },
+    {
+     "text": "今以紅陽釋迦文佛為首，首傳摩訶迦葉為第一代祖師，綿綿遞傳至今，吾為白陽三祖，道統序次如左：",
+     "speech": "今以紅陽釋迦文佛為首，首傳摩訶迦設為第一代祖師，綿綿遞傳至今，吾為白陽三祖，道統序次如左：",
+     "start": 353.23,
+     "end": 364.224
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "釋迦文佛，迦毗羅國人，掌紅陽佛教天盤始祖。",
+     "speech": null,
+     "start": 364.824,
+     "end": 370.438
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第一代祖，摩訶迦葉，摩竭多國人。",
+     "speech": "第一代祖，摩訶迦設，摩竭多國人。",
+     "start": 371.038,
+     "end": 375.31
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二代祖，阿難，迦毘羅國人。",
+     "speech": null,
+     "start": 375.91,
+     "end": 379.767
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第三代祖，商那和修，摩突羅國人。",
+     "speech": null,
+     "start": 380.367,
+     "end": 384.691
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第四代祖，優婆毱多，吒利國人。",
+     "speech": null,
+     "start": 385.291,
+     "end": 389.342
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第五代祖，提多迦，摩伽多國人。",
+     "speech": null,
+     "start": 389.942,
+     "end": 394.005
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第六代祖，彌遮迦，中印度人。",
+     "speech": null,
+     "start": 394.605,
+     "end": 398.402
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第七代祖，婆須密多，北天竺國人。",
+     "speech": null,
+     "start": 399.002,
+     "end": 403.407
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第八代祖，佛陀難提，迦摩羅國人。",
+     "speech": null,
+     "start": 404.007,
+     "end": 408.372
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第九代祖，伏馱密多，提迦國人。",
+     "speech": null,
+     "start": 408.972,
+     "end": 413.058
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十代祖，脇，中印度人。",
+     "speech": null,
+     "start": 413.658,
+     "end": 417.017
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十一代祖，富那夜奢，華氏國人。",
+     "speech": null,
+     "start": 417.617,
+     "end": 421.901
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十二代祖，馬鳴大士，婆羅奈國人。",
+     "speech": null,
+     "start": 422.501,
+     "end": 427.062
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十三代祖，迦毘摩羅，華氏國人。",
+     "speech": null,
+     "start": 427.662,
+     "end": 432.097
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十四代祖，龍樹大士，南天竺國人。",
+     "speech": null,
+     "start": 432.697,
+     "end": 437.319
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十五代祖，迦那提婆，南天竺國人。",
+     "speech": null,
+     "start": 437.919,
+     "end": 442.422
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十六代祖，羅睺羅多，迦毘羅國人。",
+     "speech": null,
+     "start": 443.022,
+     "end": 447.636
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十七代祖，僧迦難提，室羅筏城人。",
+     "speech": null,
+     "start": 448.236,
+     "end": 452.97
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十八代祖，迦耶舍多，摩提國人。",
+     "speech": null,
+     "start": 453.57,
+     "end": 457.877
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十九代祖，鳩摩羅多，大月氏國人。",
+     "speech": null,
+     "start": 458.477,
+     "end": 463.078
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二十代祖，闍耶多，北天竺國人。",
+     "speech": null,
+     "start": 463.678,
+     "end": 468.011
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二十一代祖，婆修盤頭，羅閱城人。",
+     "speech": null,
+     "start": 468.611,
+     "end": 473.225
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二十二代祖，摩拏羅，那提國人。",
+     "speech": null,
+     "start": 473.825,
+     "end": 478.091
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二十三代祖，鶴勒那，月氏國人。",
+     "speech": null,
+     "start": 478.691,
+     "end": 482.963
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二十四代祖，師子，中印度人。",
+     "speech": null,
+     "start": 483.563,
+     "end": 487.656
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二十五代祖，婆舍斯多，罽賓國人。",
+     "speech": null,
+     "start": 488.256,
+     "end": 492.792
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二十六代祖，不如密多，南印度人。",
+     "speech": null,
+     "start": 493.392,
+     "end": 497.852
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二十七代祖，般若多羅，東印度人。",
+     "speech": "第二十七代祖，鉢惹多羅，東印度人。",
+     "start": 498.452,
+     "end": 502.996
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二十八代祖，菩提達摩，南天竺國人。",
+     "speech": null,
+     "start": 503.596,
+     "end": 508.337
+    },
+    {
+     "text": "繼承道統東來傳化，佛門心印，復還中國，老水還潮。",
+     "speech": "繼承道統東來傳化，佛門心印，復環中國，老水環潮。",
+     "start": 508.587,
+     "end": 514.863
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "老為道祖，中原化廣成度軒轅；柱下傳孔子；化燃燈授釋尊。",
+     "speech": null,
+     "start": 515.463,
+     "end": 522.365
+    },
+    {
+     "text": "二十八至達摩，返中原授神光，是謂老水還潮。",
+     "speech": "二十八至達摩，返中原授神光，是謂老水環潮。",
+     "start": 522.615,
+     "end": 528.189
+    },
+    {
+     "text": "以上西方二十八代祖也。",
+     "speech": null,
+     "start": 528.439,
+     "end": 531.444
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第一代祖，菩提達摩，南天竺國人，胡成古佛化身。",
+     "speech": null,
+     "start": 532.044,
+     "end": 537.968
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二代祖，神光，武牢人，老子分靈。",
+     "speech": null,
+     "start": 538.568,
+     "end": 543.063
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第三代祖，僧璨，袁州人，靈寶天尊化身。",
+     "speech": null,
+     "start": 543.663,
+     "end": 548.81
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第四代祖，道信，河內人，靈皇尊者化身。",
+     "speech": null,
+     "start": 549.41,
+     "end": 554.585
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第五代祖，弘忍，黃梅人，凌霄金童化身。",
+     "speech": null,
+     "start": 555.185,
+     "end": 560.183
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第六代祖，慧能，范陽人，地藏古佛化身。",
+     "speech": "第六代祖，慧能，范陽人，第臟古佛化身。",
+     "start": 560.783,
+     "end": 565.837
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第七代祖，白玉蟾，粵東人，南獄大帝化身。",
+     "speech": null,
+     "start": 566.437,
+     "end": 571.791
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第七代祖，馬道一，曹溪人，馬鳴大士化身。",
+     "speech": null,
+     "start": 572.391,
+     "end": 577.719
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "七祖後諸祖，兼稱祖姓，乃道入火宅，故慧能六祖傳於七祖，交懷讓錦囊，作偈曰：",
+     "speech": null,
+     "start": 578.319,
+     "end": 587.531
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "釋迦從我絕宗風　　儒家得我正法通",
+     "speech": null,
+     "start": 588.131,
+     "end": 592.265
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三期末後收圓事　　正心誠意合中庸",
+     "speech": null,
+     "start": 592.865,
+     "end": 597.109
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第八代祖，羅蔚群，北直隸涿州人，公遠真人化身。",
+     "speech": null,
+     "start": 597.709,
+     "end": 603.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第九代祖，黃德輝，江西饒州人，元始天尊化身。",
+     "speech": null,
+     "start": 604.22,
+     "end": 610.013
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十代祖，吳紫祥，撫州府人，文昌帝君化身。",
+     "speech": null,
+     "start": 610.613,
+     "end": 616.107
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十一代祖，何了苦，廣信府人，九天斗母化身。",
+     "speech": null,
+     "start": 616.707,
+     "end": 622.392
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十二代祖，袁退安，貴州人，元始天尊化身。",
+     "speech": null,
+     "start": 622.992,
+     "end": 628.541
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十三代祖，楊還虛，成都人，南海古佛化身。",
+     "speech": null,
+     "start": 629.141,
+     "end": 634.67
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十三代祖，徐還無，成都人，彌勒古佛化身。",
+     "speech": null,
+     "start": 635.27,
+     "end": 640.795
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "楊徐二祖，替眾生頂劫，袁祖復選五行老祖暫任道統，如左：",
+     "speech": null,
+     "start": 641.395,
+     "end": 648.249
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "火祖，陳火精，成都人，赤精古佛分靈，掌五行火部之盤，道光乙巳為眾生頂劫，頭懸漢陽府門上示眾，誓願度盡群生，無世不出，今復轉生三祖，續任道脈，普度群生。",
+     "speech": null,
+     "start": 648.849,
+     "end": 667.167
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "木祖，宋木成，湖南人，木公古佛分靈，掌五行木部之盤，亦替眾生頂劫。",
+     "speech": null,
+     "start": 667.767,
+     "end": 675.904
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "土祖，安土道，長沙府人，黃老古佛分靈，掌五行土部之盤。",
+     "speech": null,
+     "start": 676.504,
+     "end": 683.258
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "水祖，彭水德，湖北人，水精古佛分靈，掌五行水部之盤。",
+     "speech": null,
+     "start": 683.858,
+     "end": 690.471
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "金祖，林金秘，四川人，金老古佛分靈，掌五行金部之盤。",
+     "speech": null,
+     "start": 691.071,
+     "end": 697.641
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十四代祖，姚鶴天，山西人，瑤池金母化身。",
+     "speech": null,
+     "start": 698.241,
+     "end": 703.878
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十五代祖，王覺一，青州人，水精古佛化身。",
+     "speech": null,
+     "start": 704.478,
+     "end": 710.022
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十六代祖，劉清虛，青州人，姜太公化身。",
+     "speech": null,
+     "start": 710.622,
+     "end": 716.003
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第十七代祖，路中一，山東人，彌勒古佛化身。",
+     "speech": null,
+     "start": 716.603,
+     "end": 722.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "運轉白陽，彌勒古佛掌天盤，又稱白陽初祖。",
+     "speech": null,
+     "start": 722.7,
+     "end": 727.854
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白陽初祖，路中一，山東人，彌勒古佛化身。",
+     "speech": null,
+     "start": 728.454,
+     "end": 733.647
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白陽二祖，張天然，山東人，濟公古佛化身，原靈火精古佛。",
+     "speech": null,
+     "start": 734.247,
+     "end": 741.149
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白陽二祖，孫慧明，山東人，月慧菩薩化身，原靈水精古佛。",
+     "speech": null,
+     "start": 741.749,
+     "end": 748.722
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白陽三祖，陳圓普，台灣人，火精古佛分靈。",
+     "speech": null,
+     "start": 749.322,
+     "end": 754.615
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白陽三祖，○○○，台灣人，水精古佛分靈。",
+     "speech": "白陽三祖，某某某，台灣人，水精古佛分靈。",
+     "start": 755.215,
+     "end": 760.497
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白陽萬八道脈，水火既濟，二老化身，遞代流傳，三盤祖脈傳燈如是，毋有乖誤。",
+     "speech": null,
+     "start": 761.097,
+     "end": 770.039
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "代代師承心印，一貫真傳，頓法法門，師生有繼。",
+     "speech": null,
+     "start": 770.639,
+     "end": 776.424
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾各有所知，皆大歡喜，發心接線，度眾求道，作禮而退。",
+     "speech": null,
+     "start": 777.024,
+     "end": 783.878
+    }
+   ]
+  }
+ ]
+}

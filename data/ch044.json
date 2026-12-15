@@ -1,0 +1,926 @@
+{
+ "order": 40,
+ "id": 44,
+ "title": "天理品第四十",
+ "audio": "ch044.mp3",
+ "duration": 495.767,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天理品第四十",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.19
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時十方諸佛菩薩摩訶薩，諸天神聖，八部天龍，各地道長携後齊聚泰京，聖宗梵剎，歡沐聖會，領受法旨，普度群生。",
+     "speech": "時十方諸佛菩薩摩訶薩，諸天神聖，八部天龍，各地道掌携後齊聚泰京，聖宗梵剎，歡沐聖會，領受法旨，普度群生。",
+     "start": 2.79,
+     "end": 15.825
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三三三法會遂成，仙佛顯象，以讚盛會，法輪盤旋空中，旋轉不息，八卦爐中，香炷震舞，獻瑞呈祥，得未曾有。",
+     "speech": null,
+     "start": 16.425,
+     "end": 29.083
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時四因成熟，神人興也，大眾歡歌，迎迓祖師升座。",
+     "speech": null,
+     "start": 29.683,
+     "end": 35.697
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "歌唱：如是，如是，十方如來，十方如去，不要徘徊，十字路口，如如去做十方事。",
+     "speech": null,
+     "start": 36.297,
+     "end": 45.503
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "圓普，九蓮，三期天，願一切有情，盡登聖域佛土。",
+     "speech": "圓普，九蓮，三期天，願一切有情，盡登聖域佛度。",
+     "start": 46.103,
+     "end": 51.974
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如是化身，如是應身，與咱在一起，不造生死業，與大家如如回故鄉。",
+     "speech": null,
+     "start": 52.574,
+     "end": 60.309
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：諸子一線相牽，為末着一大事因緣，不遠千里而來，莫非一佛二佛三四五佛，於無量千萬佛，所種善根乎!",
+     "speech": null,
+     "start": 60.909,
+     "end": 72.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天降文運，鼎泰普濟三天，神人共沐，盛會於今，四因成熟，願祖開恩，於此法會題名，天人共沐。",
+     "speech": null,
+     "start": 73.52,
+     "end": 84.324
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉！",
+     "speech": null,
+     "start": 84.924,
+     "end": 86.913
+    },
+    {
+     "text": "誠者諸子，天理通心，於今盛會，名天理法會。",
+     "speech": null,
+     "start": 87.163,
+     "end": 92.551
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "圓融天理中道，無有顛倒是非，若見本然，天理即現。",
+     "speech": null,
+     "start": 93.151,
+     "end": 99.166
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今問諸子，明心見性云何？",
+     "speech": null,
+     "start": 99.766,
+     "end": 103.152
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪貞曰：不失其中，得祖師心印，可以明心見性。",
+     "speech": null,
+     "start": 103.752,
+     "end": 109.498
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：非直心者，寤寐須臾，不離祖師，不罷其欲，不能明心見性。",
+     "speech": null,
+     "start": 110.098,
+     "end": 117.53
+    },
+    {
+     "text": "麗凰！",
+     "speech": null,
+     "start": 117.78,
+     "end": 119.063
+    },
+    {
+     "text": "芬蓮！",
+     "speech": null,
+     "start": 119.313,
+     "end": 120.569
+    },
+    {
+     "text": "於意云何？",
+     "speech": null,
+     "start": 120.819,
+     "end": 122.511
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凰曰：修子不見自性，皆不覓自己過愆故。",
+     "speech": null,
+     "start": 123.111,
+     "end": 128.037
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "蓮曰：無師不說性，不得其門，不得其法，故不能明心見性。",
+     "speech": null,
+     "start": 128.637,
+     "end": 135.456
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：明心非法，成佛更非法，有法者謗佛，佛本自然明心，非以法成就。",
+     "speech": null,
+     "start": 136.056,
+     "end": 144.273
+    },
+    {
+     "text": "世育！",
+     "speech": null,
+     "start": 144.523,
+     "end": 145.841
+    },
+    {
+     "text": "於意云何？",
+     "speech": null,
+     "start": 146.091,
+     "end": 147.783
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "育曰：其妄想心耶，故法非法。",
+     "speech": null,
+     "start": 148.383,
+     "end": 152.152
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：是法非法，非法亦非，亦非非非法，是名非法。",
+     "speech": null,
+     "start": 152.752,
+     "end": 158.582
+    },
+    {
+     "text": "金星！",
+     "speech": null,
+     "start": 158.832,
+     "end": 160.167
+    },
+    {
+     "text": "於意云何？",
+     "speech": null,
+     "start": 160.417,
+     "end": 162.109
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "星曰：今人不識其心，不求其心，不放其心，過乎！",
+     "speech": null,
+     "start": 162.709,
+     "end": 168.762
+    },
+    {
+     "text": "祖若取其心以示其心，使寤其心而現其心，不昧其心，不亦可乎！",
+     "speech": null,
+     "start": 169.012,
+     "end": 176.505
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉！",
+     "speech": null,
+     "start": 177.105,
+     "end": 179.093
+    },
+    {
+     "text": "善哉！",
+     "speech": null,
+     "start": 179.343,
+     "end": 180.661
+    },
+    {
+     "text": "不知心者不知性也，不知性者不知天也，不知天者不知道也。",
+     "speech": null,
+     "start": 180.911,
+     "end": 187.553
+    },
+    {
+     "text": "修子以佛覓佛，故昧本心耳！",
+     "speech": null,
+     "start": 187.803,
+     "end": 191.323
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明心見性，無有功夫，驗於是非。",
+     "speech": null,
+     "start": 191.923,
+     "end": 195.906
+    },
+    {
+     "text": "今之修子，罪人成己，污穢天真，欲求成佛，窮劫不能。",
+     "speech": null,
+     "start": 196.156,
+     "end": 202.55
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎運道盤，新舊交替，紊若鼎沸，修子應知，罪我者，非我者，是成我者也。",
+     "speech": null,
+     "start": 203.15,
+     "end": 211.521
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若見天真，放其心不昧其心，至於不遣其欲，俄而無有罪非，即見逍遙本心。",
+     "speech": null,
+     "start": 212.121,
+     "end": 220.592
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今吾有供果於斯，何果耶？",
+     "speech": null,
+     "start": 221.192,
+     "end": 224.483
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：果后。",
+     "speech": null,
+     "start": 225.083,
+     "end": 227.031
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：大眾嘗乎？",
+     "speech": null,
+     "start": 227.631,
+     "end": 230.09
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：有嘗有未嘗。",
+     "speech": null,
+     "start": 230.69,
+     "end": 233.383
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：世育！",
+     "speech": null,
+     "start": 233.983,
+     "end": 235.971
+    },
+    {
+     "text": "其味何如？",
+     "speech": null,
+     "start": 236.221,
+     "end": 238.009
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "育曰：天使其然，若酸若甜。",
+     "speech": null,
+     "start": 238.609,
+     "end": 242.318
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：忠信！",
+     "speech": null,
+     "start": 242.918,
+     "end": 244.859
+    },
+    {
+     "text": "何如？",
+     "speech": null,
+     "start": 245.109,
+     "end": 246.391
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "信曰：亦若是耳！",
+     "speech": null,
+     "start": 246.991,
+     "end": 249.455
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：嘗者酸甜，自知其味，天使其然。",
+     "speech": null,
+     "start": 250.055,
+     "end": 254.925
+    },
+    {
+     "text": "未嘗者何如？",
+     "speech": null,
+     "start": 255.175,
+     "end": 257.199
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：不知！",
+     "speech": null,
+     "start": 257.799,
+     "end": 259.705
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道可道非常道，不如置其中乎！",
+     "speech": null,
+     "start": 260.305,
+     "end": 264.798
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "身處道盤而心猶遠，若聽其言，不覺其味與。",
+     "speech": null,
+     "start": 265.398,
+     "end": 270.605
+    },
+    {
+     "text": "道不可道者，若覺其味而不可道也，未嚐者聽其言而不覺其味如也。",
+     "speech": null,
+     "start": 270.855,
+     "end": 278.287
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "惟於事突破，則一切無礙。",
+     "speech": null,
+     "start": 278.887,
+     "end": 282.091
+    },
+    {
+     "text": "建作！",
+     "speech": null,
+     "start": 282.341,
+     "end": 283.645
+    },
+    {
+     "text": "於意云何？",
+     "speech": null,
+     "start": 283.895,
+     "end": 285.587
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "作曰：開悟也。",
+     "speech": null,
+     "start": 286.187,
+     "end": 288.39
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉！",
+     "speech": null,
+     "start": 288.99,
+     "end": 290.979
+    },
+    {
+     "text": "悟者融乎明心！",
+     "speech": null,
+     "start": 291.229,
+     "end": 293.403
+    },
+    {
+     "text": "俄而見性。",
+     "speech": null,
+     "start": 293.653,
+     "end": 295.438
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：天理法會，師徒一同，本心顯見，天理流行，是名見性，未審天理對待何如？",
+     "speech": "母曰：天理法會，師徒一同，本心顯見，天理流行，是名見性，未審天理對代何如？",
+     "start": 296.038,
+     "end": 305.304
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：人情。",
+     "speech": null,
+     "start": 305.904,
+     "end": 307.905
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：善哉！",
+     "speech": null,
+     "start": 308.505,
+     "end": 310.474
+    },
+    {
+     "text": "天理對人情。",
+     "speech": null,
+     "start": 310.724,
+     "end": 312.718
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：三六日月換肩，孫祖險蒙災劫，匿於雙十路臺中，今臨泰交接，雙十揚盤，修子歸根，後來居上，臨前弗從，提獎後學，逮捕圓妙，能者可證佛果云云，陷修子不仁不義乎！",
+     "speech": null,
+     "start": 313.318,
+     "end": 332.416
+    },
+    {
+     "text": "紺宇珠宮，考求神仙，豈如斯乎！",
+     "speech": null,
+     "start": 332.666,
+     "end": 336.965
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸眾，天理人情何取？",
+     "speech": null,
+     "start": 337.565,
+     "end": 340.937
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：天理。",
+     "speech": null,
+     "start": 341.537,
+     "end": 343.437
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：天理意何？",
+     "speech": null,
+     "start": 344.037,
+     "end": 346.396
+    },
+    {
+     "text": "吳忠信！",
+     "speech": null,
+     "start": 346.646,
+     "end": 348.136
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "信曰：絕乎對待者也。",
+     "speech": "信曰：絕乎對代者也。",
+     "start": 348.736,
+     "end": 351.658
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：絕之對待，若非人情，安來其名，故名天理。",
+     "speech": "母曰：絕之對代，若非人情，安來其名，故名天理。",
+     "start": 352.258,
+     "end": 358.041
+    },
+    {
+     "text": "晝夜明暗，色空有無，萬象相對，得之其名，修子滯以，棄彼取此，非執天理，則困人情。",
+     "speech": null,
+     "start": 358.291,
+     "end": 368.213
+    },
+    {
+     "text": "圓融慧性，沒有天理，沒有人情，是名天理。",
+     "speech": null,
+     "start": 368.463,
+     "end": 373.421
+    },
+    {
+     "text": "天理之名以人情現，人情之名以天理現，取捨無滯天理，無滯人情，則兩俱無名。",
+     "speech": null,
+     "start": 373.671,
+     "end": 382.326
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：何謂圓融佛性？",
+     "speech": null,
+     "start": 382.926,
+     "end": 385.835
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：諸眾！",
+     "speech": null,
+     "start": 386.435,
+     "end": 388.336
+    },
+    {
+     "text": "凡有慧性者儘可表之。",
+     "speech": null,
+     "start": 388.586,
+     "end": 391.49
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾：表達不一。",
+     "speech": null,
+     "start": 392.09,
+     "end": 394.529
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：以佛覓佛也。",
+     "speech": null,
+     "start": 395.129,
+     "end": 397.688
+    },
+    {
+     "text": "開大冷氣，覺乎？",
+     "speech": null,
+     "start": 397.938,
+     "end": 400.405
+    },
+    {
+     "text": "明乎？",
+     "speech": null,
+     "start": 400.655,
+     "end": 401.871
+    },
+    {
+     "text": "再不明者休息喝茶。",
+     "speech": null,
+     "start": 402.121,
+     "end": 404.822
+    },
+    {
+     "text": "哀哉！",
+     "speech": null,
+     "start": 405.072,
+     "end": 406.374
+    },
+    {
+     "text": "魚在水中不知是水，各自巴掌，看汝痛不痛。",
+     "speech": null,
+     "start": 406.624,
+     "end": 411.748
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：痛。",
+     "speech": null,
+     "start": 412.348,
+     "end": 414.055
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：誰打乎？",
+     "speech": null,
+     "start": 414.655,
+     "end": 416.83
+    },
+    {
+     "text": "誰痛乎？",
+     "speech": null,
+     "start": 417.08,
+     "end": 418.643
+    },
+    {
+     "text": "誰知乎？",
+     "speech": null,
+     "start": 418.893,
+     "end": 420.404
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾：點頭。",
+     "speech": null,
+     "start": 421.004,
+     "end": 423.048
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：棄其人情，滯以天理，亦非天理，惟有妄心，故現天理，更現慧性，兩者所以立名也。",
+     "speech": null,
+     "start": 423.648,
+     "end": 433.372
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "妄心所以有生死，若滯於生死，妄想出世，猶塞出世之道。",
+     "speech": null,
+     "start": 433.972,
+     "end": 440.524
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "圓融慧性，本無生死，滯於出世入世之道，皆入生死輪迴。",
+     "speech": null,
+     "start": 441.124,
+     "end": 447.687
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修者不識本然，滅諸生死，猶入旁門，非吾歷代祖師法門，滅諸生死，不滅生死耳！",
+     "speech": null,
+     "start": 448.287,
+     "end": 457.311
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "入世覺則無有生死，雖生非生，名謂超生；雖死非死，名謂了死。",
+     "speech": null,
+     "start": 457.911,
+     "end": 465.309
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雖名超生了死，實非超生了死，不為超生了死，名超生了死。",
+     "speech": "雖名超生暸死，實非超生暸死，不為超生暸死，名超生暸死。",
+     "start": 465.909,
+     "end": 473.057
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修子不覺，執人情執天理，棄人情棄天理，皆入理障，雖棄是執，不出輪迴。",
+     "speech": null,
+     "start": 473.657,
+     "end": 482.055
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道運交替，突破情理，人情跪哭，令人心酸，人情陷身，隨其下乎？",
+     "speech": null,
+     "start": 482.655,
+     "end": 490.428
+    },
+    {
+     "text": "拔其升乎？",
+     "speech": null,
+     "start": 490.678,
+     "end": 492.511
+    },
+    {
+     "text": "天理人情殊途矣！",
+     "speech": null,
+     "start": 492.761,
+     "end": 495.167
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "order": 56,
+ "id": 60,
+ "title": "護法品第五十六",
+ "audio": "ch060.mp3",
+ "duration": 104.446,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "護法品第五十六",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.323
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時長老林晉成，携後開荒南蠻，監察委員陳錫章志道護法三盤，一行六眾晉謁祖師，伏受法旨。",
+     "speech": "時掌老林晉成，携後開荒南蠻，監察委員陳錫章志道護法三盤，一行六眾晉謁祖師，伏受法旨。",
+     "start": 2.923,
+     "end": 13.358
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：人之生也學無止境，無事不學，天道濟世，何須護法？",
+     "speech": null,
+     "start": 13.958,
+     "end": 20.752
+    },
+    {
+     "text": "陳錫章！",
+     "speech": null,
+     "start": 21.002,
+     "end": 22.598
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：人心惟危也。",
+     "speech": null,
+     "start": 23.198,
+     "end": 25.777
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 26.377,
+     "end": 28.326
+    },
+    {
+     "text": "不率其性所以危。",
+     "speech": null,
+     "start": 28.576,
+     "end": 31.042
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天下有道，聖人不生，無失本然，天道無必要。",
+     "speech": null,
+     "start": 31.642,
+     "end": 36.905
+    },
+    {
+     "text": "汝今志道護法，敕汝為白陽天道三盤護法。",
+     "speech": null,
+     "start": 37.155,
+     "end": 41.997
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：弟子誓死不易其節，遵法旨百叩謝恩！",
+     "speech": null,
+     "start": 42.597,
+     "end": 47.804
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：明其大體也，護法者博學，道所由生也。",
+     "speech": null,
+     "start": 48.404,
+     "end": 53.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昔之盡道而死者，幸莫大焉！",
+     "speech": null,
+     "start": 54.36,
+     "end": 57.935
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "體乎大者，雖曰小學，其學乃大。",
+     "speech": null,
+     "start": 58.535,
+     "end": 62.619
+    },
+    {
+     "text": "學無止境，以是為師，以非為資。",
+     "speech": null,
+     "start": 62.869,
+     "end": 66.839
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "橫逆為煉性之資，貴貨為煉心之資，危急為煉膽之資，美色為煉慾之資，富貴為煉形之資，貧賤為煉志之資，是故日所見遇則學，隨處為黌，可以博學矣！",
+     "speech": null,
+     "start": 67.439,
+     "end": 83.687
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：博學者無需之財，雖富莫費；無需之言，雖閒莫談；無需之事，雖能莫為；無需之得，雖遇莫享。",
+     "speech": null,
+     "start": 84.287,
+     "end": 95.494
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：隨身一冊寶典，在之經驗所得，識字惟勤讀書，見性惟明心地。",
+     "speech": null,
+     "start": 96.094,
+     "end": 103.846
+    }
+   ]
+  }
+ ]
+}

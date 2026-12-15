@@ -1,0 +1,370 @@
+{
+ "order": 69,
+ "id": 73,
+ "title": "菩薩八覺品第六十九",
+ "audio": "ch073.mp3",
+ "duration": 177.823,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "菩薩八覺品第六十九",
+     "speech": null,
+     "start": 0.0,
+     "end": 3.005
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：菩薩出世在世，了心盡心，了願盡願，了道盡道，無畏生死，故離生死。",
+     "speech": null,
+     "start": 3.605,
+     "end": 12.252
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾生修行，出家離世即是逃世，却心又是縛心，欲離生死，故輪轉生死。",
+     "speech": null,
+     "start": 12.852,
+     "end": 21.001
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道理闡之未達，規戒約之未能也。",
+     "speech": null,
+     "start": 21.601,
+     "end": 25.599
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 26.199,
+     "end": 27.893
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "妄心不制  佛心不現",
+     "speech": null,
+     "start": 28.493,
+     "end": 31.138
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "邪心不除  正義不伸",
+     "speech": null,
+     "start": 31.738,
+     "end": 34.353
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "欲心不降  道德不現",
+     "speech": null,
+     "start": 34.953,
+     "end": 37.552
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "根塵不拂  古人本然",
+     "speech": null,
+     "start": 38.152,
+     "end": 40.777
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "極玄妙若平庸，覺悟了如未悟，無心方可近真。",
+     "speech": null,
+     "start": 41.377,
+     "end": 46.793
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：聖子！",
+     "speech": null,
+     "start": 47.393,
+     "end": 49.334
+    },
+    {
+     "text": "法界塵中覺了，一切無位。",
+     "speech": null,
+     "start": 49.584,
+     "end": 52.877
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "吾奉",
+     "speech": null,
+     "start": 53.477,
+     "end": 54.687
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明明上帝無量清虛至尊至聖三界十方萬靈真宰，為天下修子頒佈八覺，以此覺悟，令修子滅無量罪業，證菩提覺道。",
+     "speech": null,
+     "start": 55.287,
+     "end": 67.791
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第一覺：覺財富無常。",
+     "speech": null,
+     "start": 68.391,
+     "end": 71.408
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "發大慈心，貢獻道務，普濟群生。",
+     "speech": null,
+     "start": 72.008,
+     "end": 76.232
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第二覺：覺權勢無常。",
+     "speech": null,
+     "start": 76.832,
+     "end": 79.887
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "發大勇心，護法道盤，扶持天命，伸張真理。",
+     "speech": null,
+     "start": 80.487,
+     "end": 85.719
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第三覺：覺才幹無常。",
+     "speech": null,
+     "start": 86.319,
+     "end": 89.377
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "發大乘心，運用於道中，服務於社會。",
+     "speech": null,
+     "start": 89.977,
+     "end": 94.452
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第四覺：覺外道無常。",
+     "speech": null,
+     "start": 95.052,
+     "end": 98.054
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "發大慧心，遠離外道。",
+     "speech": null,
+     "start": 98.654,
+     "end": 101.498
+    },
+    {
+     "text": "行善布施，有修有行，非正法真宗者，名外道。",
+     "speech": null,
+     "start": 101.748,
+     "end": 107.184
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第五覺：覺天魔無常。",
+     "speech": null,
+     "start": 107.784,
+     "end": 110.753
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "發大覺心，抱樸守拙。",
+     "speech": null,
+     "start": 111.353,
+     "end": 114.37
+    },
+    {
+     "text": "專用心機修辦道者，陷害修子靈根者，陷同修於不義者，名天魔。",
+     "speech": null,
+     "start": 114.62,
+     "end": 121.804
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第六覺：覺所有我無常。",
+     "speech": null,
+     "start": 122.404,
+     "end": 125.594
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "發平等心，一切非我，勿爭勿奪，所有權能捨則捨，所有享受如夢幻泡影。",
+     "speech": null,
+     "start": 126.194,
+     "end": 134.316
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第七覺：覺六親無常。",
+     "speech": null,
+     "start": 134.916,
+     "end": 137.978
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "發精進心，圓滿齊家，父慈子孝，兄友弟恭，夫婦恩愛，不礙天理。",
+     "speech": null,
+     "start": 138.578,
+     "end": 146.092
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第八覺：覺法界無常。",
+     "speech": null,
+     "start": 146.692,
+     "end": 149.661
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "發大悲心，度脫有情，離生死苦厄，願代眾生受無量苦，眾生不盡，不成佛道。",
+     "speech": null,
+     "start": 150.261,
+     "end": 158.928
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "以上八覺，為三期菩薩救生大願船，行者一心清淨，定證無餘涅槃。",
+     "speech": null,
+     "start": 159.528,
+     "end": 167.242
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "菩薩行八覺而無八覺，真空不是空，是故真覺無覺，不了者，莫非爾之閒道人起了心。",
+     "speech": null,
+     "start": 167.842,
+     "end": 177.223
+    }
+   ]
+  }
+ ]
+}

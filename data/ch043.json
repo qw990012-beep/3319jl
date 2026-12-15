@@ -1,0 +1,589 @@
+{
+ "order": 39,
+ "id": 43,
+ "title": "無忍品第三十九",
+ "audio": "ch043.mp3",
+ "duration": 319.432,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無忍品第三十九",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.411
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時三三三丙寅，春節法會，釐開暹畿百家禪，各方道長携後晉謁祖師，沐浴法雨，因各方航機抵達不一，致未齊集，惟堯德道德金剛捷足聖宗圍爐；辭歲賀正如儀，道喜十方，願一切有情，同沐天恩，盡登聖域佛土。",
+     "speech": "時三三三丙寅，春節法會，釐開暹畿百家禪，各方道掌携後晉謁祖師，沐浴法雨，因各方航機抵達不一，致未齊集，惟堯德道德金剛捷足聖宗圍爐；辭歲賀正如儀，道喜十方，願一切有情，同沐天恩，盡登聖域佛度。",
+     "start": 3.011,
+     "end": 25.668
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：今十方神人未齊，法會須待四因成熟，今興也！",
+     "speech": "祖曰：今十方神人未齊，法會須代四因成熟，今興也！",
+     "start": 26.268,
+     "end": 32.549
+    },
+    {
+     "text": "揮毫無忍，以贈諸子，因考劫益頻，修子道心益顯也。",
+     "speech": null,
+     "start": 32.799,
+     "end": 38.806
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傳道授業解惑，非黨教化，故無對待敵心，是心無忍。",
+     "speech": "傳道授業解惑，非黨教化，故無對代敵心，是心無忍。",
+     "start": 39.406,
+     "end": 45.501
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "頃聞聖教某大德，擬欲逮誅圓妙，安知天理所至，天下為公，逮誅非也。",
+     "speech": null,
+     "start": 46.101,
+     "end": 54.049
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鄭子以為欺天而沒天理，非也，洞察者全吾學問也。",
+     "speech": null,
+     "start": 54.649,
+     "end": 60.407
+    },
+    {
+     "text": "明者反求諸己，非學問是何？",
+     "speech": null,
+     "start": 60.657,
+     "end": 64.229
+    },
+    {
+     "text": "修子可鏡。",
+     "speech": null,
+     "start": 64.479,
+     "end": 66.272
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "萬物草木之生也柔脆，其死也枯槁，豈非然乎！",
+     "speech": null,
+     "start": 66.872,
+     "end": 72.22
+    },
+    {
+     "text": "菲馬可斯去位，莫非艾奎諾之死乎！",
+     "speech": null,
+     "start": 72.47,
+     "end": 76.729
+    },
+    {
+     "text": "故天之所惡者，孰能知之耳！",
+     "speech": null,
+     "start": 76.979,
+     "end": 80.546
+    },
+    {
+     "text": "諸子以為如何？",
+     "speech": null,
+     "start": 80.796,
+     "end": 82.898
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昔書法家，皆書之忍，師書之無忍，何謂也？",
+     "speech": null,
+     "start": 83.498,
+     "end": 88.698
+    },
+    {
+     "text": "梁文娌！",
+     "speech": null,
+     "start": 88.948,
+     "end": 90.333
+    },
+    {
+     "text": "林雪貞！",
+     "speech": null,
+     "start": 90.583,
+     "end": 92.086
+    },
+    {
+     "text": "蘇正盛！",
+     "speech": null,
+     "start": 92.336,
+     "end": 93.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "娌曰：忍則有功夫，心之有所負荷也。",
+     "speech": null,
+     "start": 94.5,
+     "end": 98.935
+    },
+    {
+     "text": "不能自然，是以忍之。",
+     "speech": null,
+     "start": 99.185,
+     "end": 102.046
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "貞曰：忍若心頭刺刀，詬詈若無，自性逍遙，忍則無矣！",
+     "speech": null,
+     "start": 102.646,
+     "end": 108.955
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盛曰：忍則內德不達。",
+     "speech": null,
+     "start": 109.555,
+     "end": 112.436
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 113.036,
+     "end": 114.985
+    },
+    {
+     "text": "天道流行，三身自暢，可以無忍矣！",
+     "speech": null,
+     "start": 115.235,
+     "end": 119.449
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道長忠信！",
+     "speech": "道掌忠信！",
+     "start": 120.049,
+     "end": 121.902
+    },
+    {
+     "text": "職司電力工程師乎？",
+     "speech": null,
+     "start": 122.152,
+     "end": 124.784
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "信曰：然！",
+     "speech": null,
+     "start": 125.384,
+     "end": 127.189
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：電光可使人間光明否？",
+     "speech": null,
+     "start": 127.789,
+     "end": 131.354
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "信曰：可以！",
+     "speech": null,
+     "start": 131.954,
+     "end": 133.908
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：人間光明，惟心燈也，心燈不亮，雖明是暗，諺云：社會黑暗，非也，人心黑暗耳！",
+     "speech": null,
+     "start": 134.508,
+     "end": 144.317
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "諸子引燃心燈，照亮人寰，於一切有情，心燈相照，雖處黑暗，亦是光明。",
+     "speech": null,
+     "start": 144.917,
+     "end": 153.122
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心燈光明，天堂路現，心燈黑暗，地獄門開，於一切境無忍，心燈可啟。",
+     "speech": null,
+     "start": 153.722,
+     "end": 161.813
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人無忍，賢人有忍，凡夫無忍。",
+     "speech": null,
+     "start": 162.413,
+     "end": 166.368
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人無忍者從容無有負荷，賢人有忍者心上一把刀，凡夫無忍者往來敵對還報。",
+     "speech": null,
+     "start": 166.968,
+     "end": 175.401
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今問諸子，天見乎？",
+     "speech": null,
+     "start": 176.001,
+     "end": 178.649
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：見。",
+     "speech": null,
+     "start": 179.249,
+     "end": 180.968
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天高知多少？",
+     "speech": null,
+     "start": 181.568,
+     "end": 184.228
+    },
+    {
+     "text": "文娌！",
+     "speech": null,
+     "start": 184.478,
+     "end": 185.632
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "娌曰：無量無邊，遼闊微妙，莫測高深。",
+     "speech": null,
+     "start": 186.232,
+     "end": 190.848
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：不知天者亦不知泰畿面師，世育以為如何？",
+     "speech": null,
+     "start": 191.448,
+     "end": 196.992
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "育曰：天之謂天者所以不可度也。",
+     "speech": null,
+     "start": 197.592,
+     "end": 201.542
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天高知多少？",
+     "speech": null,
+     "start": 202.142,
+     "end": 204.802
+    },
+    {
+     "text": "思永！",
+     "speech": null,
+     "start": 205.052,
+     "end": 206.314
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "永曰：東方虛空不可思量，南西北方虛空亦不可思量。",
+     "speech": null,
+     "start": 206.914,
+     "end": 213.041
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：眾以為如何？",
+     "speech": null,
+     "start": 213.641,
+     "end": 216.206
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "信曰：無量空間無形，凡所有相，星斗運行，不足以代表天也。",
+     "speech": null,
+     "start": 216.806,
+     "end": 223.909
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坤成曰：人之周圍十方。",
+     "speech": null,
+     "start": 224.509,
+     "end": 227.687
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "貞曰：天之無形不可見，良心顯現，則見是天。",
+     "speech": null,
+     "start": 228.287,
+     "end": 233.816
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 234.416,
+     "end": 236.365
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 236.615,
+     "end": 237.892
+    },
+    {
+     "text": "良心顯現，是法平等，無有高下，性見天見耳！",
+     "speech": null,
+     "start": 238.142,
+     "end": 243.65
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，何謂佛眼？",
+     "speech": null,
+     "start": 244.25,
+     "end": 247.051
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "娌曰：佛心所出，則是佛眼。",
+     "speech": null,
+     "start": 247.651,
+     "end": 251.335
+    },
+    {
+     "text": "心邪眼邪，心正眼正，五眼之所以隨心也。",
+     "speech": null,
+     "start": 251.585,
+     "end": 256.631
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：萬法惟心，本無佛眼，因有眾生故。",
+     "speech": null,
+     "start": 257.231,
+     "end": 262.096
+    },
+    {
+     "text": "心有所染色，所見是色。",
+     "speech": null,
+     "start": 262.346,
+     "end": 265.497
+    },
+    {
+     "text": "昔一和尚，救人之心，背女渡江，人見而非之，以為和尚不戒，是人肉眼故，不透聖人之心。",
+     "speech": null,
+     "start": 265.747,
+     "end": 275.749
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛魔並降，何殊？",
+     "speech": null,
+     "start": 276.349,
+     "end": 278.868
+    },
+    {
+     "text": "起心無邪，內外圓滿，名謂佛。",
+     "speech": null,
+     "start": 279.118,
+     "end": 282.899
+    },
+    {
+     "text": "動靜造作，雖善是凡。",
+     "speech": null,
+     "start": 283.149,
+     "end": 286.244
+    },
+    {
+     "text": "坑人詬詈，猶遠於佛。",
+     "speech": null,
+     "start": 286.494,
+     "end": 289.343
+    },
+    {
+     "text": "若見自性，佛自現前，佛魔不於人言而有所改變，佛之謂佛，魔之謂魔，皆惟心地所現。",
+     "speech": null,
+     "start": 289.593,
+     "end": 299.543
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師若脫劫，九蓮聖經，照耀人寰，心燈相照，三三歸九，是故九卷，逐次法會以留後世，以照萬八，今贈諸子無忍，明者無有敵心對待。",
+     "speech": "師若脫劫，九蓮聖經，照耀人寰，心燈相照，三三歸九，是故九卷，逐次法會以留後世，以照萬八，今贈諸子無忍，明者無有敵心對代。",
+     "start": 300.143,
+     "end": 314.777
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾皆大歡喜，作禮休息。",
+     "speech": null,
+     "start": 315.377,
+     "end": 318.832
+    }
+   ]
+  }
+ ]
+}

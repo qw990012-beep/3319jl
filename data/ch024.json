@@ -1,0 +1,572 @@
+{
+ "order": 20,
+ "id": 24,
+ "title": "知命品第二十",
+ "audio": "ch024.mp3",
+ "duration": 356.661,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "知命品第二十",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.089
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "老水還潮，達摩西來，一花開五葉，白馬火宅，三六臨臺，十九開泰，水風井臨止癸亥，數拾萬張子孫孩，未審何從？",
+     "speech": "老水環潮，達摩西來，一花開五葉，白馬火宅，三六臨臺，十九開泰，水風井臨止癸亥，數拾萬張子孫孩，未審何從？",
+     "start": 2.689,
+     "end": 15.631
+    },
+    {
+     "text": "知命者捷足登泰得安穩，不知命者三三七八半路送。",
+     "speech": null,
+     "start": 15.881,
+     "end": 21.632
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "開元殿中，修子數百，知數演易者有徐光如、林晉成，光如年七十有一，博覽經書，熟悉易理，演卦知數，火風鼎運始於下元甲子，民國七十有三，雙春雙水，又閏雙十，雙聖登泰，普度三天甲子鼎運，欲達真詮，盡從此運依歸真祖，乾坤有定矣！",
+     "speech": null,
+     "start": 22.232,
+     "end": 48.377
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如、成觀天之象，木子出世於甲子，甲天干木，子地支子，是謂木子出世鼎運，南方丙丁以木巽火，照耀人寰，是謂鼎，南下尋訪，得逢鶴生引晉，結伴廖大慶等，同謁三祖於泰京廬撫樓林中，伏受法旨。",
+     "speech": null,
+     "start": 48.977,
+     "end": 70.093
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時道長鶴生、道師光如、晉成、堂主大慶等眾，頂禮三祖，願聞法要，祖令師母作言。",
+     "speech": "時道掌鶴生、道師光如、晉成、堂主大慶等眾，頂禮三祖，願聞法要，祖令師母作言。",
+     "start": 70.693,
+     "end": 80.236
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是君子者識透天時道運，是君子者覺天地不言好生之德，是故法天地無為而行者是謂菩薩。",
+     "speech": "母曰：是君子者識透天時道運，是君子者覺天地不言好生之德，是故法天地無惟而行者是謂菩薩。",
+     "start": 80.836,
+     "end": 91.406
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地無為長養萬物，菩薩無為拯溺群生。",
+     "speech": "天地無惟長養萬物，菩薩無惟拯溺群生。",
+     "start": 92.006,
+     "end": 96.723
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今授法旨，道師之責，須行菩薩之行。",
+     "speech": null,
+     "start": 97.323,
+     "end": 101.987
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "吾今問汝，修道士可造生死業否？",
+     "speech": null,
+     "start": 102.587,
+     "end": 106.63
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：不也。",
+     "speech": null,
+     "start": 107.23,
+     "end": 109.146
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：生死之業，其意云何？",
+     "speech": null,
+     "start": 109.746,
+     "end": 113.339
+    },
+    {
+     "text": "晉成！",
+     "speech": null,
+     "start": 113.589,
+     "end": 114.944
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：要脫輪迴，要現道心，要見自性，即脫生死業。",
+     "speech": null,
+     "start": 115.544,
+     "end": 121.805
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：如是！",
+     "speech": null,
+     "start": 122.405,
+     "end": 124.333
+    },
+    {
+     "text": "非是！",
+     "speech": null,
+     "start": 124.583,
+     "end": 125.918
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "生死之業，其意云何？",
+     "speech": null,
+     "start": 126.518,
+     "end": 129.46
+    },
+    {
+     "text": "鶴生！",
+     "speech": null,
+     "start": 129.71,
+     "end": 131.004
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "生曰：違天背理，不律天時，不遵天命，逆道運者不足觀其修持，皆入生死業中。",
+     "speech": null,
+     "start": 131.604,
+     "end": 140.556
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：如是！",
+     "speech": null,
+     "start": 141.156,
+     "end": 143.084
+    },
+    {
+     "text": "非是！",
+     "speech": null,
+     "start": 143.334,
+     "end": 144.669
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "生死之業，其意云何？",
+     "speech": null,
+     "start": 145.269,
+     "end": 148.211
+    },
+    {
+     "text": "光如！",
+     "speech": null,
+     "start": 148.461,
+     "end": 149.819
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：要能自然無為，要得祖師證道，非三界六道福報，要自性直行。",
+     "speech": "如曰：要能自然無惟，要得祖師證道，非三界六道福報，要自性直行。",
+     "start": 150.419,
+     "end": 158.213
+    },
+    {
+     "text": "道心顯現，即脫生死業中。",
+     "speech": null,
+     "start": 158.463,
+     "end": 162.104
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：如是！",
+     "speech": null,
+     "start": 162.704,
+     "end": 164.632
+    },
+    {
+     "text": "非是！",
+     "speech": null,
+     "start": 164.882,
+     "end": 166.217
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "生死之業，其意云何？",
+     "speech": null,
+     "start": 166.817,
+     "end": 169.759
+    },
+    {
+     "text": "大慶！",
+     "speech": null,
+     "start": 170.009,
+     "end": 171.339
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "慶曰：心有所縛，凡業之纏，困於五行八卦陣中，皆不出輪迴，困於生死業中也。",
+     "speech": null,
+     "start": 171.939,
+     "end": 180.923
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：如是！",
+     "speech": null,
+     "start": 181.523,
+     "end": 183.451
+    },
+    {
+     "text": "非是！",
+     "speech": null,
+     "start": 183.701,
+     "end": 185.036
+    },
+    {
+     "text": "母今語汝，大眾諦聽：",
+     "speech": null,
+     "start": 185.286,
+     "end": 188.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "為求超生了死，則造生死業。",
+     "speech": "為求超生暸死，則造生死業。",
+     "start": 188.72,
+     "end": 192.464
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "有得道有證道，則造生死業。",
+     "speech": null,
+     "start": 193.064,
+     "end": 196.589
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "有去惡有從善，則造生死業。",
+     "speech": null,
+     "start": 197.189,
+     "end": 200.849
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "有      功      有     德，則造生死業。",
+     "speech": null,
+     "start": 201.449,
+     "end": 204.532
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "有        法       對    治，則造生死業。",
+     "speech": null,
+     "start": 205.132,
+     "end": 208.287
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自性自然，本自具足，不生不滅，何來超生了死？",
+     "speech": "自性自然，本自具足，不生不滅，何來超生暸死？",
+     "start": 208.887,
+     "end": 214.693
+    },
+    {
+     "text": "無以有立名，超生以入死立名，故求不得。",
+     "speech": null,
+     "start": 214.943,
+     "end": 219.765
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自性清淨，本自絕塵，本來是佛，何來得道？",
+     "speech": null,
+     "start": 220.365,
+     "end": 225.673
+    },
+    {
+     "text": "何來證道？",
+     "speech": null,
+     "start": 225.923,
+     "end": 227.628
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自性本無善惡，諸惡莫作，眾善奉行，皆非性之直用，既無善惡，何來去惡？",
+     "speech": null,
+     "start": 228.228,
+     "end": 236.56
+    },
+    {
+     "text": "何來從善？",
+     "speech": null,
+     "start": 236.81,
+     "end": 238.575
+    },
+    {
+     "text": "性絕善惡，何用從去？",
+     "speech": null,
+     "start": 238.825,
+     "end": 241.8
+    },
+    {
+     "text": "身中無疾，何用求醫？",
+     "speech": null,
+     "start": 242.05,
+     "end": 244.979
+    },
+    {
+     "text": "不嗜酒不戒酒，不迷色不戒色。",
+     "speech": null,
+     "start": 245.229,
+     "end": 249.033
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自性體用如如，一塵不染，清淨無垢，修子迷真，以染功德，修子逐妄，以染道果，返樸歸真，無功德可言耶！",
+     "speech": null,
+     "start": 249.633,
+     "end": 261.312
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自性絕對，獨立不改，無有對待，故無對治。",
+     "speech": "自性絕對，獨立不改，無有對代，故無對治。",
+     "start": 261.912,
+     "end": 266.939
+    },
+    {
+     "text": "無有一法可用，有法成道便是謗佛，不加工，不造作，不作大乘者說，不作小乘者說，不以法縛他，則不用法度他。",
+     "speech": null,
+     "start": 267.189,
+     "end": 279.499
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今大眾中，學問懸殊，性無等差。",
+     "speech": null,
+     "start": 280.099,
+     "end": 284.291
+    },
+    {
+     "text": "博學不行，則學無用，不學能行，若是學也。",
+     "speech": null,
+     "start": 284.541,
+     "end": 289.849
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "君子學以致其用，名謂德。",
+     "speech": null,
+     "start": 290.449,
+     "end": 293.74
+    },
+    {
+     "text": "小人學不致其用，名謂不德，道之賊也。",
+     "speech": null,
+     "start": 293.99,
+     "end": 298.687
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "博學至誠，菩薩之行。",
+     "speech": null,
+     "start": 299.287,
+     "end": 302.344
+    },
+    {
+     "text": "博學不誠，雖智是愚，反古之道也。",
+     "speech": null,
+     "start": 302.594,
+     "end": 306.906
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不學能誠，雖愚是智，是故博則不博，不博則博，以是名耳！",
+     "speech": null,
+     "start": 307.506,
+     "end": 314.494
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二盤幾十春秋修持，今接三盤，惟盼開花結果，只從不縛自己，覓出原始知音，顯現汝己，自見汝己，流露汝己，汝之本來面目，虛空同自在，則不必修道，眾等明乎？",
+     "speech": null,
+     "start": 315.094,
+     "end": 332.517
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：聖意明耶。",
+     "speech": null,
+     "start": 333.117,
+     "end": 335.551
+    },
+    {
+     "text": "今得聖示，不虛今生，歡喜涕泣，恨過去修持數十春秋，至今得悟聖諦，法身清淨，以法縛佛，不得了，不得了。",
+     "speech": null,
+     "start": 335.801,
+     "end": 348.091
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "跪誓今後決為群生，決為三盤，不遺餘力，以報上天，以報祖師。",
+     "speech": null,
+     "start": 348.691,
+     "end": 356.061
+    }
+   ]
+  }
+ ]
+}

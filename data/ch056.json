@@ -1,0 +1,418 @@
+{
+ "order": 52,
+ "id": 56,
+ "title": "坎離正法品第五十二",
+ "audio": "ch056.mp3",
+ "duration": 208.253,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坎離正法品第五十二",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.828
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：養育子女，宜與何酪為佳？",
+     "speech": null,
+     "start": 3.428,
+     "end": 7.273
+    },
+    {
+     "text": "道德牌否！",
+     "speech": null,
+     "start": 7.523,
+     "end": 9.262
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：更有甚否？",
+     "speech": null,
+     "start": 9.862,
+     "end": 12.248
+    },
+    {
+     "text": "林雪貞！",
+     "speech": null,
+     "start": 12.498,
+     "end": 14.001
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "貞曰：母乳也。",
+     "speech": null,
+     "start": 14.601,
+     "end": 16.686
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 17.286,
+     "end": 19.234
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 19.484,
+     "end": 20.761
+    },
+    {
+     "text": "遠祖者不得也。",
+     "speech": null,
+     "start": 21.011,
+     "end": 23.045
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：徵問諸子，坎離之義云何？",
+     "speech": null,
+     "start": 23.645,
+     "end": 27.582
+    },
+    {
+     "text": "吳忠信！",
+     "speech": null,
+     "start": 27.832,
+     "end": 29.323
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "信曰：坎為北方水，離為南方火。",
+     "speech": null,
+     "start": 29.923,
+     "end": 33.956
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：其用云何？",
+     "speech": null,
+     "start": 34.556,
+     "end": 36.972
+    },
+    {
+     "text": "徐光如！",
+     "speech": null,
+     "start": 37.222,
+     "end": 38.818
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：坎者陰中有陽，離則陽中有陰。",
+     "speech": null,
+     "start": 39.418,
+     "end": 43.899
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：坎離者代乾坤而用也。",
+     "speech": null,
+     "start": 44.499,
+     "end": 47.991
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：吳忠信道長，精研五行易理，坎離代乾坤而用，爾以為如何？",
+     "speech": "祖曰：吳忠信道掌，精研五行易理，坎離代乾坤而用，爾以為如何？",
+     "start": 48.591,
+     "end": 55.961
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "信曰：無違也。",
+     "speech": null,
+     "start": 56.561,
+     "end": 58.725
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：先天四正，乾坤坎離，後天四正，坎離震兌。",
+     "speech": null,
+     "start": 59.325,
+     "end": 65.408
+    },
+    {
+     "text": "先天為體，後天為用。",
+     "speech": null,
+     "start": 65.658,
+     "end": 68.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "先天乾南坤北，後天離南坎北，離居乾位，坎居坤位，所以代乾坤而用也。",
+     "speech": null,
+     "start": 69.16,
+     "end": 77.289
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是以人道之大用，男離以為乾道，女坎以為坤道，修子知所先後，則近道矣！",
+     "speech": "是以人道之大用，男離以為前道，女坎以為坤道，修子知所先後，則近道矣！",
+     "start": 77.889,
+     "end": 86.066
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "法會繼續，願祖再賜品名，充滿法喜。",
+     "speech": null,
+     "start": 86.666,
+     "end": 91.206
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：",
+     "speech": null,
+     "start": 91.806,
+     "end": 93.031
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自性無優劣　　動心有分別",
+     "speech": null,
+     "start": 93.631,
+     "end": 96.716
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "迷情顯慧日　　所以正法現",
+     "speech": null,
+     "start": 97.316,
+     "end": 100.481
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今之師徒法會心印問答以名坎離正法品。",
+     "speech": null,
+     "start": 101.081,
+     "end": 105.742
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：合天地之道，名正法。",
+     "speech": null,
+     "start": 106.342,
+     "end": 109.737
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "乾道以離為用，中虛也。",
+     "speech": "前道以離為用，中虛也。",
+     "start": 110.337,
+     "end": 113.394
+    },
+    {
+     "text": "上下奇而剛健之象，中虛偶而柔順之德，是故乾道雖剛必柔，離之德也。",
+     "speech": "上下奇而剛健之象，中虛偶而柔順之德，是故前道雖剛必柔，離之德也。",
+     "start": 113.644,
+     "end": 121.735
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坤道以坎為用，中滿也。",
+     "speech": null,
+     "start": 122.335,
+     "end": 125.337
+    },
+    {
+     "text": "上下偶而柔順之象，中滿奇而剛健之德，是故坤道雖柔必剛，坎之德也。",
+     "speech": null,
+     "start": 125.587,
+     "end": 133.595
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "兩者不失，則乾道勇而不失智仁，坤道仁而不失智勇，坎離之德全矣！",
+     "speech": "兩者不失，則前道勇而不失智仁，坤道仁而不失智勇，坎離之德全矣！",
+     "start": 134.195,
+     "end": 141.866
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：諸子知所先後，羲皇文王之體用，未審白陽八卦云何？",
+     "speech": null,
+     "start": 142.466,
+     "end": 149.285
+    },
+    {
+     "text": "徐道長光如！",
+     "speech": "徐道掌光如！",
+     "start": 149.535,
+     "end": 151.591
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：卦象轉度九十也。",
+     "speech": null,
+     "start": 152.191,
+     "end": 155.347
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：其意云何？",
+     "speech": null,
+     "start": 155.947,
+     "end": 158.381
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "氣數所趕，非在人力，卦象若順，三才安矣！",
+     "speech": null,
+     "start": 158.981,
+     "end": 164.354
+    },
+    {
+     "text": "時至軸心變化，日出南方，沉之北方，一日十八時辰，一年十八月，南北冰山釋，若今之東西，人物居之，冰山釋人物易形，三期末劫也。",
+     "speech": null,
+     "start": 164.604,
+     "end": 179.186
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：所謂天變地變人變，惟其常不變，人招災禍者違乎其道也。",
+     "speech": null,
+     "start": 179.786,
+     "end": 187.13
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "剛柔相濟，水火不相射，則順性命之理，窮理盡性以至於命，名坎離正法。",
+     "speech": null,
+     "start": 187.73,
+     "end": 195.839
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人心熾慾，坤道以中滿之健，乾道以中虛之柔，則可以合德，如是者不待坎離正法，坎離自然復位乾坤矣！",
+     "speech": "人心熾慾，坤道以中滿之健，前道以中虛之柔，則可以合德，如是者不代坎離正法，坎離自然復位乾坤矣！",
+     "start": 196.439,
+     "end": 207.653
+    }
+   ]
+  }
+ ]
+}

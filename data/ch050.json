@@ -1,0 +1,255 @@
+{
+ "order": 46,
+ "id": 50,
+ "title": "神功品第四十六",
+ "audio": "ch050.mp3",
+ "duration": 185.078,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "神功品第四十六",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.474
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "樹仁覺悟祖師禪語，微妙甚深，眾生問佛，佛又問誰！",
+     "speech": null,
+     "start": 3.074,
+     "end": 9.295
+    },
+    {
+     "text": "人天、天人之道，不亦己乎。",
+     "speech": null,
+     "start": 9.545,
+     "end": 13.012
+    },
+    {
+     "text": "欲求印證坎離交媾之道，曰：任督交會於人中承漿，道之水火既濟乎？",
+     "speech": null,
+     "start": 13.262,
+     "end": 20.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：任督交會，心腎相濟，名坎離交媾，修者不知有為之濟非真。",
+     "speech": null,
+     "start": 21.5,
+     "end": 29.023
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：弟子今明一真一切真，一假一切假，凡所有為法，如夢幻泡影，如露亦如電。",
+     "speech": null,
+     "start": 29.623,
+     "end": 38.376
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：至於無有造作，即見本然，無既濟之名，如是無坎離可煉，所以無名，無無名，名真水火既濟，理氣象於心自見。",
+     "speech": null,
+     "start": 38.976,
+     "end": 51.596
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：天道所至，若天地以養萬物，故有濟世，願祖教授神功，以惠群生全生。",
+     "speech": null,
+     "start": 52.196,
+     "end": 60.819
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：仁！",
+     "speech": null,
+     "start": 61.419,
+     "end": 63.126
+    },
+    {
+     "text": "濟世之心如是名也，煉者非清心寡欲，走火入魔，反害其身，知乎！",
+     "speech": null,
+     "start": 63.376,
+     "end": 70.848
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：願遵教益。",
+     "speech": null,
+     "start": 71.448,
+     "end": 73.902
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：仁！",
+     "speech": null,
+     "start": 74.502,
+     "end": 76.209
+    },
+    {
+     "text": "爾知生死之命，各有定數，其數因果，煉功之養生，雖可袪病延年，而是不致枉死而已，不奪因果定數。",
+     "speech": null,
+     "start": 76.459,
+     "end": 87.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "功名九蓮，紫白也，學而雖可濟世，莫混天道普收宗旨。",
+     "speech": null,
+     "start": 88.1,
+     "end": 94.532
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "九蓮神功九則，無極而太極，以至三陽旋轉坤乾，歸真返樸。",
+     "speech": null,
+     "start": 95.132,
+     "end": 102.148
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一則調息運化：致虛極，復歸嬰兒，噓吸運化，去臟積毒，龜納胎息，暢通任脈，開闔歸田，以蓄元氣，三天一氣，一貫周天。",
+     "speech": null,
+     "start": 102.748,
+     "end": 116.495
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二則五行運化：貫氣勞宮湧泉，調理五內。",
+     "speech": null,
+     "start": 117.095,
+     "end": 122.046
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三則二炁絪縕：各正其道，聰明耳目，任督相會。",
+     "speech": null,
+     "start": 122.646,
+     "end": 128.303
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "四則河洛運化：一劃開天，經絡舒，河洛佈位，百脈通。",
+     "speech": null,
+     "start": 128.903,
+     "end": 135.347
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五則六合運化：四方上下，舒榮通衛，氣運周天。",
+     "speech": null,
+     "start": 135.947,
+     "end": 141.786
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "六則南極運化：仙鶴滴水，運行奇經，鹿運尾閭，能通督脈。",
+     "speech": null,
+     "start": 142.386,
+     "end": 149.099
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "七則青陽運化：燃燈佛托天按地，運行三界，上下平等。",
+     "speech": null,
+     "start": 149.699,
+     "end": 156.096
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "八則紅陽運化：世尊指天指地，天上天下唯我獨尊，五指栓猿，以齊天心。",
+     "speech": null,
+     "start": 156.696,
+     "end": 164.988
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "九則白陽運化：千手觀音，騎馬點將，馬不停蹄，旋轉坤乾，運行九六，彌勒古佛，開懷現肚，臍開蓮花，皆為普度收圓，神龜胎息，通任會督，水火既濟，紫白之運，返樸歸真。",
+     "speech": null,
+     "start": 165.588,
+     "end": 184.478
+    }
+   ]
+  }
+ ]
+}

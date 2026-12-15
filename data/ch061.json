@@ -1,0 +1,296 @@
+{
+ "order": 57,
+ "id": 61,
+ "title": "五眼品第五十七",
+ "audio": "ch061.mp3",
+ "duration": 155.974,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五眼品第五十七",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.278
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時赤兔夏典，二盤張文運道長屬下點傳師林武雄，知道長啟示，率眾歸根接線復命，晉謁祖師於鼎和佛堂，伏受法旨，普度群生。",
+     "speech": "時赤兔夏典，二盤張文運道掌屬下點傳師林武雄，知道掌啟示，率眾歸根接線復命，晉謁祖師於鼎和佛堂，伏受法旨，普度群生。",
+     "start": 2.878,
+     "end": 17.037
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：聖子！",
+     "speech": null,
+     "start": 17.637,
+     "end": 19.578
+    },
+    {
+     "text": "何以接線歸根？",
+     "speech": null,
+     "start": 19.828,
+     "end": 21.972
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：乃得文運道長啟示也。",
+     "speech": "雄曰：乃得文運道掌啟示也。",
+     "start": 22.572,
+     "end": 26.165
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：於意云何？",
+     "speech": null,
+     "start": 26.765,
+     "end": 29.149
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：吾道長文運，甲子轉盤以來，常常暗示來台開荒當初，曾得孫祖諄諄啟示，時至收起老招牌，從始再起。",
+     "speech": "雄曰：吾道掌文運，甲子轉盤以來，常常暗示來台開荒當初，曾得孫祖諄諄啟示，時至收起老招牌，從始再起。",
+     "start": 29.749,
+     "end": 42.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "吾今已悟，該接三盤從始再起，故吾率眾歸根真宗。",
+     "speech": null,
+     "start": 42.64,
+     "end": 48.788
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：佛與眾生，見地殊焉！",
+     "speech": null,
+     "start": 49.388,
+     "end": 52.955
+    },
+    {
+     "text": "所以肉眼、天眼、慧眼、法眼、佛眼有名。",
+     "speech": null,
+     "start": 53.205,
+     "end": 58.139
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "開泰以來，外匯存底猛增，台幣升值，得未曾有，各報接二連三鼓勵台商：向泰投資，有利可圖。",
+     "speech": null,
+     "start": 58.739,
+     "end": 69.274
+    },
+    {
+     "text": "興起熱潮，其義云何？",
+     "speech": null,
+     "start": 69.524,
+     "end": 72.506
+    },
+    {
+     "text": "林武雄！",
+     "speech": null,
+     "start": 72.756,
+     "end": 74.272
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：泰者三盤也，天象與！",
+     "speech": null,
+     "start": 74.872,
+     "end": 78.546
+    },
+    {
+     "text": "天象與！",
+     "speech": null,
+     "start": 78.796,
+     "end": 80.287
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：向泰投資乎？",
+     "speech": null,
+     "start": 80.887,
+     "end": 83.542
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：然也。",
+     "speech": null,
+     "start": 84.142,
+     "end": 86.108
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：開荒泰北，香蕉可開蓮花，五眼無礙者明，汝今面師，有禮乎？",
+     "speech": null,
+     "start": 86.708,
+     "end": 94.387
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：願獻赤誠之心，死而後已。",
+     "speech": null,
+     "start": 94.987,
+     "end": 99.166
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：汝已入鼎了。",
+     "speech": null,
+     "start": 99.766,
+     "end": 102.23
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：萬物由乎理，發乎氣，見乎色矣，窮者莫負天意師心爾。",
+     "speech": null,
+     "start": 102.83,
+     "end": 109.797
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道本無名，前人傳道而今立教，修子悦已可道可名，莫非非常道乎！",
+     "speech": null,
+     "start": 110.397,
+     "end": 117.875
+    },
+    {
+     "text": "非常名乎！",
+     "speech": null,
+     "start": 118.125,
+     "end": 119.872
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "非前人作孽，天意乎！",
+     "speech": null,
+     "start": 120.472,
+     "end": 123.316
+    },
+    {
+     "text": "道教分乎？",
+     "speech": null,
+     "start": 123.566,
+     "end": 125.351
+    },
+    {
+     "text": "修辦天道，非循理順時者，自遺其咎也。",
+     "speech": null,
+     "start": 125.601,
+     "end": 130.265
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "林武雄！",
+     "speech": null,
+     "start": 130.865,
+     "end": 132.381
+    },
+    {
+     "text": "今賜汝法號為林鼎雄，善會者莫負師心。",
+     "speech": null,
+     "start": 132.631,
+     "end": 137.609
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若前人帶動接線，則鼎泰失義，五眼無殊，無譭與謗則無相輔相成之道。",
+     "speech": null,
+     "start": 138.209,
+     "end": 146.222
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：今得教誨，願循天意法旨，利益群生，皆大歡喜，發大弘願，作禮而回。",
+     "speech": null,
+     "start": 146.822,
+     "end": 155.374
+    }
+   ]
+  }
+ ]
+}

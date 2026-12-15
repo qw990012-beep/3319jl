@@ -1,0 +1,744 @@
+{
+ "order": 60,
+ "id": 64,
+ "title": "普光功德山王如來品第六十",
+ "audio": "ch064.mp3",
+ "duration": 397.521,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "普光功德山王如來品第六十",
+     "speech": null,
+     "start": 0.0,
+     "end": 3.641
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：進德修業，莫顛倒真理，有心出世者無門，所以生生權界。",
+     "speech": null,
+     "start": 4.241,
+     "end": 11.49
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：毀宗立教，譭吾三寶，聲色以愚修子，雖有其位，終無其爵，如此者若築高樓於沙漠之上，不固基址，終必倒塌。",
+     "speech": null,
+     "start": 12.09,
+     "end": 24.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：廢其中欲立其位者，若坐轎欲上天堂，縱經塵劫，不可能也。",
+     "speech": null,
+     "start": 25.3,
+     "end": 32.753
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "黃金埋於塵土之中，歷久不銹，真理雖譭於讒言之下，經久亦不滅，是故真理不可欺，欺者自欺也。",
+     "speech": null,
+     "start": 33.353,
+     "end": 43.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "輕重衡之以秤，是非止於智者，是故進德修業，莫着有色眼鏡。",
+     "speech": null,
+     "start": 44.44,
+     "end": 51.332
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：立正何患影斜，曇霾雖礙日月光照，不礙氣機運行。",
+     "speech": null,
+     "start": 51.932,
+     "end": 58.598
+    },
+    {
+     "text": "白聖心！",
+     "speech": null,
+     "start": 58.848,
+     "end": 60.482
+    },
+    {
+     "text": "修辦大事難乎？",
+     "speech": null,
+     "start": 60.732,
+     "end": 62.942
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心曰：難甚，若知難行易則不為難。",
+     "speech": null,
+     "start": 63.542,
+     "end": 67.801
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：山高可阻鳧鴨，難當高飛雁，人舉其掌，可住陽光昱日，莫當爝爝普照天下。",
+     "speech": null,
+     "start": 68.401,
+     "end": 77.579
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是故大海不能無浪，大道焉能無考，若能從容處變不驚，兢兢誨以不倦，轉念俄而能見老主人，可以立地成佛。",
+     "speech": null,
+     "start": 78.179,
+     "end": 89.743
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：聖子！",
+     "speech": null,
+     "start": 90.343,
+     "end": 92.284
+    },
+    {
+     "text": "普光功德山王如來，其義云何？",
+     "speech": null,
+     "start": 92.534,
+     "end": 96.409
+    },
+    {
+     "text": "陳樹仁！",
+     "speech": null,
+     "start": 96.659,
+     "end": 98.21
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：觀音佛母也。",
+     "speech": null,
+     "start": 98.81,
+     "end": 101.409
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：應知觀音佛母，不可思議威神之力，於過去無量劫中，已作佛竟，號正法明如來。",
+     "speech": null,
+     "start": 102.009,
+     "end": 111.504
+    },
+    {
+     "text": "釋迦牟尼佛曾在其座下，當苦行弟子。",
+     "speech": null,
+     "start": 111.754,
+     "end": 116.478
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "釋尊示現成佛於紅陽之時，佛母反為其弟子，號觀世音菩薩，此謂一佛出世，千佛扶持也。",
+     "speech": null,
+     "start": 117.078,
+     "end": 127.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛說阿彌陀佛滅度之後，佛母觀世音，遞補示現，三十二類應化，遊此娑婆世界，普度三曹，號普光功德山王如來。",
+     "speech": null,
+     "start": 127.62,
+     "end": 140.185
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凡念其名號，一心清淨，俄而即得解脫，是故白陽三寶十字真經，如是。",
+     "speech": null,
+     "start": 140.785,
+     "end": 148.766
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "龍華經：單等雙年雙月雙日時交宮換位。",
+     "speech": null,
+     "start": 149.366,
+     "end": 154.228
+    },
+    {
+     "text": "其義云何？",
+     "speech": null,
+     "start": 154.478,
+     "end": 156.231
+    },
+    {
+     "text": "簡天木！",
+     "speech": null,
+     "start": 156.481,
+     "end": 158.004
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "木曰：雙春雙雨水，卦氣動，道盤交接，所以摘星換斗也。",
+     "speech": null,
+     "start": 158.604,
+     "end": 165.378
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：龍華經：十字真經九葉金蓮，大開普度，天機明傳。",
+     "speech": null,
+     "start": 165.978,
+     "end": 172.724
+    },
+    {
+     "text": "徐光如！",
+     "speech": null,
+     "start": 172.974,
+     "end": 174.571
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 174.821,
+     "end": 176.447
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：吾道三寶十字佛，九蓮開放於斯，明者達用可拜無生，九者離火，金為七赤，蓮則一白水。",
+     "speech": null,
+     "start": 177.047,
+     "end": 187.575
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是十佛治世於斯，三佛會面於斯。",
+     "speech": null,
+     "start": 188.175,
+     "end": 193.249
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：鼎泰之運，烹煉聖賢以事上帝，三盤佛會面於斯。",
+     "speech": null,
+     "start": 193.849,
+     "end": 200.387
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：玉石分判已！",
+     "speech": null,
+     "start": 200.987,
+     "end": 203.614
+    },
+    {
+     "text": "賢魯有殊耳！",
+     "speech": null,
+     "start": 203.864,
+     "end": 205.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "魯之不染，賢者不染，貧之不淫，富者不淫，同道而不同道耳。",
+     "speech": null,
+     "start": 206.42,
+     "end": 213.302
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "魯之不染，貧之不淫，不可以為樸，智有機械，所以人間有道場。",
+     "speech": null,
+     "start": 213.902,
+     "end": 220.929
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "花瓶之花雖豔不久，何也？",
+     "speech": null,
+     "start": 221.529,
+     "end": 224.808
+    },
+    {
+     "text": "無植也。",
+     "speech": null,
+     "start": 225.058,
+     "end": 226.463
+    },
+    {
+     "text": "裝潢之善雖美不德，何也？",
+     "speech": null,
+     "start": 226.713,
+     "end": 229.987
+    },
+    {
+     "text": "非常也。",
+     "speech": null,
+     "start": 230.237,
+     "end": 231.692
+    },
+    {
+     "text": "是故聖人抱樸守拙，不可以為善，不可以為德，名謂善，名為德。",
+     "speech": null,
+     "start": 231.942,
+     "end": 239.055
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖子！",
+     "speech": null,
+     "start": 239.655,
+     "end": 240.925
+    },
+    {
+     "text": "啟戶牖，觀空觀色，其象如何？",
+     "speech": null,
+     "start": 241.175,
+     "end": 245.039
+    },
+    {
+     "text": "翁金鳳！",
+     "speech": null,
+     "start": 245.289,
+     "end": 246.775
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鳳曰：其色藍也。",
+     "speech": null,
+     "start": 247.375,
+     "end": 249.779
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：何謂也？",
+     "speech": null,
+     "start": 250.379,
+     "end": 252.495
+    },
+    {
+     "text": "金鳳！",
+     "speech": null,
+     "start": 252.745,
+     "end": 254.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鳳曰：是人心動而辨其色。",
+     "speech": null,
+     "start": 254.64,
+     "end": 258.007
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：復觀大地，其象如何？",
+     "speech": null,
+     "start": 258.607,
+     "end": 262.182
+    },
+    {
+     "text": "徐光如！",
+     "speech": null,
+     "start": 262.432,
+     "end": 264.028
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：心動則形，心靜則冥。",
+     "speech": null,
+     "start": 264.628,
+     "end": 268.458
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：林斯禮！",
+     "speech": null,
+     "start": 269.058,
+     "end": 271.152
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 271.402,
+     "end": 273.028
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "禮曰：高樓大廈，美侖美奐。",
+     "speech": null,
+     "start": 273.628,
+     "end": 277.123
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：邱豐樹！",
+     "speech": null,
+     "start": 277.723,
+     "end": 279.885
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 280.135,
+     "end": 281.762
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "樹曰：是色非色，非色是色。",
+     "speech": null,
+     "start": 282.362,
+     "end": 286.07
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：曾天盛！",
+     "speech": null,
+     "start": 286.67,
+     "end": 288.905
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 289.155,
+     "end": 290.782
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盛曰：樓則樓，大地則大地已。",
+     "speech": null,
+     "start": 291.382,
+     "end": 295.239
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：白聖心！",
+     "speech": null,
+     "start": 295.839,
+     "end": 298.094
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 298.344,
+     "end": 299.97
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心曰：心動總是塵，塵拂鏡自明，慾去心自清，無慾則無心，天心自諒承。",
+     "speech": null,
+     "start": 300.57,
+     "end": 309.097
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：范正成！",
+     "speech": null,
+     "start": 309.697,
+     "end": 311.912
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 312.162,
+     "end": 313.788
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：凡所有相，皆是虛妄。",
+     "speech": null,
+     "start": 314.388,
+     "end": 318.004
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：劉尊五！",
+     "speech": null,
+     "start": 318.604,
+     "end": 320.738
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 320.988,
+     "end": 322.614
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五曰：心生色生，心靜色滅。",
+     "speech": null,
+     "start": 323.214,
+     "end": 326.948
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：今之法會，心法印證，莫若中秋射虎，燈謎晚會，大眾皆說心，未審諸子覓得心乎？",
+     "speech": null,
+     "start": 327.548,
+     "end": 337.41
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：機械之心，萬劫覓佛不得，諸子若識本心，即現大地一片生老病死景象，如是乎！",
+     "speech": null,
+     "start": 338.01,
+     "end": 347.477
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "邱豐樹！",
+     "speech": null,
+     "start": 348.077,
+     "end": 349.572
+    },
+    {
+     "text": "皆發甚麼心？",
+     "speech": null,
+     "start": 349.822,
+     "end": 351.776
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "樹曰：慈悲之心。",
+     "speech": null,
+     "start": 352.376,
+     "end": 354.875
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：觀世音之心乎！",
+     "speech": null,
+     "start": 355.475,
+     "end": 358.349
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修子不解生老病死無常，生則是死，死則是生，所以生死輪迴。",
+     "speech": null,
+     "start": 358.949,
+     "end": 366.218
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若能觀空觀色，尋聲救苦，不為情縛，爾則是觀世音。",
+     "speech": null,
+     "start": 366.818,
+     "end": 373.131
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "往聖仙佛，觀空觀色，非無情，不為情縛，師尊師母亦若是，不為親情而棄千千萬萬靈根，願諸子觀世音。",
+     "speech": null,
+     "start": 373.731,
+     "end": 385.416
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "法會圓滿，徐光如、尤其祿，領眾謝恩，皆大歡喜，各就崗位，願效觀世音，尋聲救苦，普度群生。",
+     "speech": null,
+     "start": 386.016,
+     "end": 396.921
+    }
+   ]
+  }
+ ]
+}

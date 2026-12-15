@@ -1,0 +1,205 @@
+{
+ "order": 10,
+ "id": 14,
+ "title": "三覺品第十",
+ "audio": "ch014.mp3",
+ "duration": 146.863,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三覺品第十",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.001
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是時居士聽興未減，更求三覺，看來似有考道之意。",
+     "speech": null,
+     "start": 2.601,
+     "end": 8.724
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：大德所問該是本覺，始覺，究竟覺乎？",
+     "speech": null,
+     "start": 9.324,
+     "end": 14.679
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "士曰：然，未審維摩慈悲否？",
+     "speech": null,
+     "start": 15.279,
+     "end": 18.893
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：覺本非覺，惟有妄故，梵語名佛，華語譯覺，是以不到彼岸之筏喻耳！",
+     "speech": null,
+     "start": 19.493,
+     "end": 27.637
+    },
+    {
+     "text": "若病藥之對治，而有覺也。",
+     "speech": null,
+     "start": 27.887,
+     "end": 31.15
+    },
+    {
+     "text": "既言覺名，則有本覺，始覺，究竟覺三義。",
+     "speech": null,
+     "start": 31.4,
+     "end": 36.434
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "覺乃自性般若，如是平等，離一切相，離一切善惡也。",
+     "speech": "覺乃自性鉢惹，如是平等，離一切象，離一切善惡也。",
+     "start": 37.034,
+     "end": 42.885
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如是無有一切相，無一切善惡，故無美醜，若鏡中所照美醜，鏡何美哉！",
+     "speech": "如是無有一切象，無一切善惡，故無美醜，若鏡中所照美醜，鏡何美哉！",
+     "start": 43.485,
+     "end": 51.224
+    },
+    {
+     "text": "鏡何醜哉！",
+     "speech": null,
+     "start": 51.474,
+     "end": 53.279
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "本覺自圓明，人人皆具足，非垢亦非淨，非有更非空，非非有非非空，無有二邊，故不可執，長住彌陀國土，十字街頭，今現說法，如是莊嚴功德，故名淨土。",
+     "speech": "本覺自圓明，人人皆具足，非垢亦非淨，非有更非空，非非有非非空，無有二邊，故不可執，長住彌陀國土，十字街頭，今現說法，如是莊嚴功德，故名淨度。",
+     "start": 53.879,
+     "end": 70.597
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鑽牛腹入馬胎，生死輪迴不殆，可以為天下母，本覺之妙用也。",
+     "speech": null,
+     "start": 71.197,
+     "end": 78.117
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "流之於心名始覺，繫於六根而引六色，一切見聞觸感，無一非從本覺而流，始覺全真本覺流行，始覺蒙蔽妄想閉塞，眾生執妄為真，故有輪迴，是謂眾生。",
+     "speech": null,
+     "start": 78.717,
+     "end": 95.066
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "始覺則本覺流暢，若本覺之謂性，始覺可謂之心，心名阿賴耶也。",
+     "speech": null,
+     "start": 95.666,
+     "end": 103.043
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "六根歸真名真覺，六根執妄名妄覺，直暢直行則無妄覺，名謂如來法身。",
+     "speech": null,
+     "start": 103.643,
+     "end": 111.598
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "至乎洞達諸覺非覺，則見如來真覺，名究竟覺。",
+     "speech": null,
+     "start": 112.198,
+     "end": 117.763
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "簡言本覺性也，始覺心也，究竟覺性心身一貫流暢也。",
+     "speech": null,
+     "start": 118.363,
+     "end": 124.636
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不執覺而覺，覺而不覺，非覺非非覺，如是自由，不妄不覺，三覺亦免，名見如來。",
+     "speech": null,
+     "start": 125.236,
+     "end": 134.537
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時居士心服口服，自薦海南而來，今日聞佛出世，三生有幸，欲明祖處，祖宛轉而別，大眾作禮辭違。",
+     "speech": null,
+     "start": 135.137,
+     "end": 146.263
+    }
+   ]
+  }
+ ]
+}

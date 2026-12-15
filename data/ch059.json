@@ -1,0 +1,151 @@
+{
+ "order": 55,
+ "id": 59,
+ "title": "聖職品第五十五",
+ "audio": "ch059.mp3",
+ "duration": 85.655,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖職品第五十五",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.403
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時禹德總道師賴復成，侍祖於泰京萬林梵剎，待命泰北開荒，師徒談心。",
+     "speech": "時禹德總道師賴復成，侍祖於泰京萬林梵剎，代命泰北開荒，師徒談心。",
+     "start": 3.003,
+     "end": 11.115
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：三盤聖職人事，與二盤職稱何殊？",
+     "speech": null,
+     "start": 11.715,
+     "end": 16.505
+    },
+    {
+     "text": "復成！",
+     "speech": null,
+     "start": 16.755,
+     "end": 18.07
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：弟子所悟，前人所授者名點傳師，祖師親授者名道師。",
+     "speech": null,
+     "start": 18.67,
+     "end": 25.597
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 26.197,
+     "end": 28.145
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 28.395,
+     "end": 29.672
+    },
+    {
+     "text": "非經住世祖師敕命之功高長者，名老前人；經住世祖師敕命之功高長者，名道長，道長則道師長也。",
+     "speech": "非經住世祖師敕命之功高長者，名老前人；經住世祖師敕命之功高長者，名道掌，道掌則道師長也。",
+     "start": 29.922,
+     "end": 40.654
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：經理之聖職云何？",
+     "speech": null,
+     "start": 41.254,
+     "end": 44.369
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道盤聖職，樞機則代祖師率主理綱領三明，主理則代樞機綱領一方，總道長則代主理綱領一支，道師則點道綱領基層也。",
+     "speech": "祖曰：道盤聖職，樞機則代祖師率主理綱領三明，主理則代樞機綱領一方，總道掌則代主理綱領一支，道師則點道綱領基層也。",
+     "start": 44.969,
+     "end": 58.627
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "悟道經論者名經理，解而未覺經論者名講師，代祖師放命者名法王。",
+     "speech": null,
+     "start": 59.227,
+     "end": 66.625
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：今明老前人、點傳師、經理，皆非祖師敕命職稱。",
+     "speech": null,
+     "start": 67.225,
+     "end": 73.528
+    },
+    {
+     "text": "而長老職稱云何？",
+     "speech": "而掌老職稱云何？",
+     "start": 73.778,
+     "end": 76.29
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：四暗也。",
+     "speech": null,
+     "start": 76.89,
+     "end": 79.054
+    },
+    {
+     "text": "三明四暗若居諸迭運，不失其則，天道之總收圓。",
+     "speech": null,
+     "start": 79.304,
+     "end": 85.055
+    }
+   ]
+  }
+ ]
+}

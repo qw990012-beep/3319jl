@@ -1,0 +1,297 @@
+{
+ "order": 18,
+ "id": 22,
+ "title": "知五品第十八",
+ "audio": "ch022.mp3",
+ "duration": 219.413,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "知五品第十八",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.124
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是日曉勤欲求印證，遠道至泰京畿晉謁三祖，乞示偈語一首，祖諭於華南峯揚發，曰：何處不明？",
+     "speech": null,
+     "start": 2.724,
+     "end": 13.195
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：徒兒不敏，願祖指諭：一二三四五，二人守一土，解破其中意，便是西天祖。",
+     "speech": null,
+     "start": 13.795,
+     "end": 22.771
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：迷人學佛，以佛覓佛，終不見佛，似騎牛覓牛，不見牛，不於內心觀照，窮劫不悟，道之障耳！",
+     "speech": null,
+     "start": 23.371,
+     "end": 34.404
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 35.004,
+     "end": 36.699
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "本是西天祖　　如如在中土",
+     "speech": null,
+     "start": 37.299,
+     "end": 40.465
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不破其中意　　執著一至五",
+     "speech": null,
+     "start": 41.065,
+     "end": 44.122
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自性即佛，起心迷妄如雲遮日，是言解破，解則解其昏昧，破則破其蒙蔽，一旦豁然自見本覺，則一切法不用。",
+     "speech": null,
+     "start": 44.722,
+     "end": 56.751
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "曉勤先解爾之見地如何！",
+     "speech": null,
+     "start": 57.351,
+     "end": 60.446
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：弟子曾乞示二道師，一不知，一曰一二三四五，為無字真經口訣，二人守一土為自性玄關聖地，若得三寶，受之真經，是謂得道，如是便成西天佛祖。",
+     "speech": null,
+     "start": 61.046,
+     "end": 77.483
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是其中玄妙，須賴自悟自解，非以外求，誰知真經於自性中，如是妙不可道，故無二理。",
+     "speech": null,
+     "start": 78.083,
+     "end": 88.583
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "具足平等無有深淺，含萬法諸種，如是自然萌遏，執事執理，皆違是妙。",
+     "speech": null,
+     "start": 89.183,
+     "end": 96.995
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一二三四五，誰知天地萬物，惟其五生生不息，日月星辰週行不殆，至聖夫子，吾十有五而志於學，不離乎五也。",
+     "speech": null,
+     "start": 97.595,
+     "end": 109.465
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明乎五，行乎五，出乎五，超越天地，是謂無上正等正覺。",
+     "speech": null,
+     "start": 110.065,
+     "end": 116.562
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無五易不成，是以夫子五十以學易，五十又相關，十統四端，其有五故兼萬善也。",
+     "speech": null,
+     "start": 117.162,
+     "end": 125.809
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "言五解五，知五則破五，名謂解破其中意，不解不破，執乎五，雖知是迷。",
+     "speech": null,
+     "start": 126.409,
+     "end": 134.425
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天五地五，二五相交性命全，萬彙生生，三五凝結貫人天，理氣象一貫流通，合乎自然天理，鬼神之謂德也。",
+     "speech": null,
+     "start": 135.025,
+     "end": 146.556
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五乾元亨利貞，含乎金木水火土，陰陽各具五，交叉構成造化不息；知五明道，守五合道，運五行道，破五離五超乎五，名謂成道。",
+     "speech": null,
+     "start": 147.156,
+     "end": 160.653
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二人守一土，陽五陰五，各正中道大本而不阿，解其妙，破其執，便見西天本源佛祖。",
+     "speech": null,
+     "start": 161.253,
+     "end": 170.584
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五行無為順生，剋制變化，天理自然，學道破相方可見性，至於不必破則是真解破。",
+     "speech": "五行無惟順生，剋制變化，天理自然，學道破相方可見性，至於不必破則是真解破。",
+     "start": 171.184,
+     "end": 180.425
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 181.025,
+     "end": 182.719
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "強名一二三四五　　明者無凡亦無祖",
+     "speech": null,
+     "start": 183.319,
+     "end": 187.184
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不因執著守中土　　立法掃法名解破",
+     "speech": null,
+     "start": 187.784,
+     "end": 191.874
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自然無為遍大千　　虛空妙能體安然",
+     "speech": "自然無惟遍大千　　虛空妙能體安然",
+     "start": 192.474,
+     "end": 196.578
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "誰能證悟自家物　　是名聖佛大羅仙",
+     "speech": null,
+     "start": 197.178,
+     "end": 201.422
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：今日聞此，已悟自性清淨具足能生萬法，聖凡平等不動道場；誰現本來，眾生是佛，誰迷本心，佛亦眾生，眾生若盡，佛亦不言，皆大歡喜，作禮而退。",
+     "speech": null,
+     "start": 202.022,
+     "end": 218.813
+    }
+   ]
+  }
+ ]
+}

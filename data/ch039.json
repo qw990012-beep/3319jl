@@ -1,0 +1,465 @@
+{
+ "order": 35,
+ "id": 39,
+ "title": "三順四願品第三十五",
+ "audio": "ch039.mp3",
+ "duration": 263.735,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三順四願品第三十五",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.969
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時不我與，千里訪師，師徒幾日相聚，法喜充滿，歸程迫切，或承愿，或了愿，真誠隨師轉輪，祖師升座。",
+     "speech": null,
+     "start": 3.569,
+     "end": 14.99
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：乾遵三綱五常，坤守三從四德，雖為人道，則天道之基。",
+     "speech": null,
+     "start": 15.59,
+     "end": 22.774
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "進而處世惟宜，隨祖師旋轉法輪，願吾修子，共成母心，三順四願也。",
+     "speech": null,
+     "start": 23.374,
+     "end": 31.262
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母今問眾，師尊日昨所贈何物？",
+     "speech": null,
+     "start": 31.862,
+     "end": 35.703
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：佛。",
+     "speech": null,
+     "start": 36.303,
+     "end": 38.068
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是佛否？",
+     "speech": null,
+     "start": 38.668,
+     "end": 40.853
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：佛字墨寶。",
+     "speech": null,
+     "start": 41.453,
+     "end": 43.952
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是佛否？",
+     "speech": null,
+     "start": 44.552,
+     "end": 46.737
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：非佛，是紙佛。",
+     "speech": null,
+     "start": 47.337,
+     "end": 50.319
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：或活佛，或死佛，喜雀之意云何？",
+     "speech": null,
+     "start": 50.919,
+     "end": 55.777
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雀曰：明心見性者活佛，良心已昧者死佛。",
+     "speech": null,
+     "start": 56.377,
+     "end": 61.517
+    },
+    {
+     "text": "信士入道三十八載，至今得見活佛，幸甚矣！",
+     "speech": null,
+     "start": 61.767,
+     "end": 67.019
+    },
+    {
+     "text": "大眾福氣，如是幸甚之至！",
+     "speech": null,
+     "start": 67.269,
+     "end": 70.729
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：至於明心見性而無明心見性之縛，是名活佛。",
+     "speech": null,
+     "start": 71.329,
+     "end": 77.315
+    },
+    {
+     "text": "不棄名執，雖佛是假，故是心是佛，是心是法。",
+     "speech": null,
+     "start": 77.565,
+     "end": 83.308
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：行乎三順四願，棄乎三順四願者也。",
+     "speech": null,
+     "start": 83.908,
+     "end": 88.982
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三順者，順天、順聖、順師也。",
+     "speech": null,
+     "start": 89.582,
+     "end": 93.628
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "順天者：順天時道運之延續，順天命，順天心而應人，是為天地立心。",
+     "speech": null,
+     "start": 94.228,
+     "end": 102.201
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "順聖者：順聖佛絕學，順歷代祖師金線道統，而為天道立法。",
+     "speech": null,
+     "start": 102.801,
+     "end": 109.688
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "順師者：順三盤祖師弘願，普度三曹，度盡九六，為生民立命。",
+     "speech": null,
+     "start": 110.288,
+     "end": 117.492
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "四願者，白陽坤道四德願也。",
+     "speech": null,
+     "start": 118.092,
+     "end": 121.677
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坤德願者：願同觀音古佛弘願，天地合德，救苦救難，度盡娑婆，眾生不盡，誓不成佛。",
+     "speech": null,
+     "start": 122.277,
+     "end": 131.928
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坤言願者：願出口般若波羅密，言出為天下法。",
+     "speech": "坤言願者：願出口鉢惹波羅密，言出為天下法。",
+     "start": 132.528,
+     "end": 137.83
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坤容願者：願千百億化身，隨處應現，行為天下則。",
+     "speech": null,
+     "start": 138.43,
+     "end": 144.435
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坤功願者：願化人間為樂國，不為自己求安樂，但願眾生脫苦淵。",
+     "speech": null,
+     "start": 145.035,
+     "end": 152.352
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坤者，純德至柔也，柔而至剛，若水萬割不離，穿貫山谷不懼，納滌污垢，潤澤萬類而不辭，利物不爭，坤德柔而至剛也。",
+     "speech": null,
+     "start": 152.952,
+     "end": 165.504
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不失坤道之本然，雖柔必強，萬物資生，如是厚德載物也。",
+     "speech": null,
+     "start": 166.104,
+     "end": 172.775
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：此生幸甚！",
+     "speech": null,
+     "start": 173.375,
+     "end": 175.849
+    },
+    {
+     "text": "有緣躬聞住世祖師無上法雨滋潤，不虛今生此行，各有明悟，發心四大弘願：",
+     "speech": null,
+     "start": 176.099,
+     "end": 184.613
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾生無邊誓願度",
+     "speech": null,
+     "start": 185.213,
+     "end": 187.609
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "還有什麼我，是誰度？",
+     "speech": null,
+     "start": 188.209,
+     "end": 190.914
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "法門無量誓願學",
+     "speech": null,
+     "start": 191.514,
+     "end": 194.026
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "懈怠者百事無成，惟是心故。",
+     "speech": null,
+     "start": 194.626,
+     "end": 198.211
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "煩惱無盡誓願斷",
+     "speech": null,
+     "start": 198.811,
+     "end": 201.227
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讓他死，是誰死？",
+     "speech": null,
+     "start": 201.827,
+     "end": 204.326
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛道無上誓願成",
+     "speech": null,
+     "start": 204.926,
+     "end": 207.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "性同虛空體，心同虛空界，是誰成？",
+     "speech": null,
+     "start": 208.08,
+     "end": 212.654
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾弘願，永不變心，永不變志，永不退心，永不退志。",
+     "speech": null,
+     "start": 213.254,
+     "end": 219.608
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：二盤則三盤，至於名詞不執時，則直入大道之境，亦無成道之念，名大道無名，若天運行。",
+     "speech": null,
+     "start": 220.208,
+     "end": 230.769
+    },
+    {
+     "text": "大眾作禮謝恩，辭叩如儀，依依難捨師徒情，欲返祖國之邦。",
+     "speech": null,
+     "start": 231.019,
+     "end": 237.845
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "臨行堯德鶴生，大悟修道功果不計，一向辦道獨占鰲頭，願將所辦，功成弗居，均勻七組，以利圖展，普度群生。",
+     "speech": null,
+     "start": 238.445,
+     "end": 250.532
+    },
+    {
+     "text": "無你我之相，犧牲功果不計，以成大智。",
+     "speech": null,
+     "start": 250.782,
+     "end": 255.399
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾皆大歡喜，銘謝堯德；如是堯德，大同盛世，已邁一大步耳！",
+     "speech": null,
+     "start": 255.999,
+     "end": 263.135
+    }
+   ]
+  }
+ ]
+}

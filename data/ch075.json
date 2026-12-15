@@ -1,0 +1,279 @@
+{
+ "order": 71,
+ "id": 75,
+ "title": "閒味禪品第七十一",
+ "audio": "ch075.mp3",
+ "duration": 133.001,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "閒味禪品第七十一",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.695
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五龍法會圓滿，靖心、淨蓮、白雲等回圓妙佛堂，靖心等三人見師為法會勞心費神，備茗以解師勞，茶道言道。",
+     "speech": null,
+     "start": 3.295,
+     "end": 15.287
+    },
+    {
+     "text": "淨蓮請示：在法會中，師欲諸大眾找回放失之本心，復成總道師之飢，何故無有答對？",
+     "speech": null,
+     "start": 15.537,
+     "end": 25.024
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：時復成菩薩無飢，造作之對，非自然流露，故不中。",
+     "speech": null,
+     "start": 25.624,
+     "end": 32.209
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "蓮曰：法會時師問大眾：聖職人事，圓滿使命於何？",
+     "speech": null,
+     "start": 32.809,
+     "end": 38.76
+    },
+    {
+     "text": "眾答不一，祖謂：女媧娘娘煉石補天。",
+     "speech": null,
+     "start": 39.01,
+     "end": 43.325
+    },
+    {
+     "text": "未審其意云何？",
+     "speech": null,
+     "start": 43.575,
+     "end": 45.757
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：老子之損有餘而補不足也。",
+     "speech": null,
+     "start": 46.357,
+     "end": 50.178
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "蓮曰：某日午饍，祖謂靖心曰：料理可口。",
+     "speech": null,
+     "start": 50.778,
+     "end": 55.641
+    },
+    {
+     "text": "靖心聞之喜，曰：願祖師體胖。",
+     "speech": null,
+     "start": 55.891,
+     "end": 59.695
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：靖心願乎？",
+     "speech": null,
+     "start": 60.295,
+     "end": 62.699
+    },
+    {
+     "text": "心：不願。",
+     "speech": null,
+     "start": 62.949,
+     "end": 64.785
+    },
+    {
+     "text": "祖曰：己所不欲勿施於人。",
+     "speech": null,
+     "start": 65.035,
+     "end": 68.25
+    },
+    {
+     "text": "心：師瘦甚矣！",
+     "speech": null,
+     "start": 68.5,
+     "end": 70.765
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聞胖不得，瘦亦不得，如是煉石補天乎？",
+     "speech": null,
+     "start": 71.365,
+     "end": 75.926
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：若是也！",
+     "speech": null,
+     "start": 76.526,
+     "end": 78.676
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時靖心奉牛乳於師前，師提筆揮毫：聲色味香會心即道，風吹幡動觸目皆禪。",
+     "speech": null,
+     "start": 79.276,
+     "end": 87.976
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：其意云何？",
+     "speech": null,
+     "start": 88.576,
+     "end": 91.015
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：牛乳冰涼乎？",
+     "speech": null,
+     "start": 91.615,
+     "end": 94.167
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心曰：須加熱否？",
+     "speech": null,
+     "start": 94.767,
+     "end": 97.271
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：會心即道，觸目皆禪，會乎？",
+     "speech": null,
+     "start": 97.871,
+     "end": 102.075
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "靖心、淨蓮、白雲三人桌上裁紙。",
+     "speech": null,
+     "start": 102.675,
+     "end": 106.834
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：何不取下桌上玻璃，可護刀子無損。",
+     "speech": null,
+     "start": 107.434,
+     "end": 112.385
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三人大笑。",
+     "speech": null,
+     "start": 112.985,
+     "end": 114.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：笑甚麼？",
+     "speech": null,
+     "start": 115.38,
+     "end": 117.441
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心曰：為護刀子，損壞桌面，因小失大，得不償失。",
+     "speech": null,
+     "start": 118.041,
+     "end": 124.021
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：不會眾生以利忘義乎？",
+     "speech": null,
+     "start": 124.621,
+     "end": 128.032
+    },
+    {
+     "text": "從其小體，失其大體，亦若是耳！",
+     "speech": null,
+     "start": 128.282,
+     "end": 132.401
+    }
+   ]
+  }
+ ]
+}

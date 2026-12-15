@@ -1,0 +1,559 @@
+{
+ "order": 45,
+ "id": 49,
+ "title": "陰陽經絡品第四十五",
+ "audio": "ch049.mp3",
+ "duration": 346.183,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "陰陽經絡品第四十五",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.828
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時樹仁為法古今聖賢濟世之心，而白祖師，今祖師出世，普濟三天，群生雖幸得遇而不識陰陽五行順逆之則，縱欲無節，耗損神元，養生無道，願祖師教授弟子，以法陰陽，濟世群生，不妄作勞。",
+     "speech": null,
+     "start": 3.428,
+     "end": 24.017
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：死生有命，養生雖有法，悟者殀壽不二，是法非法也。",
+     "speech": null,
+     "start": 24.617,
+     "end": 31.227
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若法陰陽之自然，不戒不犯，釋之為妙，不約不違，儒之為無聲無臭，不煉不還，道之為無為。",
+     "speech": "若法陰陽之自然，不戒不犯，釋之為妙，不約不違，儒之為無聲無臭，不煉不還，道之為無惟。",
+     "start": 31.827,
+     "end": 42.02
+    },
+    {
+     "text": "人遠其然，所以戒避因果，禮正威儀，煉健身心。",
+     "speech": null,
+     "start": 42.27,
+     "end": 47.852
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地復載而循然，人若如是，名法陰陽，執者猶遠也。",
+     "speech": null,
+     "start": 48.452,
+     "end": 54.331
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：弟子不敏，願聞其要！",
+     "speech": null,
+     "start": 54.931,
+     "end": 58.365
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：陰陽者有相無相，相現於物，無相者道之炁化也；絪縕而萬物化生，鬼神之德，無物不在，知其所止，則其所止，名明體達用。",
+     "speech": "祖曰：陰陽者有象無象，相現於物，無相者道之炁化也；絪縕而萬物化生，鬼神之德，無物不在，知其所止，則其所止，名明體達用。",
+     "start": 58.965,
+     "end": 73.024
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：鬼神之德，人身不外，知止則止之道，未審云何？",
+     "speech": null,
+     "start": 73.624,
+     "end": 79.864
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：知止則止非則止，不則不違名則止。",
+     "speech": null,
+     "start": 80.464,
+     "end": 85.438
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人身陰陽，本於天地陰陽，天地惟此化而五運六氣，人若是惟此化而五臟六腑。",
+     "speech": null,
+     "start": 86.038,
+     "end": 94.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凡天地陰陽，表陽裏陰，外陽內陰，人身背陽腹陰，臟陰腑陽。",
+     "speech": null,
+     "start": 95.32,
+     "end": 102.352
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：敢問五運六氣云何？",
+     "speech": null,
+     "start": 102.952,
+     "end": 106.284
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：五行之氣，行於周天而不息名五運，天地風寒濕燥火熱名六氣，三才惟此。",
+     "speech": null,
+     "start": 106.884,
+     "end": 115.929
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：敢問臟腑云何？",
+     "speech": null,
+     "start": 116.529,
+     "end": 119.463
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：臟者心肝肺脾腎，腑者諸有一而三焦亦一，所以六腑。",
+     "speech": null,
+     "start": 120.063,
+     "end": 126.736
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：腑之六若何？",
+     "speech": null,
+     "start": 127.336,
+     "end": 130.062
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：臟有形而腑無相，身納諸外氣，賴腑以運化，若天地六氣以育萬物也。",
+     "speech": null,
+     "start": 130.662,
+     "end": 138.894
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：敢問三焦之要云何？",
+     "speech": null,
+     "start": 139.494,
+     "end": 142.873
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：水谷之道，氣之所終始也。",
+     "speech": null,
+     "start": 143.473,
+     "end": 147.443
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：如之何？",
+     "speech": null,
+     "start": 148.043,
+     "end": 150.245
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：上焦主納，中焦腐化，下焦主出，各有所司也。",
+     "speech": null,
+     "start": 150.845,
+     "end": 157.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：其位如何？",
+     "speech": null,
+     "start": 157.62,
+     "end": 160.052
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：胃之上者上焦，胃之中脘者中焦，臍之下者下焦，所司不同而根起於命門。",
+     "speech": null,
+     "start": 160.652,
+     "end": 169.688
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "丹田氣動，其原之氣運行而經五臟六腑，通而周天，故三焦名曰原。",
+     "speech": null,
+     "start": 170.288,
+     "end": 178.007
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：三焦水谷之道，上納中化下出，如之何運行原氣於臟腑而及周天？",
+     "speech": null,
+     "start": 178.607,
+     "end": 186.729
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：起於命門也。",
+     "speech": null,
+     "start": 187.329,
+     "end": 189.868
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：敢問丹田之要？",
+     "speech": null,
+     "start": 190.468,
+     "end": 193.325
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道家以為氣海，生命之根，十二經之本，調息而入其所，呼吸精氣，獨立守神，肌肉若一，則暢經絡奇經八脈，達乎養生之道。",
+     "speech": null,
+     "start": 193.925,
+     "end": 208.196
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：願聞經絡與奇經八脈之要。",
+     "speech": null,
+     "start": 208.796,
+     "end": 212.711
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：人立於三才之中，形若天地也。",
+     "speech": null,
+     "start": 213.311,
+     "end": 217.766
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "經有十二，絡有十五，奇經八脈別道奇行，不拘於十二正經。",
+     "speech": null,
+     "start": 218.366,
+     "end": 225.17
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "經直行，而分支而行者絡，兩者皆為臟腑氣化之道也。",
+     "speech": null,
+     "start": 225.77,
+     "end": 231.963
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凡經絡二十有七，若天雨下降，溝渠溢滿，不致泛濫，別道奇行，所以流乎奇經八脈。",
+     "speech": null,
+     "start": 232.563,
+     "end": 241.982
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：願聞其要！",
+     "speech": null,
+     "start": 242.582,
+     "end": 244.913
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：奇經八脈者陽陰二維，陽陰二蹻，衝督任帶也。",
+     "speech": null,
+     "start": 245.513,
+     "end": 251.595
+    },
+    {
+     "text": "道家功夫之重要，八脈其中尤重任督，任前督後，前統諸陰而會陽曰任，後統諸陽而會陰曰督，二脈通百脈通，故道家重以，以為曹溪之路，山徑蹊間。",
+     "speech": null,
+     "start": 251.845,
+     "end": 268.282
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "陽維陰維，維繫陰陽周流諸經也。",
+     "speech": null,
+     "start": 268.882,
+     "end": 272.797
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "陽蹻陰蹻，起於跟中，陽外陰內循行，陽入風池，陰至咽喉。",
+     "speech": null,
+     "start": 273.397,
+     "end": 280.196
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "衝脈若街衢也，起於氣衝，挾臍上行，至通谷而散。",
+     "speech": null,
+     "start": 280.796,
+     "end": 286.836
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "督脈起於腎中，下至長強，貫脊上風府，通腦入齦交，人中會任。",
+     "speech": null,
+     "start": 287.436,
+     "end": 294.918
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "任脈起於海底，出會陰，循臍至膻中，上喉入承漿，繞唇會督。",
+     "speech": null,
+     "start": 295.518,
+     "end": 302.672
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "帶脈者束帶也，起於季脇，週身流行，總束諸脈，勿使妄行。",
+     "speech": null,
+     "start": 303.272,
+     "end": 310.184
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：此煉精化氣否？",
+     "speech": null,
+     "start": 310.784,
+     "end": 313.681
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 314.281,
+     "end": 316.229
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 316.479,
+     "end": 317.756
+    },
+    {
+     "text": "養生也。",
+     "speech": null,
+     "start": 318.006,
+     "end": 319.432
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：如何煉氣化神？",
+     "speech": null,
+     "start": 320.032,
+     "end": 322.936
+    },
+    {
+     "text": "如何煉神還虛？",
+     "speech": null,
+     "start": 323.186,
+     "end": 325.37
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：待其洞房結胎，可以化神。",
+     "speech": "祖曰：代其洞房結胎，可以化神。",
+     "start": 325.97,
+     "end": 330.097
+    },
+    {
+     "text": "還虛者，歸玄以致虛極，無可煉也。",
+     "speech": null,
+     "start": 330.347,
+     "end": 334.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "尋尋無心道人，有心覓不得，無心更頑空。",
+     "speech": null,
+     "start": 335.16,
+     "end": 340.091
+    },
+    {
+     "text": "知己知性，知性知天，眾生問佛，佛又問誰！",
+     "speech": null,
+     "start": 340.341,
+     "end": 345.583
+    }
+   ]
+  }
+ ]
+}

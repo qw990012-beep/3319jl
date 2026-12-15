@@ -1,0 +1,427 @@
+{
+ "order": 62,
+ "id": 66,
+ "title": "非說非理品第六十二",
+ "audio": "ch066.mp3",
+ "duration": 323.647,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "非說非理品第六十二",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.821
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時復成菩薩、尤麗凰、賴淑勳、賴韋秀，在泰北崇明觀音堂聚餐後，閒聊之餘談天說地以興。",
+     "speech": null,
+     "start": 3.421,
+     "end": 13.574
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：誠自二盤迄今三盤開泰，有緣遇佛出世，修辦於正法真宗，萬幸矣！",
+     "speech": null,
+     "start": 14.174,
+     "end": 22.608
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "憶昔處於巽臨修辦，前人諄諄有教無悟，實若盲人騎瞎馬矣！",
+     "speech": null,
+     "start": 23.208,
+     "end": 30.019
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "入鼎之後，祖師法鼓敲開迷子心扉，方知虛室絕塵，煩惱自惹，祖師聖德，參天地化育之瀚，拯浮游而不昧，面聖者更有所感。",
+     "speech": null,
+     "start": 30.619,
+     "end": 43.902
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "秀曰：何感耳？",
+     "speech": null,
+     "start": 44.502,
+     "end": 46.665
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：無可厚非，祖師雖了究竟，實無達也。",
+     "speech": null,
+     "start": 47.265,
+     "end": 52.389
+    },
+    {
+     "text": "其達非道，其行非道，其言非理。",
+     "speech": null,
+     "start": 52.639,
+     "end": 56.596
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "秀曰：菩薩有愧！",
+     "speech": null,
+     "start": 57.196,
+     "end": 59.69
+    },
+    {
+     "text": "吾等難抑五內，祖德穆穆，於緝熙敬止，仰仰威儀，訏謨定命，慈憫示眾慘慘，獅子吼誨之諄諄，是吾法父也。",
+     "speech": null,
+     "start": 59.94,
+     "end": 71.618
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凰曰：菩薩惑乎？",
+     "speech": null,
+     "start": 72.218,
+     "end": 74.717
+    },
+    {
+     "text": "吾聞師達之究竟，其行也道，其言也理，修子若明目聰耳，感於心而無非，法會甘露，有誰不曉！",
+     "speech": null,
+     "start": 74.967,
+     "end": 85.298
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勳曰：祖師峻命于天，綿延歷代祖師心法，以頓迷子矇懵，若言祖師非達非道非理，莫非謗道謗佛，罪過！",
+     "speech": null,
+     "start": 85.898,
+     "end": 97.037
+    },
+    {
+     "text": "罪過！",
+     "speech": null,
+     "start": 97.287,
+     "end": 98.497
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：大德有謬吾言乎？",
+     "speech": null,
+     "start": 99.097,
+     "end": 102.234
+    },
+    {
+     "text": "汝等侍師左右，可請斯語矣！",
+     "speech": null,
+     "start": 102.484,
+     "end": 105.949
+    },
+    {
+     "text": "未審謗佛者誰？",
+     "speech": null,
+     "start": 106.199,
+     "end": 108.409
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "麗凰忿甚喃喃，菩薩惑矣！",
+     "speech": null,
+     "start": 109.009,
+     "end": 112.368
+    },
+    {
+     "text": "菩薩惑矣！",
+     "speech": null,
+     "start": 112.618,
+     "end": 114.362
+    },
+    {
+     "text": "不願續言而退。",
+     "speech": null,
+     "start": 114.612,
+     "end": 116.835
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "秀曰：菩薩顛沛造次必於是，祖師足跡不為自己求安樂，但願眾生脫苦淵，度思天下幾可，豈是凡俗可悟！",
+     "speech": null,
+     "start": 117.435,
+     "end": 129.107
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：休忿！",
+     "speech": null,
+     "start": 129.707,
+     "end": 131.663
+    },
+    {
+     "text": "休忿！",
+     "speech": null,
+     "start": 131.913,
+     "end": 133.175
+    },
+    {
+     "text": "勿起聖凡之見，平心靜氣，方不惑理，祖師賜列門牆之恩，一代聖人，住世活佛，豈能謗耳！",
+     "speech": null,
+     "start": 133.425,
+     "end": 143.485
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人無違，故無達可言，無有造作，故無道可行，行乎自然之常，更無理可說也。",
+     "speech": null,
+     "start": 144.085,
+     "end": 152.921
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人之行，若五行化育之常，自然合乎天德，有說有理，方云謗佛，若天地不言，顯現動靜，不可言不可說，聖人強名曰道也。",
+     "speech": null,
+     "start": 153.521,
+     "end": 166.931
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凡夫執著是非，執著色空，執著有無，執著動靜，體用未得自然流露，心縛其中而性不現，以佛縛佛，所以不見佛。",
+     "speech": null,
+     "start": 167.531,
+     "end": 179.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凡夫修行，不解聖意，不悟聖心，執其兩端，兩相對待。",
+     "speech": "凡夫修行，不解聖意，不悟聖心，執其兩端，兩相對代。",
+     "start": 180.48,
+     "end": 187.03
+    },
+    {
+     "text": "眾生未達，所以見祖之真達，眾生迷昧，所以見祖之覺悟，所以顯現天道，至於無道可修時，名證道已。",
+     "speech": null,
+     "start": 187.28,
+     "end": 198.391
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時韋秀聞言，肺腑沸騰，若當頭棒喝，知三人不解，見地自有等差，自愧不如。",
+     "speech": null,
+     "start": 198.991,
+     "end": 207.445
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三人同行，返回師處，若忿若愧，將復成菩薩之一番切磋經過稟告祖師，以欲平反。",
+     "speech": null,
+     "start": 208.045,
+     "end": 217.162
+    },
+    {
+     "text": "祖微笑。",
+     "speech": null,
+     "start": 217.412,
+     "end": 218.878
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉！",
+     "speech": null,
+     "start": 219.478,
+     "end": 221.466
+    },
+    {
+     "text": "善哉！",
+     "speech": null,
+     "start": 221.716,
+     "end": 223.034
+    },
+    {
+     "text": "復成真入室矣。",
+     "speech": null,
+     "start": 223.284,
+     "end": 225.486
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人辦道，惟天下溺，聖人不修道，惟動靜不違，聖人無理，惟理不可說，聖人無約，惟道非修得，凡聖之見，辦道之所由生也。",
+     "speech": null,
+     "start": 226.086,
+     "end": 239.692
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凡夫境轉，聖人轉境，目視耳聽，寄無窮之境，轉無窮之境，或死於憂患，或歸於安祥，或盡於自然，殀壽不二，非命全真以此。",
+     "speech": null,
+     "start": 240.292,
+     "end": 253.998
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "順治皇帝：不如不來亦不去，亦無煩惱亦無悲。",
+     "speech": null,
+     "start": 254.598,
+     "end": 259.757
+    },
+    {
+     "text": "逃世乎？",
+     "speech": null,
+     "start": 260.007,
+     "end": 261.573
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "深泉幽林，和光順俗，捨息之路，混迹授道，隱者懷者，見地各有不同。",
+     "speech": null,
+     "start": 262.173,
+     "end": 270.146
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "神合自然，不動道場，修辦春秋，或長或短，若覺生死者一也。",
+     "speech": null,
+     "start": 270.746,
+     "end": 277.907
+    },
+    {
+     "text": "動於死地者，輪轉於生死者，皆由於私愛其生也。",
+     "speech": null,
+     "start": 278.157,
+     "end": 283.762
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "麗凰、淑勳、韋秀，三人頓開茅塞，解開無始偏執，一步直超，各證果位，弘願捨親，不獨親其親，清修，侍祖師左右，終生不變。",
+     "speech": null,
+     "start": 284.362,
+     "end": 298.453
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "尤麗凰，斷盡一切煩惱，證不生羅漢之果，法號靖心。",
+     "speech": null,
+     "start": 299.053,
+     "end": 305.153
+    },
+    {
+     "text": "賴淑勳，亦如是證不生羅漢之果，法號淨蓮。",
+     "speech": null,
+     "start": 305.403,
+     "end": 310.59
+    },
+    {
+     "text": "賴韋秀，大覺大悟，置生死於度外，獻身道中生生世世隨師轉輪，眾生不盡不證菩提，而得菩薩果位，法號白雲。",
+     "speech": null,
+     "start": 310.84,
+     "end": 323.047
+    }
+   ]
+  }
+ ]
+}

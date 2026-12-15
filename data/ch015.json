@@ -1,0 +1,790 @@
+{
+ "order": 11,
+ "id": 15,
+ "title": "天時品第十一",
+ "audio": "ch015.mp3",
+ "duration": 505.972,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天時品第十一",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.162
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時道師劉福泰、陳樹仁、講師康素英，識透天道南移，開荒蠻貊，替祖擔憂，行菩薩道，犧牲家族情愛，結伴泰畿，華南峯揚發佛堂，頂禮三祖，伏受法旨，願聞法要。",
+     "speech": null,
+     "start": 2.762,
+     "end": 20.651
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：汝諸眾當初發心入吾法中，隨吾轉輪，當何見解？",
+     "speech": null,
+     "start": 21.251,
+     "end": 27.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "泰曰：知天時轉盤，抽爻換象至鼎；祖證無上菩提，能作修子準則。",
+     "speech": null,
+     "start": 28.32,
+     "end": 36.012
+    },
+    {
+     "text": "聖理無上，可令諸子開悟引證無上正等正覺菩提。",
+     "speech": null,
+     "start": 36.262,
+     "end": 41.984
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：何以知天時轉運，何以知祖之證菩提，何以知祖之無上聖理能令諸子開悟？",
+     "speech": null,
+     "start": 42.584,
+     "end": 51.286
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "泰曰：時也天象之，道也子悟之，行也子法之。",
+     "speech": null,
+     "start": 51.886,
+     "end": 57.383
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：晤！",
+     "speech": null,
+     "start": 57.983,
+     "end": 59.647
+    },
+    {
+     "text": "水風井作兄弟，火風鼎稱師徒，佛家一指禪機有知音。",
+     "speech": null,
+     "start": 59.897,
+     "end": 66.112
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 66.712,
+     "end": 68.407
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天時促知音　　恆沙修道子",
+     "speech": null,
+     "start": 69.007,
+     "end": 72.144
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "菩提本具足　　為師不可度",
+     "speech": null,
+     "start": 72.744,
+     "end": 75.794
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三藐三菩提　　迷悟相對待",
+     "speech": "三藐三菩提　　迷悟相對代",
+     "start": 76.394,
+     "end": 79.499
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雖度非滅度　　佛亦無法度",
+     "speech": null,
+     "start": 80.099,
+     "end": 83.128
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "本無超生死　　何有菩提證",
+     "speech": null,
+     "start": 83.728,
+     "end": 86.926
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無上佛聖理　　只是強言說",
+     "speech": null,
+     "start": 87.526,
+     "end": 90.697
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "本覺無出世　　因言入世對",
+     "speech": null,
+     "start": 91.297,
+     "end": 94.435
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "汝若無一物　　何須修勤勤",
+     "speech": null,
+     "start": 95.035,
+     "end": 98.177
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛雖慈悲實非慈悲，惟有眾生殘忍故。",
+     "speech": null,
+     "start": 98.777,
+     "end": 103.333
+    },
+    {
+     "text": "因有對待故有度，非佛度。",
+     "speech": "因有對代故有度，非佛度。",
+     "start": 103.583,
+     "end": 106.746
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "知天時應天時，順天也；知天時不應天時，逆天也。",
+     "speech": null,
+     "start": 107.346,
+     "end": 113.124
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "夫天不得時三光不耀，日於晝耀，月於望圓，星於夜光，三光得時也。",
+     "speech": null,
+     "start": 113.724,
+     "end": 121.318
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "夫人不得時運道不通，良農得時五穀豐登，商賈得時利路亨通，修道不得時所行落空。",
+     "speech": null,
+     "start": 121.918,
+     "end": 131.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時至也祖師出，悟有印證；不得時祖師涅槃。",
+     "speech": null,
+     "start": 131.68,
+     "end": 136.832
+    },
+    {
+     "text": "有緣遇佛出世，無緣遇佛涅槃，上士隨祖師，下士背祖師，天堂地獄殊途矣！",
+     "speech": null,
+     "start": 137.082,
+     "end": 145.734
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 146.334,
+     "end": 148.029
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三三七八爾觀看　　可憐心德盡死完",
+     "speech": null,
+     "start": 148.629,
+     "end": 152.842
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三陽三盤若不接　　七八年間盡落空",
+     "speech": null,
+     "start": 153.442,
+     "end": 157.601
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "先到之人得安穩　　後到之人半路送",
+     "speech": null,
+     "start": 158.201,
+     "end": 162.156
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "火風鼎兩火初興　　六十年運烹佛仙",
+     "speech": null,
+     "start": 162.756,
+     "end": 166.987
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "泰曰：乞師慈憫明示，泰不敏也。",
+     "speech": null,
+     "start": 167.587,
+     "end": 171.673
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：吾道三教合一，一指禪機須當自悟自解，至心無縛，知行合一，自吻天理流行。",
+     "speech": null,
+     "start": 172.273,
+     "end": 181.606
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 182.206,
+     "end": 183.901
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "馬有千里之行　　無人不能自往",
+     "speech": null,
+     "start": 184.501,
+     "end": 187.865
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人有沖天之志　　無運不能自通",
+     "speech": null,
+     "start": 188.465,
+     "end": 191.916
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修有虔誠之心　　無師不能自證",
+     "speech": null,
+     "start": 192.516,
+     "end": 196.102
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "學有玄奧之理　　無師不能自封",
+     "speech": null,
+     "start": 196.702,
+     "end": 200.221
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "憲法雖然自由　　無違法才平等",
+     "speech": null,
+     "start": 200.821,
+     "end": 204.374
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "學佛欲達頂峰　　無師不可說性",
+     "speech": null,
+     "start": 204.974,
+     "end": 208.574
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "孔聖周遊列國　　柱下問禮證道",
+     "speech": null,
+     "start": 209.174,
+     "end": 212.81
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "釋迦星光豁然　　授記仍須燃燈",
+     "speech": null,
+     "start": 213.41,
+     "end": 217.085
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "有緣遇佛出世　　無緣遇佛涅槃",
+     "speech": null,
+     "start": 217.685,
+     "end": 221.326
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "得天時合地利　　人和成道有餘",
+     "speech": null,
+     "start": 221.926,
+     "end": 225.491
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今之時姤也，鼎也泰也，三陽三開泰，烹養聖人以事上帝，故曰鼎。",
+     "speech": null,
+     "start": 226.091,
+     "end": 233.524
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三陽泰，三盤泰，甲子正月初三泰，故曰三陽開泰。",
+     "speech": null,
+     "start": 234.124,
+     "end": 240.158
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "得天之時，內健外柔，內君子外小人，無咎也。",
+     "speech": null,
+     "start": 240.758,
+     "end": 246.132
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道也者大哉乾元，至哉坤元，混元未判，其精立乎天地之先，超乎陰陽之上，彌六合，卷之密，無極之真也。",
+     "speech": null,
+     "start": 246.732,
+     "end": 258.35
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "古聖不立文字，觀天地之象，河出圖，洛出書，知天地運數，聖人則之，理數不違也，是謂合時。",
+     "speech": null,
+     "start": 258.95,
+     "end": 269.479
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "泰曰：何謂河圖洛書？",
+     "speech": null,
+     "start": 270.079,
+     "end": 273.033
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：河洛者陰陽五行而已矣，宇宙萬彙生生不息，惟在五行生剋制化，故天長地久耳！",
+     "speech": null,
+     "start": 273.633,
+     "end": 283.047
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "陽五陰五，構成力量，是謂二五相交，衰則生之，壯則制之，中和之大本也。",
+     "speech": null,
+     "start": 283.647,
+     "end": 291.909
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "陰陽五行交叉，夫婦之道然也，獨陽不長，孤陰不生，力霸鋼架其有交叉，鋼條雖小固牢也。",
+     "speech": null,
+     "start": 292.509,
+     "end": 302.441
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修道非去陰留陽，乾坤定位，天理流行，乾陽坤陰天地正理行耳！",
+     "speech": null,
+     "start": 303.041,
+     "end": 310.363
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "皇極經世，唐堯即位在於九五，歷至滿清乾隆甲子，大運天風姤，陽消陰長之象，為物極必反，故天理漸消，私欲漸長運數，姤至三百六十之歲，止於公元二一○四，一爻六十，六爻運行，故三百六十也。",
+     "speech": null,
+     "start": 310.963,
+     "end": 332.268
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "演變一爻為乾，乾隆九年止嘉慶九年甲子，乾則上下皆乾，元亨利貞，光明之象，故健也。",
+     "speech": "演變一爻為乾，乾隆九年止嘉慶九年甲子，前則上下皆乾，元亨利貞，光明之象，故健也。",
+     "start": 332.868,
+     "end": 343.014
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "演之二爻則遯，嘉慶九年止同治三年甲子，遯則乾上艮下，天下有山也。",
+     "speech": "演之二爻則遯，嘉慶九年止同治三年甲子，遯則前上艮下，天下有山也。",
+     "start": 343.614,
+     "end": 351.846
+    },
+    {
+     "text": "二陰浸陽，逐漸衰退之象，故衰退之運也。",
+     "speech": null,
+     "start": 352.096,
+     "end": 357.007
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "演之三爻則訟，同治三年止民國十三甲子，訟則乾上坎下，訟則爭辯，爭奪之象，故人心不古。",
+     "speech": "演之三爻則訟，同治三年止民國十三甲子，訟則前上坎下，訟則爭辯，爭奪之象，故人心不古。",
+     "start": 357.607,
+     "end": 368.17
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "演之四爻則巽，民國十三止七三甲子，巽風上風下，其爻有六，一以當十故有六十之歲。",
+     "speech": null,
+     "start": 368.77,
+     "end": 378.329
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "巽應東南，崑崙主脈，寶島位巽，國運昌隆，國泰民安，聖人中華聖母住世，傳燈寶島。",
+     "speech": null,
+     "start": 378.929,
+     "end": 388.625
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "巽主六十，民國六三止於七三甲子，正月初三，姤之巽，巽之井也。",
+     "speech": null,
+     "start": 389.225,
+     "end": 396.919
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "井則井水，人皆飲之，改邑不改井，天道大興，若水利萬物，播種之期。",
+     "speech": "井則井水，人皆飲之，改邑不改井，天道大興，若水利萬物，播眾之期。",
+     "start": 397.519,
+     "end": 405.455
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "演之五爻則鼎，民國七三止於一三三甲子，鼎上火下風，其爻有六，如是六十之歲。",
+     "speech": null,
+     "start": 406.055,
+     "end": 415.157
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "演之初爻十年之運火天大有，離居天上，火在天上，無所不照，火精佛尊應運，離中虛故柔得尊位，大中而上下應之，曰大有。",
+     "speech": null,
+     "start": 415.757,
+     "end": 429.093
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "其德剛健而文明，應乎天而時行，是以元亨。",
+     "speech": null,
+     "start": 429.693,
+     "end": 434.897
+    },
+    {
+     "text": "火在天上大有，君子以遏惡揚善，順天休命。",
+     "speech": null,
+     "start": 435.147,
+     "end": 440.314
+    },
+    {
+     "text": "順天意亦若是，休則善美吉慶。",
+     "speech": null,
+     "start": 440.564,
+     "end": 444.507
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎六十離上巽下，元吉亨。",
+     "speech": null,
+     "start": 445.107,
+     "end": 448.534
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "彖曰鼎象也，以木巽火烹飪也，聖人烹以享上帝而大烹以養聖賢。",
+     "speech": null,
+     "start": 449.134,
+     "end": 456.335
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎烹養聖賢之器，初爻下陰鼎足，二三四爻鼎腹，五爻陰鼎耳，上爻鼎鉉，下木入上火，烹飪以養聖賢，盡從此運，是以大吉亨通。",
+     "speech": null,
+     "start": 456.935,
+     "end": 470.838
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "泰曰：今聞天時，明白鼎運為養聖之鼎，惜群生未曉，譭謗之甚也。",
+     "speech": null,
+     "start": 471.438,
+     "end": 478.868
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：眾生未明謗雖甚，非其錯也，乃吾道未行也，若入其心而謗即消。",
+     "speech": null,
+     "start": 479.468,
+     "end": 487.444
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天理自在，眾志勿輟，自古及今歷代祖師，猶然耳！",
+     "speech": null,
+     "start": 488.044,
+     "end": 493.706
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "泰曰：弟子大幸，捷足上鼎，願領佛旨隨祖轉輪，以盡娑婆眾生為願，如是之心永不退轉，作禮而退。",
+     "speech": null,
+     "start": 494.306,
+     "end": 505.372
+    }
+   ]
+  }
+ ]
+}

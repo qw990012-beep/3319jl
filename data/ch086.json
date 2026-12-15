@@ -1,0 +1,476 @@
+{
+ "order": 82,
+ "id": 86,
+ "title": "神通品第八十二",
+ "audio": "ch086.mp3",
+ "duration": 342.739,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "神通品第八十二",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.391
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時晨諸眾隨祖師上山，文揚心齋聖安坪廣場，運動健身。",
+     "speech": null,
+     "start": 2.991,
+     "end": 9.656
+    },
+    {
+     "text": "祖師示眾曰：今之為道者亦有齋食葷肉龍蝦，欲致其道，過也。",
+     "speech": null,
+     "start": 9.906,
+     "end": 16.813
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白雪曰：其人曰被食者超生，無外他人。",
+     "speech": null,
+     "start": 17.413,
+     "end": 22.198
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：絮語愚眾，瘋嚚迷痴，緇衣染佛者害佛也。",
+     "speech": null,
+     "start": 22.798,
+     "end": 28.339
+    },
+    {
+     "text": "病牛喜箕繩，駑馬餔椶蓑如是，遠遠自然。",
+     "speech": null,
+     "start": 28.589,
+     "end": 33.568
+    },
+    {
+     "text": "道隨物任化，不變其常，自古及今成者跡以；率性隨用，方者服膺，索隱行怪，悖理證佛道，未之有也。",
+     "speech": null,
+     "start": 33.818,
+     "end": 45.201
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "濯清月影現，風行漣漪見，天理公道，佛菩薩不外。",
+     "speech": null,
+     "start": 45.801,
+     "end": 51.604
+    },
+    {
+     "text": "無盡虛空，天覆地載，莫不如是，仰觀十方，神形以此，漩渦回流，行舟之險，其義如是。",
+     "speech": null,
+     "start": 51.854,
+     "end": 61.63
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "觀跡流行，惟無為清淨解脫，罪垢不棄，為方不得，言佛害佛，萬彙詳盡。",
+     "speech": "觀跡流行，惟無惟清淨解脫，罪垢不棄，為方不得，言佛害佛，萬彙詳盡。",
+     "start": 62.23,
+     "end": 70.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛政醫三治，本末互異。",
+     "speech": null,
+     "start": 71.14,
+     "end": 74.303
+    },
+    {
+     "text": "醫防未病，已病則醫，政防未亂，已亂則治，佛囑未理，已理拋却，故放任親自然，神仙逍遙耳！",
+     "speech": null,
+     "start": 74.553,
+     "end": 84.875
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "淨蓮曰：昔有一人言：父不為子兵，托病送入龍發堂。",
+     "speech": null,
+     "start": 85.475,
+     "end": 91.642
+    },
+    {
+     "text": "聽者信之。",
+     "speech": null,
+     "start": 91.892,
+     "end": 93.567
+    },
+    {
+     "text": "守堂者言：此瘋人也，語無倫次。",
+     "speech": null,
+     "start": 93.817,
+     "end": 97.802
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：莫信狂人說瘋言，到彼岸惟理智，今緇衣害佛者眾，說神通而無神通也。",
+     "speech": null,
+     "start": 98.402,
+     "end": 107.037
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "駿傑曰：今異端法門四起，學者未臻上乘，迷痴為患，息心滯息，掃法滯掃，法纏道場，執正等正覺在之神通，云何否？",
+     "speech": null,
+     "start": 107.637,
+     "end": 120.672
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：神通者一切煩惱罪業皆得消滅，彼岸即見，是名佛菩薩。",
+     "speech": null,
+     "start": 121.272,
+     "end": 128.332
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傑曰：神通者能知過去未來否？",
+     "speech": null,
+     "start": 128.932,
+     "end": 132.817
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：非也！",
+     "speech": null,
+     "start": 133.417,
+     "end": 135.292
+    },
+    {
+     "text": "今多錯解神通之義。",
+     "speech": null,
+     "start": 135.542,
+     "end": 138.331
+    },
+    {
+     "text": "遏動不滯，故神則心靈，通則自然不塞，無飾至德，逍遙任遊，無有仁義道德之塞。",
+     "speech": null,
+     "start": 138.581,
+     "end": 147.582
+    },
+    {
+     "text": "馬踐雪，木颺聲，颯颯蕭蕭，吱聲昆蟬，莫非鄉音，律韻如然，從容無有仁義道德，神全形全也。",
+     "speech": null,
+     "start": 147.832,
+     "end": 158.375
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "動遏任性而無違，人任其遊而有循律自然，名鄉貌鄉音鄉韻。",
+     "speech": null,
+     "start": 158.975,
+     "end": 165.897
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傑曰：月亮光光拋却心相印，放下任遊乎？",
+     "speech": null,
+     "start": 166.497,
+     "end": 171.604
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：然！",
+     "speech": null,
+     "start": 172.204,
+     "end": 173.924
+    },
+    {
+     "text": "月亮光光，托言大德，若燈籠高掛，執位執德，云何相印！",
+     "speech": null,
+     "start": 174.174,
+     "end": 180.651
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "方營心地，攝滯放荒，失得非全，聖意難測，用善道不全。",
+     "speech": null,
+     "start": 181.251,
+     "end": 187.965
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傑曰：悟時點點何妨在塵中，證道人間乎？",
+     "speech": null,
+     "start": 188.565,
+     "end": 193.659
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：是聖非聖，非聖是聖。",
+     "speech": null,
+     "start": 194.259,
+     "end": 197.972
+    },
+    {
+     "text": "殉其心道無以窮，生其心神形有違，有著相，無頑空，非有非無，何妨在塵中。",
+     "speech": "殉其心道無以窮，生其心神形有違，有啄相，無頑空，非有非無，何妨在塵中。",
+     "start": 198.222,
+     "end": 207.219
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "營之荒荒，棄之空空，不營不棄，營棄不塞已。",
+     "speech": null,
+     "start": 207.819,
+     "end": 213.255
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傑曰：休休虛實鄉音，悟乎？",
+     "speech": null,
+     "start": 213.855,
+     "end": 217.518
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：其心休休隨性步登大道。",
+     "speech": null,
+     "start": 218.118,
+     "end": 222.083
+    },
+    {
+     "text": "不明若虛，淳樸若實，不虛不實，我聞鄉音，故聖人無心有心得。",
+     "speech": null,
+     "start": 222.333,
+     "end": 229.67
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傑曰：相應古始流情，聖人行健乎？",
+     "speech": null,
+     "start": 230.27,
+     "end": 234.69
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：然！",
+     "speech": null,
+     "start": 235.29,
+     "end": 237.01
+    },
+    {
+     "text": "托名也。",
+     "speech": null,
+     "start": 237.26,
+     "end": 238.738
+    },
+    {
+     "text": "心患若茅塞，心不拂性泰然，不拭性自在，今之修者移非執是，大道遠遠，無是無非，相應古始，逍遙任遊，古始流情。",
+     "speech": null,
+     "start": 238.988,
+     "end": 251.963
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "蓮曰：昔日祖師不發一言，板書為道掃相，眾見而後拭之，恢復本來，其有禪機乎？",
+     "speech": null,
+     "start": 252.563,
+     "end": 261.575
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：然！",
+     "speech": null,
+     "start": 262.175,
+     "end": 263.894
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "蓮曰：建德掃德，修子功德相棄而不棄，是故祖師不發一言，默拭板書，書寫掃相，掃而再掃，以至於逍遙任遊，十方來十方去，做如如十方事乎？",
+     "speech": null,
+     "start": 264.494,
+     "end": 280.137
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：執道者無道，執德者無德。",
+     "speech": null,
+     "start": 280.737,
+     "end": 284.606
+    },
+    {
+     "text": "其心非非，以遊世俗，以遊道盤，泯跡自然，自然泯跡。",
+     "speech": null,
+     "start": 284.856,
+     "end": 291.158
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傑曰：南方微笑，北方微笑，水火既濟乎？",
+     "speech": null,
+     "start": 291.758,
+     "end": 296.728
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：終始陰陽，無用非道，用之循律；陽和於陰，陰和於陽，萬物生生。",
+     "speech": null,
+     "start": 297.328,
+     "end": 305.385
+    },
+    {
+     "text": "南北離坎成用，南離代乾，北坎代坤，萬物生成，坎離之功，故理人間。",
+     "speech": null,
+     "start": 305.635,
+     "end": 313.663
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "陰陽之體，坎離之用，陰陽始化四象，故人乃天之子。",
+     "speech": null,
+     "start": 314.263,
+     "end": 320.27
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "乾陽有坤，變為後天之離，坤陰有陽，變為後天之坎，故萬物之靈而理象界，十方理界來，十方理界回，故修道則恢復本來面目也。",
+     "speech": null,
+     "start": 320.87,
+     "end": 334.805
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：願南方微笑，北方亦微笑，誠禮謝恩，下山各就崗位。",
+     "speech": null,
+     "start": 335.405,
+     "end": 342.139
+    }
+   ]
+  }
+ ]
+}

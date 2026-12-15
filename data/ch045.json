@@ -1,0 +1,339 @@
+{
+ "order": 41,
+ "id": 45,
+ "title": "無為品第四十一",
+ "audio": "ch045.mp3",
+ "duration": 188.713,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無為品第四十一",
+     "speech": "無惟品第四十一",
+     "start": 0.0,
+     "end": 2.338
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復次祖師為諸子證道，道長吳忠信、道師梁世育，講解道德金剛二經，出神入化，祖師印證，敕為三盤總講師與副總講師之責，領導一方道務。",
+     "speech": "復次祖師為諸子證道，道掌吳忠信、道師梁世育，講解道德金剛二經，出神入化，祖師印證，敕為三盤總講師與副總講師之責，領導一方道務。",
+     "start": 2.938,
+     "end": 18.186
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：三教立法，雖具經典，惟真傳不在文字，願師徒以心相印，即三界十方，洞然無有凡聖。",
+     "speech": null,
+     "start": 18.786,
+     "end": 29.007
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：大道自然，時空有無，玄妙非言，言之若不足，不言若不顯，修子非棄則滯，不悟其中，非相則空，非空則相，離道猶遠。",
+     "speech": null,
+     "start": 29.607,
+     "end": 43.515
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 44.115,
+     "end": 45.81
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若言天道至妙玄　　枉縛逍遙古佛仙",
+     "speech": null,
+     "start": 46.41,
+     "end": 50.604
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無成佛位無生死　　莫惹道場作是言",
+     "speech": null,
+     "start": 51.204,
+     "end": 55.355
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：",
+     "speech": null,
+     "start": 55.955,
+     "end": 57.179
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "金剛道德本非言    落入法門謗佛仙",
+     "speech": null,
+     "start": 57.779,
+     "end": 61.845
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不覺菩提不取捨    生死非關道人閒",
+     "speech": null,
+     "start": 62.445,
+     "end": 66.656
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "因不待修成，立言立法者遠矣！",
+     "speech": "因不代修成，立言立法者遠矣！",
+     "start": 67.256,
+     "end": 70.884
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "忠信！",
+     "speech": null,
+     "start": 71.484,
+     "end": 72.749
+    },
+    {
+     "text": "世育！",
+     "speech": null,
+     "start": 72.999,
+     "end": 74.316
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 74.566,
+     "end": 76.192
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "信曰：是耶！",
+     "speech": null,
+     "start": 76.792,
+     "end": 78.849
+    },
+    {
+     "text": "非耶！",
+     "speech": null,
+     "start": 79.099,
+     "end": 80.376
+    },
+    {
+     "text": "在之言不在之言，惟恍惟惚乎。",
+     "speech": null,
+     "start": 80.626,
+     "end": 84.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "育曰：若之前若之後，若之左右，若非前後，若非左右，有若失，失若即乎！",
+     "speech": null,
+     "start": 84.98,
+     "end": 93.232
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：豁然者在之象不在之象，不在之象在之象。",
+     "speech": null,
+     "start": 93.832,
+     "end": 99.457
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "看山是山，看水是水，看山非山，看水非水，又是山，又是水。",
+     "speech": null,
+     "start": 100.057,
+     "end": 107.459
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "誰看山，誰看水，誰非山，誰非水，誰是山，誰是水，其誰誰也。",
+     "speech": null,
+     "start": 108.059,
+     "end": 115.915
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：大道無形，天象之，地象之，人象之，物象之，道之流行也。",
+     "speech": null,
+     "start": 116.515,
+     "end": 123.986
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "察乎日月星辰，華嶽河海，動乎四體，芸芸草木，明道矣！",
+     "speech": null,
+     "start": 124.586,
+     "end": 131.103
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若不能會，子曰：道之不行也，乘桴浮於海。",
+     "speech": null,
+     "start": 131.703,
+     "end": 136.714
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：開大冷氣，休息喝茶，各自巴掌。",
+     "speech": null,
+     "start": 137.314,
+     "end": 142.185
+    },
+    {
+     "text": "看汝會不會！",
+     "speech": null,
+     "start": 142.435,
+     "end": 144.384
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凡夫執相，自困法中，不入祖師室，終日說道，窮劫不見道。",
+     "speech": null,
+     "start": 144.984,
+     "end": 151.81
+    },
+    {
+     "text": "哀哉！",
+     "speech": null,
+     "start": 152.06,
+     "end": 153.362
+    },
+    {
+     "text": "盲人騎瞎馬，迷人引迷人。",
+     "speech": null,
+     "start": 153.612,
+     "end": 156.777
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人為道出家，非出家為道，聖人為道不婚，非不婚為道。",
+     "speech": null,
+     "start": 157.377,
+     "end": 163.895
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "出家非出家，不婚非不婚，虛若實，實若虛，聖人凡夫，同道而不同道也。",
+     "speech": null,
+     "start": 164.495,
+     "end": 172.837
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是聖捨財，非捨財是聖，是聖是齋，非齋是聖，是聖是善，非善是聖。",
+     "speech": null,
+     "start": 173.437,
+     "end": 181.639
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是是非非，非非是是，聖人凡夫，同道而不同道也。",
+     "speech": null,
+     "start": 182.239,
+     "end": 188.113
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1025 @@
+{
+ "order": 36,
+ "id": 40,
+ "title": "隨師轉輪品第三十六",
+ "audio": "ch040.mp3",
+ "duration": 474.424,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "隨師轉輪品第三十六",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.944
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天地不言，以時象而四時明。",
+     "speech": null,
+     "start": 3.544,
+     "end": 7.811
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大道無形因地象，大道無名因人象，大道無情因時象，大道無言因事象。",
+     "speech": null,
+     "start": 8.411,
+     "end": 16.352
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是人不覺，求之諸遠，窮劫不見道；是人覓佛，求之諸佛，窮劫不見佛。",
+     "speech": null,
+     "start": 16.952,
+     "end": 25.141
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人傳道授業解惑，惟眾生不覺故；因地因人因時因事，不得已也。",
+     "speech": null,
+     "start": 25.741,
+     "end": 33.023
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時乙丑初秋，道長林德雄領眾，聖宗佛閣晋謁祖師，領受法旨，普度群生。",
+     "speech": "時乙丑初秋，道掌林德雄領眾，聖宗佛閣晋謁祖師，領受法旨，普度群生。",
+     "start": 33.623,
+     "end": 41.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "隨眾劉金盆、葉炎輝、李麗貞、韓素梅、尤麗凰等，伏乞法音，七日連續，祖師不說一法，亦無法可說，師母亦復如是，無有一法可說。",
+     "speech": null,
+     "start": 42.5,
+     "end": 56.435
+    },
+    {
+     "text": "七日來復，天地週期，四因成熟，地成就，人成就，時成就，事成就，祖師升座，德雄為上首，涕泣啟請聆受法音，祖令師母作言。",
+     "speech": null,
+     "start": 56.685,
+     "end": 71.051
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：諸子七日遊泰，感想若何？",
+     "speech": null,
+     "start": 71.651,
+     "end": 75.647
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：弟子得之不言教誨，獲益匪淺，惟雄不敏，不會聖意，願祖師賜罪。",
+     "speech": null,
+     "start": 76.247,
+     "end": 84.379
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：復問諸子，隨師轉輪何謂？",
+     "speech": null,
+     "start": 84.979,
+     "end": 89.069
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "此問曾徵諸子作偈，答者有林鶴生、紫竹金童、賴復成、金鼎強、劉福泰、蕭盈元、黃重剛、許勝南、陳樹仁、楊銘文、林晋成、劉振德、孫聖德、徐光如等眾。",
+     "speech": null,
+     "start": 89.669,
+     "end": 107.017
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鶴生：",
+     "speech": null,
+     "start": 107.617,
+     "end": 108.912
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "與師共心志　　生平僅此願",
+     "speech": null,
+     "start": 109.512,
+     "end": 112.637
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "法鼓隨師撾　　辦道拯迷頑",
+     "speech": null,
+     "start": 113.237,
+     "end": 116.433
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "金童：",
+     "speech": null,
+     "start": 117.033,
+     "end": 118.355
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "寧願隨師轉　　莫賴祖師度",
+     "speech": null,
+     "start": 118.955,
+     "end": 122.012
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若假外力成　　猶謗諸佛法",
+     "speech": null,
+     "start": 122.612,
+     "end": 125.654
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "願解師心憂　　法輪自轉旋",
+     "speech": null,
+     "start": 126.254,
+     "end": 129.445
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "本無法輪轉　　只因眾迷頑",
+     "speech": null,
+     "start": 130.045,
+     "end": 133.13
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復成：",
+     "speech": null,
+     "start": 133.73,
+     "end": 135.044
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "日月照大千　　星星光顯現",
+     "speech": null,
+     "start": 135.644,
+     "end": 138.888
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師徒心相印　　三曹共一肩",
+     "speech": null,
+     "start": 139.488,
+     "end": 142.754
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "隨師法輪轉　　莫遠師心田",
+     "speech": null,
+     "start": 143.354,
+     "end": 146.638
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不為超生死　　大千慶團圓",
+     "speech": null,
+     "start": 147.238,
+     "end": 150.577
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎強：",
+     "speech": null,
+     "start": 151.177,
+     "end": 152.534
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "本無法輪名　　惟有凡俗情",
+     "speech": null,
+     "start": 153.134,
+     "end": 156.229
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大道如如是　　何來佛眾生",
+     "speech": null,
+     "start": 156.829,
+     "end": 160.032
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "法輪隨心動　　是心是法名",
+     "speech": null,
+     "start": 160.632,
+     "end": 163.919
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雖悟猶然迷　　法輪轉不停",
+     "speech": "雖悟猶然迷　　法輪 轉 不停",
+     "start": 164.519,
+     "end": 167.576
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "福泰：",
+     "speech": null,
+     "start": 168.176,
+     "end": 169.43
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "隨師化群生　　傳法救凡情",
+     "speech": null,
+     "start": 170.03,
+     "end": 173.389
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若無你我相　　法亦無可行",
+     "speech": null,
+     "start": 173.989,
+     "end": 177.046
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盈元：",
+     "speech": null,
+     "start": 177.646,
+     "end": 178.883
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自性為我尊　　了達旋法輪",
+     "speech": null,
+     "start": 179.483,
+     "end": 182.565
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不離那個是　　即是轉法輪",
+     "speech": null,
+     "start": 183.165,
+     "end": 186.303
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "重剛：",
+     "speech": null,
+     "start": 186.903,
+     "end": 188.158
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明人白陽尊　　九六天命循",
+     "speech": null,
+     "start": 188.758,
+     "end": 191.933
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "重責師徒負　　隨師轉乾坤",
+     "speech": null,
+     "start": 192.533,
+     "end": 195.776
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大德可敦化　　小德得川流",
+     "speech": null,
+     "start": 196.376,
+     "end": 199.574
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "榮辱同師志　　和光萬八秋",
+     "speech": null,
+     "start": 200.174,
+     "end": 203.39
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勝南：",
+     "speech": null,
+     "start": 203.99,
+     "end": 205.292
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一日之為師　　終身之為父",
+     "speech": null,
+     "start": 205.892,
+     "end": 208.907
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "隨師同來去　　萬劫自如如",
+     "speech": null,
+     "start": 209.507,
+     "end": 212.745
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "性作心之師　　直性率心通",
+     "speech": null,
+     "start": 213.345,
+     "end": 216.618
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "非善更非惡　　隨師見性王",
+     "speech": null,
+     "start": 217.218,
+     "end": 220.472
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "樹仁：",
+     "speech": null,
+     "start": 221.072,
+     "end": 222.394
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "見性無轉輪　　惟是覺迷昏",
+     "speech": null,
+     "start": 222.994,
+     "end": 226.149
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "理氣象契合　　遏動自相吻",
+     "speech": null,
+     "start": 226.749,
+     "end": 229.907
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "本來無一物　　着相起心分",
+     "speech": null,
+     "start": 230.507,
+     "end": 233.572
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三才一貫道　　名隨師轉輪",
+     "speech": null,
+     "start": 234.172,
+     "end": 237.327
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "銘文：",
+     "speech": null,
+     "start": 237.927,
+     "end": 239.124
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師若天地心　　無世不東林",
+     "speech": null,
+     "start": 239.724,
+     "end": 242.867
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "解開群生苦　　法鼓拯迷沉",
+     "speech": null,
+     "start": 243.467,
+     "end": 246.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "同舟與共濟　　尋聲覓苦音",
+     "speech": null,
+     "start": 247.34,
+     "end": 250.526
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "效法師心志　　法雨灑東林",
+     "speech": null,
+     "start": 251.126,
+     "end": 254.301
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "晋成：",
+     "speech": null,
+     "start": 254.901,
+     "end": 256.256
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "隨師十方來　　隨師十方去",
+     "speech": null,
+     "start": 256.856,
+     "end": 260.067
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "隨作十方事　　名隨師轉輪",
+     "speech": null,
+     "start": 260.667,
+     "end": 263.933
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "振德：",
+     "speech": null,
+     "start": 264.533,
+     "end": 265.762
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "隨師弘天道　　替師分憂心",
+     "speech": null,
+     "start": 266.362,
+     "end": 269.606
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "與師共榮辱　　隨師轉法輪",
+     "speech": null,
+     "start": 270.206,
+     "end": 273.311
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖德：",
+     "speech": null,
+     "start": 273.911,
+     "end": 275.213
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "沒執法輪心　　隨師下凡塵",
+     "speech": null,
+     "start": 275.813,
+     "end": 279.039
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "依師所教示　　轉輪植聖因",
+     "speech": null,
+     "start": 279.639,
+     "end": 282.797
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "光如：",
+     "speech": null,
+     "start": 283.397,
+     "end": 284.754
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "末後一大事　　萬八水火師",
+     "speech": null,
+     "start": 285.354,
+     "end": 288.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "應運白陽世　　末着續法嗣",
+     "speech": null,
+     "start": 289.08,
+     "end": 292.144
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：大眾作偈所答雖是上乘，尚待不二法門。",
+     "speech": "母曰：大眾作偈所答雖是上乘，尚代不二法門。",
+     "start": 292.744,
+     "end": 298.241
+    },
+    {
+     "text": "不二之法，不立文字，另有心證，無有所屬，不待言詞不待修證。",
+     "speech": "不二之法，不立文字，另有心證，無有所屬，不代言詞不代修證。",
+     "start": 298.491,
+     "end": 305.614
+    },
+    {
+     "text": "德雄！",
+     "speech": null,
+     "start": 305.864,
+     "end": 307.247
+    },
+    {
+     "text": "於意云何？",
+     "speech": null,
+     "start": 307.497,
+     "end": 309.189
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：諸佛所證非證，諸佛說法非法，不二之法亦非不二，與師心相印，隨師共榮辱，則不待修證，名隨師轉輪。",
+     "speech": "雄曰：諸佛所證非證，諸佛說法非法，不二之法亦非不二，與師心相印，隨師共榮辱，則不代修證，名隨師轉輪。",
+     "start": 309.789,
+     "end": 322.072
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：善哉！",
+     "speech": null,
+     "start": 322.672,
+     "end": 324.64
+    },
+    {
+     "text": "所證非證，說法非法，雖名隨師轉輪，實非轉輪。",
+     "speech": null,
+     "start": 324.89,
+     "end": 330.782
+    },
+    {
+     "text": "無有轉輪，名隨師轉輪。",
+     "speech": null,
+     "start": 331.032,
+     "end": 334.154
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 334.754,
+     "end": 336.449
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "菩提本無礙　　起心佛種埋",
+     "speech": null,
+     "start": 337.049,
+     "end": 340.235
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不會西來意　　豈能莫癡獃",
+     "speech": null,
+     "start": 340.835,
+     "end": 343.932
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "性心身三者一貫流行，名一貫天道。",
+     "speech": null,
+     "start": 344.532,
+     "end": 348.758
+    },
+    {
+     "text": "性本菩提，流之於心，名是心是法，名是心是佛。",
+     "speech": null,
+     "start": 349.008,
+     "end": 354.834
+    },
+    {
+     "text": "心流於身行也。",
+     "speech": null,
+     "start": 355.084,
+     "end": 357.287
+    },
+    {
+     "text": "行則形，形則著，心正著正，三身一貫，名一貫流行。",
+     "speech": null,
+     "start": 357.537,
+     "end": 363.777
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "理性一貫於心，而心莫不誠，心誠而身莫不修，身修而行莫不節，三身一貫耳！",
+     "speech": null,
+     "start": 364.377,
+     "end": 373.145
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "所以節者無過無不及，可以隨師轉輪，實非轉輪，名隨師轉輪。",
+     "speech": null,
+     "start": 373.745,
+     "end": 380.853
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "乙丑春節，鼎泰法會圓滿，大眾隨師入宴，有道師遲之入席，師動箸而諸眾不齊，心雖誠而行不及，是故母令諸子作偈，意欲使眾有所會耳。",
+     "speech": null,
+     "start": 381.453,
+     "end": 396.583
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "真理不在言詞，諸相具足，為佛性應現之身，佛之變化神通，千百億化身耳！",
+     "speech": null,
+     "start": 397.183,
+     "end": 405.629
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是故心誠而身具足諸相，所以岸然也。",
+     "speech": null,
+     "start": 406.229,
+     "end": 410.842
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三千諸佛，雖諸相非相，非不具足諸相，是菩提具足諸相，不待莊嚴而有自然莊嚴，非莊嚴所得，故名具足諸相。",
+     "speech": "三千諸佛，雖諸相非相，非不具足諸相，是菩提具足諸相，不代莊嚴而有自然莊嚴，非莊嚴所得，故名具足諸相。",
+     "start": 411.442,
+     "end": 423.914
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師為中心樞軸，大眾能以自作偈而行，不執諸相，自然中節，則輪不孤，旋轉不息，若天地之運行矣！",
+     "speech": null,
+     "start": 424.514,
+     "end": 435.58
+    },
+    {
+     "text": "德雄！",
+     "speech": null,
+     "start": 435.83,
+     "end": 437.213
+    },
+    {
+     "text": "於意云何？",
+     "speech": null,
+     "start": 437.463,
+     "end": 439.155
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：如是！",
+     "speech": null,
+     "start": 439.755,
+     "end": 441.809
+    },
+    {
+     "text": "母親大人！",
+     "speech": null,
+     "start": 442.059,
+     "end": 443.69
+    },
+    {
+     "text": "四方無中皆全倒，無天地重心則萬象不立，失其重心則四方不平，故修子無中不行也。",
+     "speech": null,
+     "start": 443.94,
+     "end": 453.463
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：如是！",
+     "speech": null,
+     "start": 454.063,
+     "end": 455.991
+    },
+    {
+     "text": "德雄！",
+     "speech": null,
+     "start": 456.241,
+     "end": 457.624
+    },
+    {
+     "text": "上下一貫通，法輪自轉旋，不執爾我相，隨處見西方。",
+     "speech": null,
+     "start": 457.874,
+     "end": 464.102
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時大眾明悟，法喜充滿，旋轉法輪，歡喜涕泣，弘誓大願，隨師萬八，宣揚正法。",
+     "speech": null,
+     "start": 464.702,
+     "end": 473.824
+    }
+   ]
+  }
+ ]
+}

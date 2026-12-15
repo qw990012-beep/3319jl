@@ -1,0 +1,587 @@
+{
+ "order": 21,
+ "id": 25,
+ "title": "心道品第二十一",
+ "audio": "ch025.mp3",
+ "duration": 350.861,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心道品第二十一",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.376
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是時祖升座於廬撫樓林，道長鶴生領眾謁祖，時有道師光如、晉成、大慶等諸善智識，鶴生為上首，伏乞三祖開示。",
+     "speech": "是時祖升座於廬撫樓林，道掌鶴生領眾謁祖，時有道師光如、晉成、大慶等諸善智識，鶴生為上首，伏乞三祖開示。",
+     "start": 2.976,
+     "end": 15.666
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：夫眾之來，誰為導乎？",
+     "speech": null,
+     "start": 16.266,
+     "end": 19.854
+    },
+    {
+     "text": "光如！",
+     "speech": null,
+     "start": 20.104,
+     "end": 21.462
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：導也道長，來也眾。",
+     "speech": "如曰：導也道掌，來也眾。",
+     "start": 22.062,
+     "end": 25.373
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：眾之來也，誰為導乎？",
+     "speech": null,
+     "start": 25.973,
+     "end": 29.501
+    },
+    {
+     "text": "晉成！",
+     "speech": null,
+     "start": 29.751,
+     "end": 31.106
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：徐道師之引，道長之導也。",
+     "speech": "成曰：徐道師之引，道掌之導也。",
+     "start": 31.706,
+     "end": 35.789
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：眾之來也，誰為導乎？",
+     "speech": null,
+     "start": 36.389,
+     "end": 39.917
+    },
+    {
+     "text": "大慶！",
+     "speech": null,
+     "start": 40.167,
+     "end": 41.497
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "慶曰：尊王示之，道長導之。",
+     "speech": "慶曰：尊王示之，道掌導之。",
+     "start": 42.097,
+     "end": 45.753
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道長導其來乎？",
+     "speech": "祖曰：道掌導其來乎？",
+     "start": 46.353,
+     "end": 49.229
+    },
+    {
+     "text": "還更有人導乎？",
+     "speech": null,
+     "start": 49.479,
+     "end": 51.553
+    },
+    {
+     "text": "或有人率之耳！",
+     "speech": null,
+     "start": 51.803,
+     "end": 53.887
+    },
+    {
+     "text": "馬欣原野，猿欣攀木，鳶飛戾天，魚躍于淵，其性乎？",
+     "speech": null,
+     "start": 54.137,
+     "end": 60.081
+    },
+    {
+     "text": "人治乎？",
+     "speech": null,
+     "start": 60.331,
+     "end": 61.789
+    },
+    {
+     "text": "眾若不來，道長勉之，豈奈汝何，是語否？",
+     "speech": "眾若不來，道掌勉之，豈奈汝何，是語否？",
+     "start": 62.039,
+     "end": 66.889
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：道長所引，還欲各人所願，是心也。",
+     "speech": "如曰：道掌所引，還欲各人所願，是心也。",
+     "start": 67.489,
+     "end": 72.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：大眾同感否？",
+     "speech": null,
+     "start": 73.1,
+     "end": 75.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：同感。",
+     "speech": null,
+     "start": 76.32,
+     "end": 78.186
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是心耳！",
+     "speech": null,
+     "start": 78.786,
+     "end": 81.189
+    },
+    {
+     "text": "覺者知天運數，順天運行，誠於中，形於外，自強不息，否則強之不得，縛之不得。",
+     "speech": null,
+     "start": 81.439,
+     "end": 90.725
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今復問汝大眾，何知其是心，更知其是良心？",
+     "speech": null,
+     "start": 91.325,
+     "end": 96.847
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：感其心，動其心，以知其心；性流行於心，故知是心。",
+     "speech": null,
+     "start": 97.447,
+     "end": 104.709
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉！",
+     "speech": null,
+     "start": 105.309,
+     "end": 107.298
+    },
+    {
+     "text": "動靜不塞其所由，縱橫當自暢，其暢也從容矣！",
+     "speech": null,
+     "start": 107.548,
+     "end": 113.157
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "慶曰：天心在人，利勢塞焉。",
+     "speech": null,
+     "start": 113.757,
+     "end": 117.466
+    },
+    {
+     "text": "有見解未達，認識未臻，加之惡人謗甚，而不敢前者眾矣！",
+     "speech": null,
+     "start": 117.716,
+     "end": 124.294
+    },
+    {
+     "text": "弟子被譭無處容身，幸下決心，今得祖師真理，若遇寒冬加裘，可以禦寒耶！",
+     "speech": null,
+     "start": 124.544,
+     "end": 132.921
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉！",
+     "speech": null,
+     "start": 133.521,
+     "end": 135.51
+    },
+    {
+     "text": "譭汝一層，升汝一層。",
+     "speech": null,
+     "start": 135.76,
+     "end": 138.624
+    },
+    {
+     "text": "無三國之亂，則無今日關夫子。",
+     "speech": null,
+     "start": 138.874,
+     "end": 142.582
+    },
+    {
+     "text": "天下不亂，聖人不出，是故，下為高之基，惡為聖之基。",
+     "speech": null,
+     "start": 142.832,
+     "end": 149.176
+    },
+    {
+     "text": "禍害成聖，風雨生信心，惡人謗甚，修子成甚也。",
+     "speech": null,
+     "start": 149.426,
+     "end": 155.317
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二盤初起，如是異端隨之，雖譭之而成之；三盤初起，如是二盤譭之，非譭是成耳！",
+     "speech": null,
+     "start": 155.917,
+     "end": 165.228
+    },
+    {
+     "text": "是廣告也。",
+     "speech": null,
+     "start": 165.478,
+     "end": 167.198
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天理所至，道不謗不興，修不考不成，玉不琢不成器，鼎運烹煉如是，度之與！",
+     "speech": null,
+     "start": 167.798,
+     "end": 176.349
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師復問汝諸眾，西來密意何謂？",
+     "speech": null,
+     "start": 176.949,
+     "end": 180.713
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：吾人自性佛，以言語不能形容，視而不見，聽而不聞，乃無形無相之天真佛。",
+     "speech": null,
+     "start": 181.313,
+     "end": 190.285
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：不睹不聞，何能明心見性？",
+     "speech": null,
+     "start": 190.885,
+     "end": 194.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：弟子不敏，不可形之也。",
+     "speech": null,
+     "start": 195.5,
+     "end": 199.224
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：形之不得乎？",
+     "speech": null,
+     "start": 199.824,
+     "end": 202.436
+    },
+    {
+     "text": "不在口才道理文字，大眾若不識，休去遏去，師之語也，又誰聞耳？",
+     "speech": null,
+     "start": 202.686,
+     "end": 210.192
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師今復問諸眾，修道辦道，領導行道，何謂也？",
+     "speech": null,
+     "start": 210.792,
+     "end": 216.147
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：弟子不敏，乞師以示之。",
+     "speech": null,
+     "start": 216.747,
+     "end": 220.536
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道本自足，修則非道，使其復初耶！",
+     "speech": null,
+     "start": 221.136,
+     "end": 226.24
+    },
+    {
+     "text": "修之者儼若客也。",
+     "speech": null,
+     "start": 226.49,
+     "end": 228.876
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道本自然，辦則失道。",
+     "speech": null,
+     "start": 229.476,
+     "end": 232.451
+    },
+    {
+     "text": "天下有道，其生也天行；天下無道，仁義出，進德修業也。",
+     "speech": null,
+     "start": 232.701,
+     "end": 239.203
+    },
+    {
+     "text": "辦道也者儼若命也。",
+     "speech": null,
+     "start": 239.453,
+     "end": 242.025
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道本冥冥，不殊聖凡，人心隨流變化，聖人導之返樸。",
+     "speech": null,
+     "start": 242.625,
+     "end": 248.901
+    },
+    {
+     "text": "導也者如棋也，車馬炮使之，勝敗在人操作得法與否！",
+     "speech": null,
+     "start": 249.151,
+     "end": 255.311
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道本坦坦，眾生自溺，小人自棄，聖人教之，名謂行道。",
+     "speech": null,
+     "start": 255.911,
+     "end": 262.348
+    },
+    {
+     "text": "行道也者若養魚也，鹹淡大小不可類，飼料有別耳！",
+     "speech": null,
+     "start": 262.598,
+     "end": 268.411
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "前路祖讖語，三十六假弓長，七十二假祖師，諸眾見乎？",
+     "speech": null,
+     "start": 269.011,
+     "end": 275.634
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：不見，雖見一二而已矣！",
+     "speech": null,
+     "start": 276.234,
+     "end": 279.975
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：讖語非直言，直言非讖語。",
+     "speech": null,
+     "start": 280.575,
+     "end": 284.505
+    },
+    {
+     "text": "先覺者知其是數也。",
+     "speech": null,
+     "start": 284.755,
+     "end": 287.475
+    },
+    {
+     "text": "張祖三六丁亥涅槃復命，續以其名填表辦道者曰三六假弓長；孫祖天命止井七二癸亥，後續以其名填表辦道者曰七二假祖師。",
+     "speech": null,
+     "start": 287.725,
+     "end": 301.202
+    },
+    {
+     "text": "歷代師承，正法眼藏，祖祖相傳，雖無直言，皆有所示，自古及今亦如是耳！",
+     "speech": null,
+     "start": 301.452,
+     "end": 309.81
+    },
+    {
+     "text": "釋教外別傳，儒闇然而日章，皆示密付本心。",
+     "speech": null,
+     "start": 310.06,
+     "end": 315.272
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如曰：七十人生一朝悟，心本自由無塞自通三界。",
+     "speech": null,
+     "start": 315.872,
+     "end": 321.698
+    },
+    {
+     "text": "虛空不被諸塵所塞故曰虛空，堯舜之所以為堯舜也。",
+     "speech": null,
+     "start": 321.948,
+     "end": 327.872
+    },
+    {
+     "text": "休去遏去，學問之道無他，求其放心而已矣！",
+     "speech": null,
+     "start": 328.122,
+     "end": 333.335
+    },
+    {
+     "text": "修辦之道亦若是也，行者本然之自暢耳！",
+     "speech": null,
+     "start": 333.585,
+     "end": 338.246
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：一語道破一生迷，一燈照亮千年暗，有緣遇佛出世，無緣遇佛涅槃，今得聖示，皆大歡喜，作禮謝恩。",
+     "speech": null,
+     "start": 338.846,
+     "end": 350.261
+    }
+   ]
+  }
+ ]
+}

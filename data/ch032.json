@@ -1,0 +1,292 @@
+{
+ "order": 28,
+ "id": 32,
+ "title": "疑問品第二十八",
+ "audio": "ch032.mp3",
+ "duration": 209.114,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "疑問品第二十八",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.295
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師住世所以傳道授業解惑也。",
+     "speech": null,
+     "start": 2.895,
+     "end": 6.656
+    },
+    {
+     "text": "修子疑而不解，超生無門。",
+     "speech": null,
+     "start": 6.906,
+     "end": 10.198
+    },
+    {
+     "text": "捨財以為功德，實無功德也。",
+     "speech": null,
+     "start": 10.448,
+     "end": 13.927
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道脈延綿，祖師住世，為天地立心，為生民立則，為聖人繼絕學也。",
+     "speech": null,
+     "start": 14.527,
+     "end": 22.03
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時有許文賢、林長榮，在二盤學修數載，三施不後，終未得開悟，疑惑不解。",
+     "speech": null,
+     "start": 22.63,
+     "end": 31.117
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "下元甲子七赤，鼎泰當令，二者接線三盤，隨破多載疑問，願捨生死，隨師轉輪，以化群生。",
+     "speech": null,
+     "start": 31.717,
+     "end": 42.139
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛為眾生生死，故了生死；眾生為我生死，故入生死。",
+     "speech": null,
+     "start": 42.739,
+     "end": 48.922
+    },
+    {
+     "text": "地藏入地獄而成佛，釋尊現人間而證無上佛陀，是故眾生為天堂而絕天堂。",
+     "speech": null,
+     "start": 49.172,
+     "end": 57.704
+    },
+    {
+     "text": "是以不成成，不入入。",
+     "speech": null,
+     "start": 57.954,
+     "end": 60.734
+    },
+    {
+     "text": "不生生，不死死。",
+     "speech": null,
+     "start": 60.984,
+     "end": 63.536
+    },
+    {
+     "text": "不上上，不下下也。",
+     "speech": null,
+     "start": 63.786,
+     "end": 66.519
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文賢屢聞三寶講解，古人得道三千功八百果，若以數計，似違聖意，多年疑問不解，乞祖開示。",
+     "speech": null,
+     "start": 67.119,
+     "end": 77.325
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：三千者天地也。",
+     "speech": null,
+     "start": 77.925,
+     "end": 80.819
+    },
+    {
+     "text": "德若天地無為名謂功。",
+     "speech": "德若天地無惟名謂功。",
+     "start": 81.069,
+     "end": 83.933
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "八百果者似未足也。",
+     "speech": null,
+     "start": 84.533,
+     "end": 87.198
+    },
+    {
+     "text": "菩薩之心若天地運行，覺行未圓故名八百。",
+     "speech": null,
+     "start": 87.448,
+     "end": 92.381
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "八百未證實位而有權位者也。",
+     "speech": null,
+     "start": 92.981,
+     "end": 96.566
+    },
+    {
+     "text": "實者內外覺行圓滿名謂佛；權者內有三千之圓，而外八百之未圓，故名菩薩。",
+     "speech": null,
+     "start": 96.816,
+     "end": 105.236
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "內心外行，外行不足實位可以得道，八百果則如是耳！",
+     "speech": null,
+     "start": 105.836,
+     "end": 111.79
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文賢聞釋，歡悅跳躍，過去積惑迎刃而解，書寫影印，以告大眾，勿執功德名三千功，今聞祖師出世，不枉此生。",
+     "speech": null,
+     "start": 112.39,
+     "end": 124.381
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "長榮聞釋，未解三千天地，適逢曉勤謁祖，修書寄乞聖示：三千大千世界，何不曰四千大千世界？",
+     "speech": null,
+     "start": 124.981,
+     "end": 135.862
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：修子未悟，以為三千小世界為一中世界，三千中世界為一大世界，宇宙之大，三千個大世界，是謂三千大千世界。",
+     "speech": null,
+     "start": 136.462,
+     "end": 149.39
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "宇宙儒名之大，無外也；釋名虛空，四維上下虛空不可思量；道名無極，六合無有邊際。",
+     "speech": null,
+     "start": 149.99,
+     "end": 159.525
+    },
+    {
+     "text": "若以數三千則違聖意也。",
+     "speech": null,
+     "start": 159.775,
+     "end": 162.885
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "虛空無外故無內，無極不可思量故無邊，是故數以三千有量，誤己誤人。",
+     "speech": null,
+     "start": 163.485,
+     "end": 171.441
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "所謂千者週也，諸千皆大，無有邊際故名。",
+     "speech": null,
+     "start": 172.041,
+     "end": 176.913
+    },
+    {
+     "text": "一千大世界名皇極象天，二千大世界名太極氣天，三千大世界名無極理天。",
+     "speech": null,
+     "start": 177.163,
+     "end": 185.669
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "第一大千，質也；二大千，氣也；三大千，理也；三千大而不可思量，名三千大千世界。",
+     "speech": null,
+     "start": 186.269,
+     "end": 195.892
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若以量計皆不可謂大，三千雖大亦不可執大，因之有小故大名。",
+     "speech": null,
+     "start": 196.492,
+     "end": 203.326
+    },
+    {
+     "text": "三千不為大更不為小，雖名為大實非大也。",
+     "speech": null,
+     "start": 203.576,
+     "end": 208.514
+    }
+   ]
+  }
+ ]
+}

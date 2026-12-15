@@ -1,0 +1,766 @@
+{
+ "order": 48,
+ "id": 52,
+ "title": "三才品第四十八",
+ "audio": "ch052.mp3",
+ "duration": 357.558,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三才品第四十八",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.514
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時下元七赤，歲次丁卯春節，樞機院蘇鳴東，三明主理四暗長老，率臺泰星馬三盤弟子百眾，於曼谷京畿曼林臨時佛堂，晋謁祖師。",
+     "speech": "時下元七赤，歲次丁卯春節，樞機院蘇鳴東，三明主理四暗掌老，率臺泰星馬三盤弟子百眾，於曼谷京畿曼林臨時佛堂，晋謁祖師。",
+     "start": 3.114,
+     "end": 17.378
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師尊師母分坐左右兩旁，香煙裊繞，一片寂然，師徒道喜，法會遂成。",
+     "speech": null,
+     "start": 17.978,
+     "end": 25.859
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：青牛遠已，火虎亦辭，今赤兔呈祥，萬象更新，道德依舊，萬仙菩薩，八部天龍，候拔諸神，沐浴天恩，會聚一堂，同讚盛會，四因成熟，願諸聖子在此赤兔呈祥之歲，同體天意，以印師心，共駕鼎泰法船，直航聖域，以現無修無證本然，則無忝所生也。",
+     "speech": null,
+     "start": 26.459,
+     "end": 54.149
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今徵諸子，何謂三才本然？",
+     "speech": null,
+     "start": 54.749,
+     "end": 58.143
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復成曰：天地正氣。",
+     "speech": null,
+     "start": 58.743,
+     "end": 61.529
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "正育曰：三才一理。",
+     "speech": null,
+     "start": 62.129,
+     "end": 64.744
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：玉君！",
+     "speech": null,
+     "start": 65.344,
+     "end": 67.252
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 67.502,
+     "end": 69.128
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "君曰：天地人共通之道。",
+     "speech": null,
+     "start": 69.728,
+     "end": 72.818
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：三才本然者，天之為天，地之為地，人之為人也。",
+     "speech": null,
+     "start": 73.418,
+     "end": 79.682
+    },
+    {
+     "text": "此謂各正其位，而司其責也。",
+     "speech": null,
+     "start": 79.932,
+     "end": 83.555
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天之位則高明，所以覆物；地之位則博厚，所以載物；人立其中，上法高明，下效博厚，所以忠恕明命。",
+     "speech": null,
+     "start": 84.155,
+     "end": 95.495
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "覆者萬物化焉，載者萬物育焉，明命者萬民歸焉，所以配天地之德也。",
+     "speech": null,
+     "start": 96.095,
+     "end": 103.525
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是其然，其位正，其責司耳！",
+     "speech": null,
+     "start": 104.125,
+     "end": 108.686
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：聖子！",
+     "speech": null,
+     "start": 109.286,
+     "end": 111.202
+    },
+    {
+     "text": "神人共聚，法會遂成，願諸子隨母共乞祖師大人法會賜名。",
+     "speech": null,
+     "start": 111.452,
+     "end": 118.143
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉！",
+     "speech": null,
+     "start": 118.743,
+     "end": 120.732
+    },
+    {
+     "text": "善哉！",
+     "speech": null,
+     "start": 120.982,
+     "end": 122.299
+    },
+    {
+     "text": "歲次赤兔，王者盛德則至，名赤兔法會。",
+     "speech": null,
+     "start": 122.549,
+     "end": 127.412
+    },
+    {
+     "text": "今之師徒問答心印，名三才品。",
+     "speech": null,
+     "start": 127.662,
+     "end": 131.456
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：百叩聖祖，法會賜名。",
+     "speech": null,
+     "start": 132.056,
+     "end": 135.704
+    },
+    {
+     "text": "復問諸子，上帝與我何殊？",
+     "speech": null,
+     "start": 135.954,
+     "end": 139.258
+    },
+    {
+     "text": "陳連貴！",
+     "speech": null,
+     "start": 139.508,
+     "end": 140.986
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "貴曰：法天地之德，效祖師之行。",
+     "speech": null,
+     "start": 141.586,
+     "end": 145.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：可乎？",
+     "speech": null,
+     "start": 146.32,
+     "end": 148.208
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "貴曰：盡力而為。",
+     "speech": null,
+     "start": 148.808,
+     "end": 151.262
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是有殊上帝。",
+     "speech": null,
+     "start": 151.862,
+     "end": 154.695
+    },
+    {
+     "text": "頓漸惟心，南頓北漸將欲顯矣！",
+     "speech": null,
+     "start": 154.945,
+     "end": 158.82
+    },
+    {
+     "text": "吾道一貫頓法，樞機三明四暗也。",
+     "speech": null,
+     "start": 159.07,
+     "end": 162.974
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：白聖心！",
+     "speech": null,
+     "start": 163.574,
+     "end": 165.829
+    },
+    {
+     "text": "上帝與爾何殊？",
+     "speech": null,
+     "start": 166.079,
+     "end": 168.257
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心曰：象帝之子者，所以無殊。",
+     "speech": null,
+     "start": 168.857,
+     "end": 172.613
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：星洲賜昌！",
+     "speech": null,
+     "start": 173.213,
+     "end": 175.728
+    },
+    {
+     "text": "鼎勝！",
+     "speech": null,
+     "start": 175.978,
+     "end": 177.28
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 177.53,
+     "end": 179.156
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昌曰：非其心者遠遠上帝也。",
+     "speech": null,
+     "start": 179.756,
+     "end": 183.344
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勝曰：即是，是即。",
+     "speech": null,
+     "start": 183.944,
+     "end": 186.752
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：明乎祖師禪者可以知道矣。",
+     "speech": null,
+     "start": 187.352,
+     "end": 191.254
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "上帝遠乎？",
+     "speech": null,
+     "start": 191.854,
+     "end": 193.586
+    },
+    {
+     "text": "遠乎上帝？",
+     "speech": null,
+     "start": 193.836,
+     "end": 195.609
+    },
+    {
+     "text": "林長老晋成！",
+     "speech": "林掌老晋成！",
+     "start": 195.859,
+     "end": 197.867
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：上帝不遠人，是人遠也，須臾即之。",
+     "speech": null,
+     "start": 198.467,
+     "end": 203.431
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：即離，離即，故不能明心見性。",
+     "speech": null,
+     "start": 204.031,
+     "end": 208.479
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，遠遠臺泰，離乎？",
+     "speech": null,
+     "start": 209.079,
+     "end": 212.506
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：不也。",
+     "speech": null,
+     "start": 213.106,
+     "end": 215.022
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：三才萬物之根如是與我無殊，修子不悟，故道深理玄。",
+     "speech": null,
+     "start": 215.622,
+     "end": 222.385
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：可以一貫者沒有深淺也。",
+     "speech": null,
+     "start": 222.985,
+     "end": 226.573
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：正邪何殊？",
+     "speech": null,
+     "start": 227.173,
+     "end": 229.604
+    },
+    {
+     "text": "梁正育！",
+     "speech": null,
+     "start": 229.854,
+     "end": 231.37
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "育曰：無殊，起心自有分別。",
+     "speech": null,
+     "start": 231.97,
+     "end": 235.543
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：能現其然，無有正邪，無正無邪名正，願徒正育天下顯現所全。",
+     "speech": null,
+     "start": 236.143,
+     "end": 244.063
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：天所全者地所全，地所全者人所全，故為三才。",
+     "speech": null,
+     "start": 244.663,
+     "end": 250.971
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：一貫之道也。",
+     "speech": null,
+     "start": 251.571,
+     "end": 254.07
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：萬物之主，其貫也甚有蠱毒者何以故？",
+     "speech": null,
+     "start": 254.67,
+     "end": 259.543
+    },
+    {
+     "text": "心助！",
+     "speech": null,
+     "start": 259.793,
+     "end": 261.075
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "助曰：以為平衡，所以生生不息。",
+     "speech": null,
+     "start": 261.675,
+     "end": 265.706
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：如是！",
+     "speech": null,
+     "start": 266.306,
+     "end": 268.234
+    },
+    {
+     "text": "其主氣化萬彙以為養，生剋制化，所以長久。",
+     "speech": null,
+     "start": 268.484,
+     "end": 273.732
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：陳萬安！",
+     "speech": null,
+     "start": 274.332,
+     "end": 276.486
+    },
+    {
+     "text": "爾乃中醫，以為如何？",
+     "speech": null,
+     "start": 276.736,
+     "end": 279.517
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "安曰：解與養也。",
+     "speech": null,
+     "start": 280.117,
+     "end": 282.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：蔣思永！",
+     "speech": null,
+     "start": 283.04,
+     "end": 285.205
+    },
+    {
+     "text": "星相推演運數，云何？",
+     "speech": null,
+     "start": 285.455,
+     "end": 288.396
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "永曰：窮通禍福莫非如是，因果業力莫不由斯道也。",
+     "speech": null,
+     "start": 288.996,
+     "end": 294.766
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：生剋制化者成也。",
+     "speech": null,
+     "start": 295.366,
+     "end": 298.517
+    },
+    {
+     "text": "孔子成聖，云何？",
+     "speech": null,
+     "start": 298.767,
+     "end": 301.273
+    },
+    {
+     "text": "梁正育！",
+     "speech": null,
+     "start": 301.523,
+     "end": 303.039
+    },
+    {
+     "text": "吳忠信！",
+     "speech": null,
+     "start": 303.289,
+     "end": 304.78
+    },
+    {
+     "text": "林德雄！",
+     "speech": null,
+     "start": 305.03,
+     "end": 306.566
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "育曰：其無為耶！",
+     "speech": "育曰：其無惟耶！",
+     "start": 307.166,
+     "end": 309.557
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "信曰：其無心耶！",
+     "speech": null,
+     "start": 310.157,
+     "end": 312.671
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：其有惡耶！",
+     "speech": null,
+     "start": 313.271,
+     "end": 315.745
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：無亂臣賊子，孔子不成聖。",
+     "speech": null,
+     "start": 316.345,
+     "end": 320.348
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白聖心！",
+     "speech": null,
+     "start": 320.948,
+     "end": 322.582
+    },
+    {
+     "text": "無非不顯是，沒有詈爾者不顯爾誠也，是故詈爾者成爾者，如是生剋制化耳！",
+     "speech": null,
+     "start": 322.832,
+     "end": 330.974
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：萬物貫之若其所生，所以為母。",
+     "speech": null,
+     "start": 331.574,
+     "end": 335.989
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地之道，其紀也陰陽，其化也五六，所以長久。",
+     "speech": null,
+     "start": 336.589,
+     "end": 342.032
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明天地之紀，則明人之紀，道脈綿延亦若是，生剋制化，五六妙用，故道脈長久。",
+     "speech": null,
+     "start": 342.632,
+     "end": 351.413
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地以六氣運行萬物，人以六腑運行周身。",
+     "speech": null,
+     "start": 352.013,
+     "end": 356.958
+    }
+   ]
+  }
+ ]
+}

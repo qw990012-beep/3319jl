@@ -1,0 +1,338 @@
+{
+ "order": 47,
+ "id": 51,
+ "title": "導正品第四十七",
+ "audio": "ch051.mp3",
+ "duration": 146.249,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "導正品第四十七",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.524
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：今聞神功九則，行之若天運行，五運六氣周流不息以養萬物，不得面授者出偏否？",
+     "speech": null,
+     "start": 3.124,
+     "end": 12.736
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：功之為義者功效也，導引內氣舒暢，以達全生為功，恐行者出偏，順逆顛倒，宜以面授。",
+     "speech": null,
+     "start": 13.336,
+     "end": 23.55
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：內氣之御於身，何以為導？",
+     "speech": null,
+     "start": 24.15,
+     "end": 28.027
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：意也！",
+     "speech": null,
+     "start": 28.627,
+     "end": 30.472
+    },
+    {
+     "text": "息也！",
+     "speech": null,
+     "start": 30.722,
+     "end": 31.977
+    },
+    {
+     "text": "動也！",
+     "speech": null,
+     "start": 32.227,
+     "end": 33.496
+    },
+    {
+     "text": "所行者一也！",
+     "speech": null,
+     "start": 33.746,
+     "end": 35.647
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：其義云何？",
+     "speech": null,
+     "start": 36.247,
+     "end": 38.686
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：惟心也。",
+     "speech": null,
+     "start": 39.286,
+     "end": 41.408
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：內景，外景，數息，如之何？",
+     "speech": null,
+     "start": 42.008,
+     "end": 46.323
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：惟心也。",
+     "speech": null,
+     "start": 46.923,
+     "end": 49.045
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：臻之其功，何以防偏？",
+     "speech": null,
+     "start": 49.645,
+     "end": 53.185
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：解脫身形，清心寡欲，時食節度以為先。",
+     "speech": null,
+     "start": 53.785,
+     "end": 59.229
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：弟子行若身輕足重，如之何？",
+     "speech": null,
+     "start": 59.829,
+     "end": 64.209
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：偏也。",
+     "speech": null,
+     "start": 64.809,
+     "end": 66.729
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：願祖師導正！",
+     "speech": null,
+     "start": 67.329,
+     "end": 69.922
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：行者身輕足重，身重足輕，皆是出偏，身形未解也。",
+     "speech": null,
+     "start": 70.522,
+     "end": 77.316
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：願聞解脫之要！",
+     "speech": null,
+     "start": 77.916,
+     "end": 80.696
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：導引形氣若一，律陰陽於周天，所以從神也。",
+     "speech": null,
+     "start": 81.296,
+     "end": 87.15
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：縛者何解？",
+     "speech": null,
+     "start": 87.75,
+     "end": 90.134
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：運以化之，逼以逐之，可也。",
+     "speech": null,
+     "start": 90.734,
+     "end": 94.812
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：如之何？",
+     "speech": null,
+     "start": 95.412,
+     "end": 97.614
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：反之也，內以使外，上以使下，下以使上。",
+     "speech": null,
+     "start": 98.214,
+     "end": 103.758
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：其猶張弓乎？",
+     "speech": null,
+     "start": 104.358,
+     "end": 106.983
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：仁！",
+     "speech": null,
+     "start": 107.583,
+     "end": 109.29
+    },
+    {
+     "text": "悟者也，若天之道乎！",
+     "speech": null,
+     "start": 109.54,
+     "end": 112.253
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "經天地律陰陽，若日月之軌，抑舉損補，以至於無為，則止其道。",
+     "speech": "經天地律陰陽，若日月之軌，抑舉損補，以至於無惟，則止其道。",
+     "start": 112.853,
+     "end": 119.894
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：天地陰陽自然，損補則失道，人違其然故不全形，既已者如之何？",
+     "speech": null,
+     "start": 120.494,
+     "end": 128.394
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：張弓之道，莫非升降以中止，損補也。",
+     "speech": null,
+     "start": 128.994,
+     "end": 134.073
+    },
+    {
+     "text": "聖人之道亦然，失道所以傳道。",
+     "speech": null,
+     "start": 134.323,
+     "end": 138.137
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：弟子領解祖師之意，惟願群生全形，叩別恩師星馬行。",
+     "speech": null,
+     "start": 138.737,
+     "end": 145.649
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "order": 49,
+ "id": 53,
+ "title": "七赤形象品第四十九",
+ "audio": "ch053.mp3",
+ "duration": 173.055,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "七赤形象品第四十九",
+     "speech": null,
+     "start": 0.0,
+     "end": 3.09
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：洛書紫白，今破軍當令，下元七赤，其位兑，其象金，其氣鋭也。",
+     "speech": null,
+     "start": 3.69,
+     "end": 11.819
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人心隨之，君子不彰，小人鋭而機智出焉，凡夫鋭而舉之，聖人鋭而不利。",
+     "speech": null,
+     "start": 12.419,
+     "end": 20.47
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "菲國殷氏舉柯翻馬，伊朗鬥爭李根，莫非破軍之鋭氣，所以敵也。",
+     "speech": null,
+     "start": 21.07,
+     "end": 28.151
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：今問諸子，有敵否？",
+     "speech": null,
+     "start": 28.751,
+     "end": 31.934
+    },
+    {
+     "text": "陳觀心！",
+     "speech": null,
+     "start": 32.184,
+     "end": 33.75
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心曰：無敵。",
+     "speech": null,
+     "start": 34.35,
+     "end": 36.276
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：有敵否？",
+     "speech": null,
+     "start": 36.876,
+     "end": 38.932
+    },
+    {
+     "text": "陳賜昌！",
+     "speech": null,
+     "start": 39.182,
+     "end": 40.794
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昌曰：無敵。",
+     "speech": null,
+     "start": 41.394,
+     "end": 43.287
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：有敵否？",
+     "speech": null,
+     "start": 43.887,
+     "end": 45.943
+    },
+    {
+     "text": "陳玉君！",
+     "speech": null,
+     "start": 46.193,
+     "end": 47.732
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "君曰：有敵。",
+     "speech": null,
+     "start": 48.332,
+     "end": 50.192
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：有敵否？",
+     "speech": null,
+     "start": 50.792,
+     "end": 52.849
+    },
+    {
+     "text": "許忍！",
+     "speech": null,
+     "start": 53.099,
+     "end": 54.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "忍曰：有敵。",
+     "speech": null,
+     "start": 54.92,
+     "end": 56.766
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：敵有內外，內敵不去則塞道，故不能明心見性。",
+     "speech": null,
+     "start": 57.366,
+     "end": 63.38
+    },
+    {
+     "text": "修真無外敵，惟內可畏，不鋤內敵則心不淨，地獄之門開也。",
+     "speech": null,
+     "start": 63.63,
+     "end": 70.414
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白聖心！",
+     "speech": null,
+     "start": 71.014,
+     "end": 72.648
+    },
+    {
+     "text": "有敵否？",
+     "speech": null,
+     "start": 72.898,
+     "end": 74.303
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心曰：至誠無敵，覺性窮源。",
+     "speech": null,
+     "start": 74.903,
+     "end": 78.6
+    },
+    {
+     "text": "負荷聖任，堅守道盤，恭敬不如遵從天命，師徒和光，衝破萬難，四海之內皆兄弟，故無敵。",
+     "speech": null,
+     "start": 78.85,
+     "end": 88.988
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉！",
+     "speech": null,
+     "start": 89.588,
+     "end": 91.577
+    },
+    {
+     "text": "師徒印心，鋤其內敵，則外敵自去，以至於不鋤不去則已矣！",
+     "speech": null,
+     "start": 91.827,
+     "end": 98.45
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，木子之義云何？",
+     "speech": null,
+     "start": 99.05,
+     "end": 102.301
+    },
+    {
+     "text": "張錫村！",
+     "speech": null,
+     "start": 102.551,
+     "end": 104.109
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "村曰：東方甲乙為木，甲子之義也。",
+     "speech": null,
+     "start": 104.709,
+     "end": 108.853
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是否？",
+     "speech": null,
+     "start": 109.453,
+     "end": 111.577
+    },
+    {
+     "text": "許勝南！",
+     "speech": null,
+     "start": 111.827,
+     "end": 113.383
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "南曰：十八小子，十九也。",
+     "speech": null,
+     "start": 113.983,
+     "end": 117.33
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉！",
+     "speech": null,
+     "start": 117.93,
+     "end": 119.919
+    },
+    {
+     "text": "甲子與十九，諸子明乎五行子母關係否？",
+     "speech": null,
+     "start": 120.169,
+     "end": 124.83
+    },
+    {
+     "text": "明者禪讖揭矣！",
+     "speech": null,
+     "start": 125.08,
+     "end": 127.25
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "木之母者水，之子者火，是故火為木子，禪機明矣！",
+     "speech": null,
+     "start": 127.85,
+     "end": 133.575
+    },
+    {
+     "text": "火精佛尊現矣！",
+     "speech": null,
+     "start": 133.825,
+     "end": 136.055
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今赤兔呈祥，願諸子不朽，國父立志做大事，不做大官；蔣公置個人生死於度外，故留不朽青史。",
+     "speech": null,
+     "start": 136.655,
+     "end": 147.266
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "古今之遺臭萬年，流芳千古者，皆為義與利之殊途也。",
+     "speech": null,
+     "start": 147.866,
+     "end": 153.764
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自古多垂名，今人多重利，願吾聖子志於道，不重名，不重利，以至於無求，則品自高。",
+     "speech": null,
+     "start": 154.364,
+     "end": 163.886
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "和光同塵，不立德，不居功，不求名，不為福，則不朽，所以天命盡矣！",
+     "speech": null,
+     "start": 164.486,
+     "end": 172.455
+    }
+   ]
+  }
+ ]
+}

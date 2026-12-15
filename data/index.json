@@ -1,5 +1,5 @@
 {
- "version": "2026-12-14T13:41:32",
+ "version": "2026-12-15T21:08:05",
  "chapters": [
   {
    "order": 1,
@@ -10,6 +10,946 @@
    "duration": 350.533,
    "size": 1674949,
    "rev": "5b6a5b11212b"
+  },
+  {
+   "order": 2,
+   "id": 6,
+   "title": "待時品第二",
+   "audio": "ch006.mp3",
+   "manifest": "ch006.json",
+   "duration": 119.247,
+   "size": 630892,
+   "rev": "84d24846f263"
+  },
+  {
+   "order": 3,
+   "id": 7,
+   "title": "開緣品第三",
+   "audio": "ch007.mp3",
+   "manifest": "ch007.json",
+   "duration": 140.354,
+   "size": 703177,
+   "rev": "f913c5aabb5b"
+  },
+  {
+   "order": 4,
+   "id": 8,
+   "title": "道統品第四",
+   "audio": "ch008.mp3",
+   "manifest": "ch008.json",
+   "duration": 784.478,
+   "size": 3897185,
+   "rev": "b254452a9cf3"
+  },
+  {
+   "order": 5,
+   "id": 9,
+   "title": "三寶品第五",
+   "audio": "ch009.mp3",
+   "manifest": "ch009.json",
+   "duration": 225.774,
+   "size": 1181154,
+   "rev": "19c96d186cbb"
+  },
+  {
+   "order": 6,
+   "id": 10,
+   "title": "三期品第六",
+   "audio": "ch010.mp3",
+   "manifest": "ch010.json",
+   "duration": 242.318,
+   "size": 1204319,
+   "rev": "e9068c5cb7a4"
+  },
+  {
+   "order": 7,
+   "id": 11,
+   "title": "生死品第七",
+   "audio": "ch011.mp3",
+   "manifest": "ch011.json",
+   "duration": 271.816,
+   "size": 1401456,
+   "rev": "d46350c8c277"
+  },
+  {
+   "order": 8,
+   "id": 12,
+   "title": "談心品第八",
+   "audio": "ch012.mp3",
+   "manifest": "ch012.json",
+   "duration": 206.821,
+   "size": 970704,
+   "rev": "74194bc6b43f"
+  },
+  {
+   "order": 9,
+   "id": 13,
+   "title": "三心品第九",
+   "audio": "ch013.mp3",
+   "manifest": "ch013.json",
+   "duration": 222.468,
+   "size": 1139605,
+   "rev": "3d6c6d6bcaa9"
+  },
+  {
+   "order": 10,
+   "id": 14,
+   "title": "三覺品第十",
+   "audio": "ch014.mp3",
+   "manifest": "ch014.json",
+   "duration": 146.863,
+   "size": 743623,
+   "rev": "225464093ea1"
+  },
+  {
+   "order": 11,
+   "id": 15,
+   "title": "天時品第十一",
+   "audio": "ch015.mp3",
+   "manifest": "ch015.json",
+   "duration": 505.972,
+   "size": 2542962,
+   "rev": "f569e9854609"
+  },
+  {
+   "order": 12,
+   "id": 16,
+   "title": "大衍品第十二",
+   "audio": "ch016.mp3",
+   "manifest": "ch016.json",
+   "duration": 575.548,
+   "size": 2884606,
+   "rev": "f5852b8f588f"
+  },
+  {
+   "order": 13,
+   "id": 17,
+   "title": "出世品第十三",
+   "audio": "ch017.mp3",
+   "manifest": "ch017.json",
+   "duration": 523.728,
+   "size": 2635332,
+   "rev": "331b031bceb8"
+  },
+  {
+   "order": 14,
+   "id": 18,
+   "title": "禪語品第十四",
+   "audio": "ch018.mp3",
+   "manifest": "ch018.json",
+   "duration": 409.586,
+   "size": 2011279,
+   "rev": "2c6c59e86cf3"
+  },
+  {
+   "order": 15,
+   "id": 19,
+   "title": "因果品第十五",
+   "audio": "ch019.mp3",
+   "manifest": "ch019.json",
+   "duration": 282.282,
+   "size": 1439512,
+   "rev": "5a1433071220"
+  },
+  {
+   "order": 16,
+   "id": 20,
+   "title": "悟禪品第十六",
+   "audio": "ch020.mp3",
+   "manifest": "ch020.json",
+   "duration": 481.552,
+   "size": 2490990,
+   "rev": "c34f78190f73"
+  },
+  {
+   "order": 17,
+   "id": 21,
+   "title": "性命品第十七",
+   "audio": "ch021.mp3",
+   "manifest": "ch021.json",
+   "duration": 350.346,
+   "size": 1746729,
+   "rev": "e945e1c14321"
+  },
+  {
+   "order": 18,
+   "id": 22,
+   "title": "知五品第十八",
+   "audio": "ch022.mp3",
+   "manifest": "ch022.json",
+   "duration": 219.413,
+   "size": 1113318,
+   "rev": "867cf79114ba"
+  },
+  {
+   "order": 19,
+   "id": 23,
+   "title": "返照品第十九",
+   "audio": "ch023.mp3",
+   "manifest": "ch023.json",
+   "duration": 469.435,
+   "size": 2196483,
+   "rev": "37519775d727"
+  },
+  {
+   "order": 20,
+   "id": 24,
+   "title": "知命品第二十",
+   "audio": "ch024.mp3",
+   "manifest": "ch024.json",
+   "duration": 356.661,
+   "size": 1737487,
+   "rev": "20dafc55b9a5"
+  },
+  {
+   "order": 21,
+   "id": 25,
+   "title": "心道品第二十一",
+   "audio": "ch025.mp3",
+   "manifest": "ch025.json",
+   "duration": 350.861,
+   "size": 1703188,
+   "rev": "d9662eef79c1"
+  },
+  {
+   "order": 22,
+   "id": 26,
+   "title": "山風品第二十二",
+   "audio": "ch026.mp3",
+   "manifest": "ch026.json",
+   "duration": 394.064,
+   "size": 2008552,
+   "rev": "dab5fbb6cfa3"
+  },
+  {
+   "order": 23,
+   "id": 27,
+   "title": "鼎泰法會品第二十三",
+   "audio": "ch027.mp3",
+   "manifest": "ch027.json",
+   "duration": 563.988,
+   "size": 2688937,
+   "rev": "cbfb7aac3ed4"
+  },
+  {
+   "order": 24,
+   "id": 28,
+   "title": "末後一着與萬八傳燈品第二十四",
+   "audio": "ch028.mp3",
+   "manifest": "ch028.json",
+   "duration": 766.995,
+   "size": 3960906,
+   "rev": "932a0d6178de"
+  },
+  {
+   "order": 25,
+   "id": 29,
+   "title": "二五相交品第二十五",
+   "audio": "ch029.mp3",
+   "manifest": "ch029.json",
+   "duration": 209.792,
+   "size": 1062869,
+   "rev": "cd16d1d492c0"
+  },
+  {
+   "order": 26,
+   "id": 30,
+   "title": "不二法門品第二十六",
+   "audio": "ch030.mp3",
+   "manifest": "ch030.json",
+   "duration": 174.797,
+   "size": 875826,
+   "rev": "e440724c2846"
+  },
+  {
+   "order": 27,
+   "id": 31,
+   "title": "人道品第二十七",
+   "audio": "ch031.mp3",
+   "manifest": "ch031.json",
+   "duration": 257.785,
+   "size": 1271694,
+   "rev": "34f1f4f3777e"
+  },
+  {
+   "order": 28,
+   "id": 32,
+   "title": "疑問品第二十八",
+   "audio": "ch032.mp3",
+   "manifest": "ch032.json",
+   "duration": 209.114,
+   "size": 1078346,
+   "rev": "9f3e2366303c"
+  },
+  {
+   "order": 29,
+   "id": 33,
+   "title": "坐禪品第二十九",
+   "audio": "ch033.mp3",
+   "manifest": "ch033.json",
+   "duration": 1015.333,
+   "size": 5289339,
+   "rev": "c3b5453daccc"
+  },
+  {
+   "order": 30,
+   "id": 34,
+   "title": "道脈玄機品第三十",
+   "audio": "ch034.mp3",
+   "manifest": "ch034.json",
+   "duration": 544.25,
+   "size": 2890342,
+   "rev": "075a0d21a8cc"
+  },
+  {
+   "order": 31,
+   "id": 35,
+   "title": "一指禪機品第三十一",
+   "audio": "ch035.mp3",
+   "manifest": "ch035.json",
+   "duration": 294.432,
+   "size": 1393877,
+   "rev": "c45d4e1e6a5a"
+  },
+  {
+   "order": 32,
+   "id": 36,
+   "title": "見地品第三十二",
+   "audio": "ch036.mp3",
+   "manifest": "ch036.json",
+   "duration": 154.606,
+   "size": 726139,
+   "rev": "891627d69a32"
+  },
+  {
+   "order": 33,
+   "id": 37,
+   "title": "定律品第三十三",
+   "audio": "ch037.mp3",
+   "manifest": "ch037.json",
+   "duration": 114.652,
+   "size": 543302,
+   "rev": "f7654b9b483e"
+  },
+  {
+   "order": 34,
+   "id": 38,
+   "title": "觀音品第三十四",
+   "audio": "ch038.mp3",
+   "manifest": "ch038.json",
+   "duration": 269.731,
+   "size": 1291695,
+   "rev": "3a95df6a94de"
+  },
+  {
+   "order": 35,
+   "id": 39,
+   "title": "三順四願品第三十五",
+   "audio": "ch039.mp3",
+   "manifest": "ch039.json",
+   "duration": 263.735,
+   "size": 1278706,
+   "rev": "62bbb297910a"
+  },
+  {
+   "order": 36,
+   "id": 40,
+   "title": "隨師轉輪品第三十六",
+   "audio": "ch040.mp3",
+   "manifest": "ch040.json",
+   "duration": 474.424,
+   "size": 2235319,
+   "rev": "d3dc76164553"
+  },
+  {
+   "order": 37,
+   "id": 41,
+   "title": "山水品第三十七",
+   "audio": "ch041.mp3",
+   "manifest": "ch041.json",
+   "duration": 69.666,
+   "size": 354450,
+   "rev": "69e12cd4e597"
+  },
+  {
+   "order": 38,
+   "id": 42,
+   "title": "泰南遊品第三十八",
+   "audio": "ch042.mp3",
+   "manifest": "ch042.json",
+   "duration": 140.026,
+   "size": 696588,
+   "rev": "77b11b276497"
+  },
+  {
+   "order": 39,
+   "id": 43,
+   "title": "無忍品第三十九",
+   "audio": "ch043.mp3",
+   "manifest": "ch043.json",
+   "duration": 319.432,
+   "size": 1522031,
+   "rev": "635eeef750a5"
+  },
+  {
+   "order": 40,
+   "id": 44,
+   "title": "天理品第四十",
+   "audio": "ch044.mp3",
+   "manifest": "ch044.json",
+   "duration": 495.767,
+   "size": 2326536,
+   "rev": "92f714f0e2f4"
+  },
+  {
+   "order": 41,
+   "id": 45,
+   "title": "無為品第四十一",
+   "audio": "ch045.mp3",
+   "manifest": "ch045.json",
+   "duration": 188.713,
+   "size": 928981,
+   "rev": "f99dffec4538"
+  },
+  {
+   "order": 42,
+   "id": 46,
+   "title": "佛規品第四十二",
+   "audio": "ch046.mp3",
+   "manifest": "ch046.json",
+   "duration": 547.315,
+   "size": 2698823,
+   "rev": "1781f6faa428"
+  },
+  {
+   "order": 43,
+   "id": 47,
+   "title": "九蓮運數品第四十三",
+   "audio": "ch047.mp3",
+   "manifest": "ch047.json",
+   "duration": 158.923,
+   "size": 807968,
+   "rev": "a1f9caf2b68c"
+  },
+  {
+   "order": 44,
+   "id": 48,
+   "title": "天象品第四十四",
+   "audio": "ch048.mp3",
+   "manifest": "ch048.json",
+   "duration": 255.425,
+   "size": 1206520,
+   "rev": "9d092a71a21b"
+  },
+  {
+   "order": 45,
+   "id": 49,
+   "title": "陰陽經絡品第四十五",
+   "audio": "ch049.mp3",
+   "manifest": "ch049.json",
+   "duration": 346.183,
+   "size": 1716706,
+   "rev": "ddf4b6f58fcc"
+  },
+  {
+   "order": 46,
+   "id": 50,
+   "title": "神功品第四十六",
+   "audio": "ch050.mp3",
+   "manifest": "ch050.json",
+   "duration": 185.078,
+   "size": 932855,
+   "rev": "6da58c3d94fc"
+  },
+  {
+   "order": 47,
+   "id": 51,
+   "title": "導正品第四十七",
+   "audio": "ch051.mp3",
+   "manifest": "ch051.json",
+   "duration": 146.249,
+   "size": 659930,
+   "rev": "713069d2150d"
+  },
+  {
+   "order": 48,
+   "id": 52,
+   "title": "三才品第四十八",
+   "audio": "ch052.mp3",
+   "manifest": "ch052.json",
+   "duration": 357.558,
+   "size": 1644449,
+   "rev": "56c4da10b8ee"
+  },
+  {
+   "order": 49,
+   "id": 53,
+   "title": "七赤形象品第四十九",
+   "audio": "ch053.mp3",
+   "manifest": "ch053.json",
+   "duration": 173.055,
+   "size": 783267,
+   "rev": "98050c51ffc4"
+  },
+  {
+   "order": 50,
+   "id": 54,
+   "title": "公道品第五十",
+   "audio": "ch054.mp3",
+   "manifest": "ch054.json",
+   "duration": 296.787,
+   "size": 1418205,
+   "rev": "cfbb760592bf"
+  },
+  {
+   "order": 51,
+   "id": 55,
+   "title": "頓漸品第五十一",
+   "audio": "ch055.mp3",
+   "manifest": "ch055.json",
+   "duration": 107.764,
+   "size": 525523,
+   "rev": "90807740588a"
+  },
+  {
+   "order": 52,
+   "id": 56,
+   "title": "坎離正法品第五十二",
+   "audio": "ch056.mp3",
+   "manifest": "ch056.json",
+   "duration": 208.253,
+   "size": 989853,
+   "rev": "45ac0acf1114"
+  },
+  {
+   "order": 53,
+   "id": 57,
+   "title": "天地來復與午未交替品第五十三",
+   "audio": "ch057.mp3",
+   "manifest": "ch057.json",
+   "duration": 292.183,
+   "size": 1479201,
+   "rev": "0e7555f1dac1"
+  },
+  {
+   "order": 54,
+   "id": 58,
+   "title": "在家出家品第五十四",
+   "audio": "ch058.mp3",
+   "manifest": "ch058.json",
+   "duration": 76.324,
+   "size": 388041,
+   "rev": "104dcb9f854b"
+  },
+  {
+   "order": 55,
+   "id": 59,
+   "title": "聖職品第五十五",
+   "audio": "ch059.mp3",
+   "manifest": "ch059.json",
+   "duration": 85.655,
+   "size": 428603,
+   "rev": "8986cb94ab25"
+  },
+  {
+   "order": 56,
+   "id": 60,
+   "title": "護法品第五十六",
+   "audio": "ch060.mp3",
+   "manifest": "ch060.json",
+   "duration": 104.446,
+   "size": 521974,
+   "rev": "5bd9e4288f89"
+  },
+  {
+   "order": 57,
+   "id": 61,
+   "title": "五眼品第五十七",
+   "audio": "ch061.mp3",
+   "manifest": "ch061.json",
+   "duration": 155.974,
+   "size": 745037,
+   "rev": "6e597e320bcb"
+  },
+  {
+   "order": 58,
+   "id": 62,
+   "title": "觀心品第五十八",
+   "audio": "ch062.mp3",
+   "manifest": "ch062.json",
+   "duration": 204.236,
+   "size": 990596,
+   "rev": "81115e202929"
+  },
+  {
+   "order": 59,
+   "id": 63,
+   "title": "孫祖禪機品第五十九",
+   "audio": "ch063.mp3",
+   "manifest": "ch063.json",
+   "duration": 166.342,
+   "size": 822081,
+   "rev": "d6f467dea22b"
+  },
+  {
+   "order": 60,
+   "id": 64,
+   "title": "普光功德山王如來品第六十",
+   "audio": "ch064.mp3",
+   "manifest": "ch064.json",
+   "duration": 397.521,
+   "size": 1883216,
+   "rev": "030f72da9bc2"
+  },
+  {
+   "order": 61,
+   "id": 65,
+   "title": "昭冥品第六十一",
+   "audio": "ch065.mp3",
+   "manifest": "ch065.json",
+   "duration": 355.443,
+   "size": 1621679,
+   "rev": "4f45f3706bde"
+  },
+  {
+   "order": 62,
+   "id": 66,
+   "title": "非說非理品第六十二",
+   "audio": "ch066.mp3",
+   "manifest": "ch066.json",
+   "duration": 323.647,
+   "size": 1637248,
+   "rev": "e1278bebf512"
+  },
+  {
+   "order": 63,
+   "id": 67,
+   "title": "用意做法品第六十三",
+   "audio": "ch067.mp3",
+   "manifest": "ch067.json",
+   "duration": 281.184,
+   "size": 1427599,
+   "rev": "571e8f10a775"
+  },
+  {
+   "order": 64,
+   "id": 68,
+   "title": "直道品第六十四",
+   "audio": "ch068.mp3",
+   "manifest": "ch068.json",
+   "duration": 241.566,
+   "size": 1204008,
+   "rev": "5a9515a1a166"
+  },
+  {
+   "order": 65,
+   "id": 69,
+   "title": "觀音淨土品第六十五",
+   "audio": "ch069.mp3",
+   "manifest": "ch069.json",
+   "duration": 202.429,
+   "size": 1105253,
+   "rev": "ccbf18b66ce0"
+  },
+  {
+   "order": 66,
+   "id": 70,
+   "title": "十誡品第六十六",
+   "audio": "ch070.mp3",
+   "manifest": "ch070.json",
+   "duration": 173.468,
+   "size": 829266,
+   "rev": "211cd75c9e86"
+  },
+  {
+   "order": 67,
+   "id": 71,
+   "title": "時機通化品第六十七",
+   "audio": "ch071.mp3",
+   "manifest": "ch071.json",
+   "duration": 216.017,
+   "size": 1129904,
+   "rev": "4d7367d99d24"
+  },
+  {
+   "order": 68,
+   "id": 72,
+   "title": "取捨自然品第六十八",
+   "audio": "ch072.mp3",
+   "manifest": "ch072.json",
+   "duration": 314.814,
+   "size": 1516418,
+   "rev": "8ea82c17bab6"
+  },
+  {
+   "order": 69,
+   "id": 73,
+   "title": "菩薩八覺品第六十九",
+   "audio": "ch073.mp3",
+   "manifest": "ch073.json",
+   "duration": 177.823,
+   "size": 849858,
+   "rev": "7a327ec5398e"
+  },
+  {
+   "order": 70,
+   "id": 74,
+   "title": "五化品第七十",
+   "audio": "ch074.mp3",
+   "manifest": "ch074.json",
+   "duration": 348.913,
+   "size": 1756070,
+   "rev": "4ad7189b4b8a"
+  },
+  {
+   "order": 71,
+   "id": 75,
+   "title": "閒味禪品第七十一",
+   "audio": "ch075.mp3",
+   "manifest": "ch075.json",
+   "duration": 133.001,
+   "size": 621595,
+   "rev": "c5ff23689d8d"
+  },
+  {
+   "order": 72,
+   "id": 76,
+   "title": "鼎趾法會品第七十二",
+   "audio": "ch076.mp3",
+   "manifest": "ch076.json",
+   "duration": 326.696,
+   "size": 1617184,
+   "rev": "6fe18a4bafc3"
+  },
+  {
+   "order": 73,
+   "id": 77,
+   "title": "還原品第七十三",
+   "audio": "ch077.mp3",
+   "manifest": "ch077.json",
+   "duration": 253.472,
+   "size": 1234506,
+   "rev": "0e21a8d3a0ad"
+  },
+  {
+   "order": 74,
+   "id": 78,
+   "title": "鼎卦普釋品第七十四",
+   "audio": "ch078.mp3",
+   "manifest": "ch078.json",
+   "duration": 167.194,
+   "size": 822282,
+   "rev": "b5660a2c31df"
+  },
+  {
+   "order": 75,
+   "id": 79,
+   "title": "虛實品第七十五",
+   "audio": "ch079.mp3",
+   "manifest": "ch079.json",
+   "duration": 401.966,
+   "size": 2032636,
+   "rev": "d250cfe6ee3c"
+  },
+  {
+   "order": 76,
+   "id": 80,
+   "title": "變數品第七十六",
+   "audio": "ch080.mp3",
+   "manifest": "ch080.json",
+   "duration": 294.344,
+   "size": 1495035,
+   "rev": "3edc591b63da"
+  },
+  {
+   "order": 77,
+   "id": 81,
+   "title": "朕兆品第七十七",
+   "audio": "ch081.mp3",
+   "manifest": "ch081.json",
+   "duration": 293.518,
+   "size": 1486016,
+   "rev": "1af0d7928d0e"
+  },
+  {
+   "order": 78,
+   "id": 82,
+   "title": "古坑品第七十八",
+   "audio": "ch082.mp3",
+   "manifest": "ch082.json",
+   "duration": 305.147,
+   "size": 1560392,
+   "rev": "dc0b74a4773a"
+  },
+  {
+   "order": 79,
+   "id": 83,
+   "title": "頓悟品第七十九",
+   "audio": "ch083.mp3",
+   "manifest": "ch083.json",
+   "duration": 306.898,
+   "size": 1528403,
+   "rev": "3d7026613886"
+  },
+  {
+   "order": 80,
+   "id": 84,
+   "title": "流行品第八十",
+   "audio": "ch084.mp3",
+   "manifest": "ch084.json",
+   "duration": 214.4,
+   "size": 1035054,
+   "rev": "689fe70ae42c"
+  },
+  {
+   "order": 81,
+   "id": 85,
+   "title": "道賊品第八十一",
+   "audio": "ch085.mp3",
+   "manifest": "ch085.json",
+   "duration": 314.543,
+   "size": 1584471,
+   "rev": "3d98219fad13"
+  },
+  {
+   "order": 82,
+   "id": 86,
+   "title": "神通品第八十二",
+   "audio": "ch086.mp3",
+   "manifest": "ch086.json",
+   "duration": 342.739,
+   "size": 1724331,
+   "rev": "6b82b38e6e4d"
+  },
+  {
+   "order": 83,
+   "id": 87,
+   "title": "順應品第八十三",
+   "audio": "ch087.mp3",
+   "manifest": "ch087.json",
+   "duration": 265.657,
+   "size": 1335262,
+   "rev": "25f70412e839"
+  },
+  {
+   "order": 84,
+   "id": 88,
+   "title": "構成品第八十四",
+   "audio": "ch088.mp3",
+   "manifest": "ch088.json",
+   "duration": 211.591,
+   "size": 1044455,
+   "rev": "dea7e2a77d78"
+  },
+  {
+   "order": 85,
+   "id": 89,
+   "title": "月光品第八十五",
+   "audio": "ch089.mp3",
+   "manifest": "ch089.json",
+   "duration": 725.321,
+   "size": 3575705,
+   "rev": "06739f561a3f"
+  },
+  {
+   "order": 86,
+   "id": 90,
+   "title": "理法品第八十六",
+   "audio": "ch090.mp3",
+   "manifest": "ch090.json",
+   "duration": 329.856,
+   "size": 1641716,
+   "rev": "2c4e93d0d227"
+  },
+  {
+   "order": 87,
+   "id": 91,
+   "title": "無字品第八十七",
+   "audio": "ch091.mp3",
+   "manifest": "ch091.json",
+   "duration": 368.903,
+   "size": 1860571,
+   "rev": "2b53182eb393"
+  },
+  {
+   "order": 88,
+   "id": 92,
+   "title": "羅鍋品第八十八",
+   "audio": "ch092.mp3",
+   "manifest": "ch092.json",
+   "duration": 475.002,
+   "size": 2352412,
+   "rev": "8258ea5a8883"
+  },
+  {
+   "order": 89,
+   "id": 93,
+   "title": "醬油品第八十九",
+   "audio": "ch093.mp3",
+   "manifest": "ch093.json",
+   "duration": 405.1,
+   "size": 1963112,
+   "rev": "761e0c98430b"
+  },
+  {
+   "order": 90,
+   "id": 94,
+   "title": "踹驚踹着品第九十",
+   "audio": "ch094.mp3",
+   "manifest": "ch094.json",
+   "duration": 352.116,
+   "size": 1723812,
+   "rev": "371e13bb4981"
+  },
+  {
+   "order": 91,
+   "id": 95,
+   "title": "與天循齊品第九十一",
+   "audio": "ch095.mp3",
+   "manifest": "ch095.json",
+   "duration": 408.439,
+   "size": 2033972,
+   "rev": "dbb87a77cb06"
+  },
+  {
+   "order": 92,
+   "id": 96,
+   "title": "天使舒羽紫禁城無戒嚴品第九十二",
+   "audio": "ch096.mp3",
+   "manifest": "ch096.json",
+   "duration": 550.359,
+   "size": 2689349,
+   "rev": "4d87e2b04739"
+  },
+  {
+   "order": 93,
+   "id": 97,
+   "title": "共業品第九十三",
+   "audio": "ch097.mp3",
+   "manifest": "ch097.json",
+   "duration": 548.181,
+   "size": 2691885,
+   "rev": "9f712049d6f9"
+  },
+  {
+   "order": 94,
+   "id": 98,
+   "title": "善中邪品第九十四",
+   "audio": "ch098.mp3",
+   "manifest": "ch098.json",
+   "duration": 873.332,
+   "size": 4403675,
+   "rev": "4a955729bd89"
+  },
+  {
+   "order": 95,
+   "id": 99,
+   "title": "周遊列國品第九十五",
+   "audio": "ch099.mp3",
+   "manifest": "ch099.json",
+   "duration": 1045.596,
+   "size": 5210670,
+   "rev": "061b57359d92"
   }
  ],
  "rareChars": {

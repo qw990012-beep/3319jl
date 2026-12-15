@@ -1,0 +1,706 @@
+{
+ "order": 89,
+ "id": 93,
+ "title": "醬油品第八十九",
+ "audio": "ch093.mp3",
+ "duration": 405.1,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "醬油品第八十九",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.479
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "夫正氣神馳，天宇無境，佛者覺自然；有否去相，去相執去，入相執相，仍是執，逍遙道場，不執不去，強名自然。",
+     "speech": null,
+     "start": 3.079,
+     "end": 15.679
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "吾愛自然，吾不要自然，無自然不合道，有自然更非道，有亦非，非亦非，盡在吾心，斷斷兮無他技也。",
+     "speech": null,
+     "start": 16.279,
+     "end": 27.149
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "說是也不是，說不是也是，是是非非，非非是是，通是通非，在前後，在左右。",
+     "speech": null,
+     "start": 27.749,
+     "end": 36.422
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時大護法璽章、宣化菩薩、寶文副道長，銜命至普光山護祖往梓。",
+     "speech": "時大護法璽章、宣化菩薩、寶文副道掌，銜命至普光山護祖往梓。",
+     "start": 37.022,
+     "end": 44.444
+    },
+    {
+     "text": "飛機著陸，晴空突作雨洗，其誠所致也。",
+     "speech": null,
+     "start": 44.694,
+     "end": 49.371
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：菩薩摩訶薩，其別殊於小開悟與大開悟也。",
+     "speech": null,
+     "start": 49.971,
+     "end": 55.596
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修文曰：開悟必要否？",
+     "speech": null,
+     "start": 56.196,
+     "end": 59.002
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：然也！",
+     "speech": null,
+     "start": 59.602,
+     "end": 61.462
+    },
+    {
+     "text": "開悟與萬物無距離。",
+     "speech": null,
+     "start": 61.712,
+     "end": 64.239
+    },
+    {
+     "text": "心一行一是性流一也。",
+     "speech": null,
+     "start": 64.489,
+     "end": 67.31
+    },
+    {
+     "text": "入境開悟，還復無境，有境無境，開悟猶然，說啥是好不好！",
+     "speech": null,
+     "start": 67.56,
+     "end": 74.344
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白雪曰：非常時有非常師，祖師一語無價，秋期修子福大，得見老祖宗。",
+     "speech": null,
+     "start": 74.944,
+     "end": 83.033
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：心達一切容納，身心不礙他，若羅漢修道，小周天也。",
+     "speech": null,
+     "start": 83.633,
+     "end": 90.338
+    },
+    {
+     "text": "無為度人，若菩薩行大周天之道而未達大周天也。",
+     "speech": "無惟度人，若菩薩行大周天之道而未達大周天也。",
+     "start": 90.588,
+     "end": 96.241
+    },
+    {
+     "text": "聖人行大周天而無大周天矣！",
+     "speech": null,
+     "start": 96.491,
+     "end": 100.164
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修道如是由小周天而達大周天，可見天也。",
+     "speech": null,
+     "start": 100.764,
+     "end": 105.848
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "璽章曰：宦海三十餘載，風雲精采，為民作樸，拍胸膽當，自許無虧，上台下台，來去明白。",
+     "speech": null,
+     "start": 106.448,
+     "end": 116.621
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大丈夫立足大天地，小天地焉能行異，故護道二盤無所量力，按道，理，天命之真，徹認根玄，得入三盤，遇明燈照世，末劫救星，祖師聖化有情，天恩厚重，未能開悟，慟矣！",
+     "speech": null,
+     "start": 117.221,
+     "end": 135.949
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "追隨祖側，願芸芸同修皆得成就，我隨後成就可已。",
+     "speech": null,
+     "start": 136.549,
+     "end": 142.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：不愧吾徒也。",
+     "speech": null,
+     "start": 143.02,
+     "end": 145.605
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "赤金運動，政經牌奇明暗湍動，以財困道，人心伏枷賠德喪義，故旋名利權勢之巔，啗鮑定貴，門面闊裝，鮮有保身引退，福報不摔者。",
+     "speech": null,
+     "start": 146.205,
+     "end": 160.746
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "行捨忍辦難能而無為，入聖之門。",
+     "speech": "行捨忍辦難能而無惟，入聖之門。",
+     "start": 161.346,
+     "end": 165.352
+    },
+    {
+     "text": "智無仁勇必奸，仁無智勇必多是非，勇無智仁必殺，智仁勇而和之，如是者無不就。",
+     "speech": null,
+     "start": 165.602,
+     "end": 174.43
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如梅曰：大護法為求開悟，不放祖師去，如之何？",
+     "speech": null,
+     "start": 175.03,
+     "end": 180.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：開悟己事也，吾復言無益！",
+     "speech": null,
+     "start": 181.38,
+     "end": 185.295
+    },
+    {
+     "text": "若觀蓮求教開悟於宣化，曰：教之未能，無方矣！",
+     "speech": null,
+     "start": 185.545,
+     "end": 191.119
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：天地無網，鳥獸魚游不出，祖師作囑，餘習無賒，可以開悟。",
+     "speech": null,
+     "start": 191.719,
+     "end": 199.109
+    },
+    {
+     "text": "同僚譏疑云云，謂：退身政壇，消極素齋，不知當福樂人生，竟喚名愚章。",
+     "speech": null,
+     "start": 199.359,
+     "end": 207.692
+    },
+    {
+     "text": "真愚乎！",
+     "speech": null,
+     "start": 207.942,
+     "end": 209.398
+    },
+    {
+     "text": "假愚乎！",
+     "speech": null,
+     "start": 209.648,
+     "end": 211.151
+    },
+    {
+     "text": "我腹無置穢識，我坦蕩蕩也。",
+     "speech": null,
+     "start": 211.401,
+     "end": 214.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：生易養難，教之學問大；有父母寧子女他教，如是學，如是修，勿仗俗借勢，甘受人教，開悟有可能也。",
+     "speech": null,
+     "start": 215.42,
+     "end": 227.251
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：人生自古誰無死，只求行功以待時。",
+     "speech": "章曰：人生自古誰無死，只求行功以代時。",
+     "start": 227.851,
+     "end": 232.857
+    },
+    {
+     "text": "道承天脈，祖師繼天命流行，修子憑祖師重生法界，不放祖師，實無不放，三盤祖德澤沐無涯。",
+     "speech": null,
+     "start": 233.107,
+     "end": 243.575
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：逐物為邪，心從性正，物從心正，正而無正，非無正，是自正也。",
+     "speech": null,
+     "start": 244.175,
+     "end": 252.331
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無修無佛，無信無物，眾生厭食聖人大餐，醬油拌飯，不在其味，在其心誠而已。",
+     "speech": null,
+     "start": 252.931,
+     "end": 261.994
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "護法璽章，醬油拌飯朞月，敢否！",
+     "speech": null,
+     "start": 262.594,
+     "end": 266.612
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：諾。",
+     "speech": null,
+     "start": 267.212,
+     "end": 268.896
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：你幾歲？",
+     "speech": null,
+     "start": 269.496,
+     "end": 271.621
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：祖師幾歲。",
+     "speech": null,
+     "start": 272.221,
+     "end": 274.612
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：你姓啥？",
+     "speech": null,
+     "start": 275.212,
+     "end": 277.366
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：姓○○。",
+     "speech": null,
+     "start": 277.966,
+     "end": 280.181
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：你名啥？",
+     "speech": null,
+     "start": 280.781,
+     "end": 282.924
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：名○○。",
+     "speech": null,
+     "start": 283.524,
+     "end": 285.661
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：我從那裡來？",
+     "speech": null,
+     "start": 286.261,
+     "end": 288.805
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：無所從來。",
+     "speech": null,
+     "start": 289.405,
+     "end": 291.791
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：我從那裡去？",
+     "speech": null,
+     "start": 292.391,
+     "end": 295.016
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：無所從去。",
+     "speech": null,
+     "start": 295.616,
+     "end": 298.082
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：我有涅槃否？",
+     "speech": null,
+     "start": 298.682,
+     "end": 301.229
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：有涅槃。",
+     "speech": null,
+     "start": 301.829,
+     "end": 304.044
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：我無涅槃否？",
+     "speech": null,
+     "start": 304.644,
+     "end": 307.179
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：無涅槃。",
+     "speech": null,
+     "start": 307.779,
+     "end": 309.994
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道何色也？",
+     "speech": null,
+     "start": 310.594,
+     "end": 313.01
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：非非色，非非非色也。",
+     "speech": null,
+     "start": 313.61,
+     "end": 317.19
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道有多大？",
+     "speech": null,
+     "start": 317.79,
+     "end": 320.156
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：道之大，六合不為大。",
+     "speech": null,
+     "start": 320.756,
+     "end": 324.263
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道有多小？",
+     "speech": null,
+     "start": 324.863,
+     "end": 327.307
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：道之小，卷於密不為小。",
+     "speech": null,
+     "start": 327.907,
+     "end": 331.721
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如何做才合道？",
+     "speech": null,
+     "start": 332.321,
+     "end": 335.202
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "章曰：放而無放，放之。",
+     "speech": null,
+     "start": 335.802,
+     "end": 338.872
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：璽章開悟了。",
+     "speech": null,
+     "start": 339.472,
+     "end": 342.039
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：人不能無呼吸，若人與真理不離，動靜皆具天能不息。",
+     "speech": null,
+     "start": 342.639,
+     "end": 349.249
+    },
+    {
+     "text": "護法拌醬油，一日即便開悟，正氣之使然耳！",
+     "speech": null,
+     "start": 349.499,
+     "end": 354.57
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：人體需正氣養之，則不病。",
+     "speech": null,
+     "start": 355.17,
+     "end": 359.153
+    },
+    {
+     "text": "如是正氣無遮，人格混世應道，在凡亦聖，正義不屈，覺權勢無常，護道無餘，誠腑天鑑，本良心現露，實證正氣摩訶薩。",
+     "speech": null,
+     "start": 359.403,
+     "end": 372.591
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "菩薩度菩薩，摩訶薩度摩訶薩，此高超道理也，師一生無所有與眾，惟道理而已。",
+     "speech": null,
+     "start": 373.191,
+     "end": 382.032
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾生留財子孫，若禍業下種，故留財不若留德，有德為富，無修是貧。",
+     "speech": null,
+     "start": 382.632,
+     "end": 390.366
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鄒道師有悟生命，盡心守護功德塔，喫至百二歲，拄拐做工作。",
+     "speech": null,
+     "start": 390.966,
+     "end": 398.002
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾法喜充滿，知開悟乃修道必然，發心作禮而回。",
+     "speech": null,
+     "start": 398.602,
+     "end": 404.5
+    }
+   ]
+  }
+ ]
+}

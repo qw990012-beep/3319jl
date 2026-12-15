@@ -1,0 +1,384 @@
+{
+ "order": 27,
+ "id": 31,
+ "title": "人道品第二十七",
+ "audio": "ch031.mp3",
+ "duration": 257.785,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人道品第二十七",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.351
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖於星洲，樹仁侍之，祖詢與身瘦如柴，莫非為有情一大事忘軀耳！",
+     "speech": null,
+     "start": 2.951,
+     "end": 10.383
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：弟子不敏，眾生執著，樂道者寡，縱恣脫略者眾，是非考道，陷聖人於不義也。",
+     "speech": null,
+     "start": 10.983,
+     "end": 20.168
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天道普濟於斯，天下不溺，大道何援？",
+     "speech": null,
+     "start": 20.768,
+     "end": 26.001
+    },
+    {
+     "text": "天下無有是非，吾辦何道？",
+     "speech": null,
+     "start": 26.251,
+     "end": 29.524
+    },
+    {
+     "text": "人心不常，志於道者莫失其機，化導蒼生，含育諸有，盡從此時。",
+     "speech": null,
+     "start": 29.774,
+     "end": 37.136
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：志於道者有殊乾坤否？",
+     "speech": null,
+     "start": 37.736,
+     "end": 41.269
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：是法平等，無有高下貴賤，豈有乾坤之殊？",
+     "speech": null,
+     "start": 41.869,
+     "end": 47.438
+    },
+    {
+     "text": "男女性別雖異，自然天性無有差別，觀音古佛證自坤道之身。",
+     "speech": null,
+     "start": 47.688,
+     "end": 54.522
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：修子婚事礙道否？",
+     "speech": null,
+     "start": 55.122,
+     "end": 58.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：無淫者人之大倫，道祖無婚，佛老孔聖有婚，如是上證無上佛聖，故與婚無礙。",
+     "speech": null,
+     "start": 58.82,
+     "end": 68.214
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：二祖三次婚事，礙道否？",
+     "speech": null,
+     "start": 68.814,
+     "end": 72.603
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：執相修行，修子第一病，執一方偏見，暗若夜遊，昏夢以為覺，不知返觀自照，專鑽他人是非，萬劫不見天真自性。",
+     "speech": null,
+     "start": 73.203,
+     "end": 86.149
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "婚事在前，修道在後，與道無礙。",
+     "speech": null,
+     "start": 86.749,
+     "end": 90.82
+    },
+    {
+     "text": "修子成婚一夫一妻，天地倫常。",
+     "speech": null,
+     "start": 91.07,
+     "end": 94.985
+    },
+    {
+     "text": "貴貨引盜賊，才能招嫉妒。",
+     "speech": null,
+     "start": 95.235,
+     "end": 98.599
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：願祖聖示人道。",
+     "speech": null,
+     "start": 99.199,
+     "end": 102.067
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：語之費也莫能盡，狹也一言以蔽之：人與人之圓滿也。",
+     "speech": null,
+     "start": 102.667,
+     "end": 109.068
+    },
+    {
+     "text": "舉人是非，匿人善跡，極失人道耳！",
+     "speech": null,
+     "start": 109.318,
+     "end": 113.502
+    },
+    {
+     "text": "愛之欲其生，惡之欲其死，哀哉！",
+     "speech": null,
+     "start": 113.752,
+     "end": 117.858
+    },
+    {
+     "text": "人道不達，天道難成。",
+     "speech": null,
+     "start": 118.108,
+     "end": 120.942
+    },
+    {
+     "text": "是非人喜說是非言，聽其言觀其行，斯知人矣！",
+     "speech": null,
+     "start": 121.192,
+     "end": 126.789
+    },
+    {
+     "text": "仁曰：今有詆譭祖於不仁不義，人道否？",
+     "speech": null,
+     "start": 127.039,
+     "end": 131.451
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：非不仁義，吾道未至也。",
+     "speech": null,
+     "start": 132.051,
+     "end": 135.652
+    },
+    {
+     "text": "其蔽若釋，明心見性，四海一家，皆為同胞手足。",
+     "speech": null,
+     "start": 135.902,
+     "end": 141.667
+    },
+    {
+     "text": "仁曰：譭謗伎倆，無所不用其極，甚於置人於死地。",
+     "speech": null,
+     "start": 141.917,
+     "end": 147.675
+    },
+    {
+     "text": "祖曰：天生德於于，譭之愈明，謗之愈成。",
+     "speech": null,
+     "start": 147.925,
+     "end": 152.937
+    },
+    {
+     "text": "刑德者何以得之，刑以傷之，無理用之，德以化之，理以用之；吾道得天明命，用人事以德，譭者刑以伐道，以背向天，終不可以取也。",
+     "speech": null,
+     "start": 153.187,
+     "end": 166.885
+    },
+    {
+     "text": "吾道尊德性，四方順時乘命，齊之以德乎！",
+     "speech": null,
+     "start": 167.135,
+     "end": 172.209
+    },
+    {
+     "text": "故刑者不久，德者齊天順命耳。",
+     "speech": null,
+     "start": 172.459,
+     "end": 176.334
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "志於道者不可以忿，寬敏不可激，靜而不昧，動而不狂，視而不盲，聽而不聾，納乎四方，順天應命，四方悉皆歸。",
+     "speech": null,
+     "start": 176.934,
+     "end": 189.174
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "率性觀天下，天下皆佛子，以識量天下，天下全是非。",
+     "speech": null,
+     "start": 189.774,
+     "end": 196.189
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：凡事順時以應則得，非時則失，若果之結實。",
+     "speech": null,
+     "start": 196.789,
+     "end": 202.675
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：嗚呼！",
+     "speech": null,
+     "start": 203.275,
+     "end": 205.143
+    },
+    {
+     "text": "聖人不時不食，順時以全人道。",
+     "speech": null,
+     "start": 205.393,
+     "end": 209.169
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：弟子不敏，何足以知耳？",
+     "speech": null,
+     "start": 209.769,
+     "end": 213.417
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：聖人順天，不違時運。",
+     "speech": null,
+     "start": 214.017,
+     "end": 217.625
+    },
+    {
+     "text": "欲知天，須知性，欲知性，須明心。",
+     "speech": null,
+     "start": 217.875,
+     "end": 222.291
+    },
+    {
+     "text": "不識本心，學法無益。",
+     "speech": null,
+     "start": 222.541,
+     "end": 225.437
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人道者天道之基。",
+     "speech": null,
+     "start": 226.037,
+     "end": 228.362
+    },
+    {
+     "text": "凡事相對，貴我者賤他，高我者下他，是我者非他，無饒益之心，人道難全，是以聖人全乎人道，應乎天時，故天道成。",
+     "speech": null,
+     "start": 228.612,
+     "end": 241.479
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無貴我之心，無高我之心，無是我之心，故平等，凡事無對待故平等，天道乃全。",
+     "speech": "無貴我之心，無高我之心，無是我之心，故平等，凡事無對代故平等，天道乃全。",
+     "start": 242.079,
+     "end": 250.928
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：今明平等先從人道，天道可全，作禮而回。",
+     "speech": null,
+     "start": 251.528,
+     "end": 257.185
+    }
+   ]
+  }
+ ]
+}

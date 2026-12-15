@@ -30,7 +30,19 @@ def main():
     ap.add_argument('--out', default='app_data')
     a = ap.parse_args()
 
-    idx = load_json(os.path.join(a.audio, 'index.json'))
+    # 不依賴 audio/index.json（它只記最後一次錄音的章節，中途中斷或分次錄音都會漏）；
+    # 直接掃描資料夾裡每一章的 chNNN.json，所有錄好的章節都會收進來。
+    idx = []
+    for fn in sorted(os.listdir(a.audio)):
+        if re.fullmatch(r'ch\d{3}\.json', fn):
+            m = load_json(os.path.join(a.audio, fn))
+            if os.path.exists(os.path.join(a.audio, m['audio'])):
+                idx.append({k: m[k] for k in ('order', 'id', 'title', 'audio', 'duration')})
+            else:
+                print('  [略過] %s：找不到音檔 %s' % (fn, m['audio']))
+    idx.sort(key=lambda c: c['order'])
+    if not idx:
+        raise SystemExit('在 %s 找不到錄好的章節（chNNN.json）' % a.audio)
     os.makedirs(os.path.join(a.out, 'images'), exist_ok=True)
     variants = {k: v for k, v in load_json(a.variants).items() if not k.startswith('_')}
 

@@ -1,0 +1,798 @@
+{
+ "order": 61,
+ "id": 65,
+ "title": "昭冥品第六十一",
+ "audio": "ch065.mp3",
+ "duration": 355.443,
+ "engine": "sapi",
+ "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昭冥品第六十一",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.338
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時赤兔之秋，鼎蓮長老院副長老道長林萱盈，聚諸聖職人事，於員林誠德佛堂開講師法會，籌拓泰北孟芳道場。",
+     "speech": "時赤兔之秋，鼎蓮掌老院副掌老道掌林萱盈，聚諸聖職人事，於員林誠德佛堂開講師法會，籌拓泰北孟芳道場。",
+     "start": 2.938,
+     "end": 15.02
+    },
+    {
+     "text": "獻供禮畢，誠德感動天地，鼎蓮花開於堂中，地磚開現心字，因緣成熟，促成大眾出資出力。",
+     "speech": null,
+     "start": 15.27,
+     "end": 25.416
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "泰北之行，星馬道務區道親，亦來助力，在清萊崇明佛堂晋謁祖師，祖師升堂，法會遂成。",
+     "speech": null,
+     "start": 26.016,
+     "end": 35.993
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：今法界宗教文明，諸子依歸吾道一貫者云何？",
+     "speech": null,
+     "start": 36.593,
+     "end": 42.406
+    },
+    {
+     "text": "陳韻卿！",
+     "speech": null,
+     "start": 42.656,
+     "end": 44.207
+    },
+    {
+     "text": "賴復成！",
+     "speech": null,
+     "start": 44.457,
+     "end": 45.988
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "卿曰：認理者惟道統可以歸真。",
+     "speech": null,
+     "start": 46.588,
+     "end": 50.297
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：道真，理真，天命真也。",
+     "speech": null,
+     "start": 50.897,
+     "end": 54.678
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道真萬象育之，理真萬情化之，天命真萬教依之，修真者惟依天命之真。",
+     "speech": null,
+     "start": 55.278,
+     "end": 63.299
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：陳丁復！",
+     "speech": null,
+     "start": 63.899,
+     "end": 66.048
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 66.298,
+     "end": 67.925
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復曰：萬物延綿之道長久故，道脈延綿之道長久故，修子見性之道，非祖師延綿心法啟蒙，安能自證，若天地萬物長久之道也。",
+     "speech": "復曰：萬物延綿之道掌久故，道脈延綿之道掌久故，修子見性之道，非祖師延綿心法啟蒙，安能自證，若天地萬物長久之道也。",
+     "start": 68.525,
+     "end": 82.037
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：其真也莫若修之真。",
+     "speech": null,
+     "start": 82.637,
+     "end": 85.964
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：道真，理真，天命真，修之真，相用相成者也。",
+     "speech": null,
+     "start": 86.564,
+     "end": 92.764
+    },
+    {
+     "text": "理數也者如是非一二不能三，其意云何？",
+     "speech": null,
+     "start": 93.014,
+     "end": 97.668
+    },
+    {
+     "text": "丁復！",
+     "speech": null,
+     "start": 97.918,
+     "end": 99.182
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復曰：接二連三，道脈延續，有祖師無疑。",
+     "speech": null,
+     "start": 99.782,
+     "end": 104.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：林萱盈！",
+     "speech": null,
+     "start": 105.32,
+     "end": 107.538
+    },
+    {
+     "text": "師母與之何乎？",
+     "speech": null,
+     "start": 107.788,
+     "end": 109.925
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盈曰：油一桶也。",
+     "speech": null,
+     "start": 110.525,
+     "end": 112.81
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：悟乎？",
+     "speech": null,
+     "start": 113.41,
+     "end": 115.283
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盈曰：引燃心燈，願人人堯德，人人九蓮。",
+     "speech": null,
+     "start": 115.883,
+     "end": 120.658
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：邱久財！",
+     "speech": null,
+     "start": 121.258,
+     "end": 123.495
+    },
+    {
+     "text": "以為如何？",
+     "speech": null,
+     "start": 123.745,
+     "end": 125.372
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "財曰：莫非加油於堯德諸子乎？",
+     "speech": null,
+     "start": 125.972,
+     "end": 129.733
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：引燃心燈，聖子！",
+     "speech": null,
+     "start": 130.333,
+     "end": 133.383
+    },
+    {
+     "text": "加油！",
+     "speech": null,
+     "start": 133.633,
+     "end": 134.95
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "尤麗凰！",
+     "speech": null,
+     "start": 135.55,
+     "end": 137.033
+    },
+    {
+     "text": "託師母選購玉環乎？",
+     "speech": null,
+     "start": 137.283,
+     "end": 140.004
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凰曰：無。",
+     "speech": null,
+     "start": 140.604,
+     "end": 142.369
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：妄語不得耳！",
+     "speech": null,
+     "start": 142.969,
+     "end": 145.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凰曰：無也。",
+     "speech": null,
+     "start": 146.06,
+     "end": 147.961
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：妄耳？",
+     "speech": null,
+     "start": 148.561,
+     "end": 150.454
+    },
+    {
+     "text": "忘耳？",
+     "speech": null,
+     "start": 150.704,
+     "end": 151.933
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凰曰：母美賽之行，弟子為敬祖母，思而已矣，未之言也。",
+     "speech": null,
+     "start": 152.533,
+     "end": 158.97
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：思者誰？",
+     "speech": null,
+     "start": 159.57,
+     "end": 161.792
+    },
+    {
+     "text": "未之言者誰？",
+     "speech": null,
+     "start": 162.042,
+     "end": 163.998
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：諸子泰北之行，是誰導乎？",
+     "speech": null,
+     "start": 164.598,
+     "end": 168.581
+    },
+    {
+     "text": "楊碧印！",
+     "speech": null,
+     "start": 168.831,
+     "end": 170.294
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "印曰：副長老道長也。",
+     "speech": "印曰：副掌老道掌也。",
+     "start": 170.894,
+     "end": 173.675
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：賴慧璇！",
+     "speech": null,
+     "start": 174.275,
+     "end": 176.505
+    },
+    {
+     "text": "泰北之行，是誰導乎？",
+     "speech": null,
+     "start": 176.755,
+     "end": 179.664
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "璇曰：爺爺也。",
+     "speech": null,
+     "start": 180.264,
+     "end": 182.378
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：真爺爺耳？",
+     "speech": null,
+     "start": 182.978,
+     "end": 185.256
+    },
+    {
+     "text": "假爺爺耳？",
+     "speech": null,
+     "start": 185.506,
+     "end": 187.173
+    },
+    {
+     "text": "林萱盈！",
+     "speech": null,
+     "start": 187.423,
+     "end": 188.959
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盈曰：莫非那個我也。",
+     "speech": null,
+     "start": 189.559,
+     "end": 192.251
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：汝我，我我，他我者也，明我者又是誰？",
+     "speech": null,
+     "start": 192.851,
+     "end": 197.922
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "賴復成！",
+     "speech": null,
+     "start": 198.522,
+     "end": 200.053
+    },
+    {
+     "text": "有駕照乎？",
+     "speech": null,
+     "start": 200.303,
+     "end": 202.028
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：有！",
+     "speech": null,
+     "start": 202.628,
+     "end": 204.315
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：國際駕照乎？",
+     "speech": null,
+     "start": 204.915,
+     "end": 207.59
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：是！",
+     "speech": null,
+     "start": 208.19,
+     "end": 209.958
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：何為？",
+     "speech": null,
+     "start": 210.558,
+     "end": 212.464
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：推己及人。",
+     "speech": null,
+     "start": 213.064,
+     "end": 215.535
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 216.135,
+     "end": 218.084
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 218.334,
+     "end": 219.611
+    },
+    {
+     "text": "聖職司機耳！",
+     "speech": null,
+     "start": 219.861,
+     "end": 221.849
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：言聖人之理易，行聖人之道難，其意云何？",
+     "speech": null,
+     "start": 222.449,
+     "end": 228.046
+    },
+    {
+     "text": "林萱盈！",
+     "speech": null,
+     "start": 228.296,
+     "end": 229.832
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盈曰：其心未休也。",
+     "speech": null,
+     "start": 230.432,
+     "end": 233.104
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：佛慈悲乎？",
+     "speech": null,
+     "start": 233.704,
+     "end": 236.158
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：慈悲。",
+     "speech": null,
+     "start": 236.758,
+     "end": 238.687
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：非也，佛非慈悲，眾生失之，故有慈悲。",
+     "speech": null,
+     "start": 239.287,
+     "end": 244.662
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今問諸子，放下屠刀，立地成佛，願乎？",
+     "speech": null,
+     "start": 245.262,
+     "end": 249.916
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：願。",
+     "speech": null,
+     "start": 250.516,
+     "end": 252.211
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：今之世，執屠刀念經清口，佛前大開殺戒者眾，如之何？",
+     "speech": null,
+     "start": 252.811,
+     "end": 260.032
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "阻礙修子歸根，塞乎修子超生之道，有甚於執屠刀者也。",
+     "speech": null,
+     "start": 260.632,
+     "end": 266.925
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：陰陽之道，倚則相成，佛與眾生如是。",
+     "speech": null,
+     "start": 267.525,
+     "end": 272.645
+    },
+    {
+     "text": "礙之塞之皆鼎以驗貞也。",
+     "speech": null,
+     "start": 272.895,
+     "end": 275.932
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天冥冥而地寂寂乎？",
+     "speech": null,
+     "start": 276.532,
+     "end": 279.046
+    },
+    {
+     "text": "賴復成！",
+     "speech": null,
+     "start": 279.296,
+     "end": 280.827
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：天冥明也，地寂白也。",
+     "speech": null,
+     "start": 281.427,
+     "end": 284.881
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：如是！",
+     "speech": null,
+     "start": 285.481,
+     "end": 287.41
+    },
+    {
+     "text": "冥明寂白，故有垂象。",
+     "speech": null,
+     "start": 287.66,
+     "end": 290.508
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "其冥也昭昭，其寂也皛皛，凡夫視而不見，聽而不聞，唯聖者皛之。",
+     "speech": null,
+     "start": 291.108,
+     "end": 298.639
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：愚辨色，賢知氣，聖達理，聲色無殊，見地自有等差，故有三眼。",
+     "speech": null,
+     "start": 299.239,
+     "end": 307.175
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：今之學者明聖人之理者眾，行聖人之道者寡，願諸子知行合一。",
+     "speech": null,
+     "start": 307.775,
+     "end": 315.421
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：聖人之理，聖人之道，闡之不得已也，明則昧已，行則失已，不昧無以明，不失無以行，老爺爺而從心所欲不踰矩。",
+     "speech": null,
+     "start": 316.021,
+     "end": 328.477
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "冥昭昭，寂皛皛，昭冥冥，皛寂寂，覺迷見地不同，心燈昭昭，萬事皛皛，老爺爺從心所欲，則是理，則是道，不是理，不是道，凡夫不昧，聖人無理由，凡夫不悖，聖人無道由。",
+     "speech": null,
+     "start": 329.077,
+     "end": 347.811
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾明悟，法會圓滿，堯德諸子悉發菩提心，孟芳開荒。",
+     "speech": null,
+     "start": 348.411,
+     "end": 354.843
+    }
+   ]
+  }
+ ]
+}
