@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T21:08:05",
+ "version": "2026-12-22T20:48:51",
  "chapters": [
   {
    "order": 1,
@@ -950,6 +950,76 @@
    "duration": 1045.596,
    "size": 5210670,
    "rev": "061b57359d92"
+  },
+  {
+   "order": 96,
+   "id": 1113,
+   "title": "妙如品第九十六",
+   "audio": "ch1113.mp3",
+   "manifest": "ch1113.json",
+   "duration": 1060.757,
+   "size": 6401346,
+   "rev": "8fc1e6520cd8"
+  },
+  {
+   "order": 97,
+   "id": 1129,
+   "title": "皂白廣論品第九十七",
+   "audio": "ch1129.mp3",
+   "manifest": "ch1129.json",
+   "duration": 613.571,
+   "size": 3705092,
+   "rev": "4fe484e355ce"
+  },
+  {
+   "order": 98,
+   "id": 1166,
+   "title": "大千收縮品第九十八",
+   "audio": "ch1166.mp3",
+   "manifest": "ch1166.json",
+   "duration": 385.371,
+   "size": 2324060,
+   "rev": "a17bb4b1db5f"
+  },
+  {
+   "order": 99,
+   "id": 1167,
+   "title": "春秋正氣品第九十九",
+   "audio": "ch1167.mp3",
+   "manifest": "ch1167.json",
+   "duration": 399.842,
+   "size": 2413099,
+   "rev": "d2425c038190"
+  },
+  {
+   "order": 100,
+   "id": 1186,
+   "title": "先天後天品第一○○",
+   "audio": "ch1186.mp3",
+   "manifest": "ch1186.json",
+   "duration": 659.166,
+   "size": 3975558,
+   "rev": "fd251c7913d5"
+  },
+  {
+   "order": 101,
+   "id": 1221,
+   "title": "總和品第一○一",
+   "audio": "ch1221.mp3",
+   "manifest": "ch1221.json",
+   "duration": 955.671,
+   "size": 5763551,
+   "rev": "f5988a652ec8"
+  },
+  {
+   "order": 102,
+   "id": 1235,
+   "title": "觀止品一○二",
+   "audio": "ch1235.mp3",
+   "manifest": "ch1235.json",
+   "duration": 481.082,
+   "size": 2901321,
+   "rev": "58c83327b8f2"
   }
  ],
  "rareChars": {
