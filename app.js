@@ -300,7 +300,15 @@ function buildReading(data) {
   R.flat = []; R.spans = []; R.cur = -1;
   data.blocks.forEach((b, bi) => {
     if (b.type === 'image') {
-      box.append(h('div', { class: 'fig' }, h('img', { src: imgUrl(b.file), alt: b.note || '' }), b.note ? h('div', { class: 'note', text: b.note }) : null));
+      const fig = h('div', { class: 'fig' }, h('img', { src: imgUrl(b.file), alt: b.note || '' }), b.note ? h('div', { class: 'note', text: b.note }) : null);
+      // 有朗讀內容的圖片（例如囊文）：文字不顯示，唸到時整張圖亮起來
+      (b.sentences || []).forEach((s, k) => {
+        const i = R.flat.length;
+        R.flat.push({ start: s.start, end: s.end, text: s.text, speech: s.speech });
+        R.spans.push(fig);
+        if (k === 0) fig.dataset.i = i;
+      });
+      box.append(fig);
       return;
     }
     const p = h('p', { class: 'para' + (bi === 0 ? ' title' : '') });
@@ -316,54 +324,20 @@ function buildReading(data) {
   // 點一下跳到該句；按住（手機）或右鍵（電腦）回報字音
   let timer = 0, fired = false;
   box.onpointerdown = (e) => {
-    const sp = e.target.closest?.('.sent'); if (!sp) return;
+    const sp = e.target.closest?.('.sent, .fig[data-i]'); if (!sp) return;
     fired = false; clearTimeout(timer);
     timer = setTimeout(() => { fired = true; reportSentence(+sp.dataset.i); }, 650);
   };
   const cancel = () => clearTimeout(timer);
   box.onpointerup = box.onpointerleave = box.onpointercancel = cancel;
   box.onpointermove = (e) => { if (Math.abs(e.movementX) + Math.abs(e.movementY) > 6) cancel(); };
-  box.onclick = (e) => { const sp = e.target.closest?.('.sent'); if (sp && !fired) playSentence(+sp.dataset.i); };
-  box.oncontextmenu = (e) => { const sp = e.target.closest?.('.sent'); if (sp) { e.preventDefault(); reportSentence(+sp.dataset.i); } };
+  box.onclick = (e) => { const sp = e.target.closest?.('.sent, .fig[data-i]'); if (sp && !fired) playSentence(+sp.dataset.i); };
+  box.oncontextmenu = (e) => { const sp = e.target.closest?.('.sent, .fig[data-i]'); if (sp) { e.preventDefault(); reportSentence(+sp.dataset.i); } };
 }
 
 function reportSentence(i) {
-  const s = R.flat[i]; if (!s || $('dialog[open]')) return;
-  const url = window.JL_SITE?.reportUrl;
-  if (url) { openReport(url, R.meta.title, plain(s.text), s.speech); return; }
+  const s = R.flat[i]; if (!s) return;
   if (confirm(`這句有字音問題嗎？\n\n${plain(s.text)}\n\n按「確定」會開啟 GitHub 回報頁面。`)) window.open(issueUrl(R.meta.title, plain(s.text), s.speech), '_blank', 'noopener');
-}
-/* 網站內回報表單：使用者不需要任何帳號 */
-function openReport(url, chapter, sentence, speech) {
-  audio.pause();
-  const field = (label, el) => h('label', { class: 'rf' }, h('span', { text: label }), el);
-  const word = h('input', { type: 'text', maxlength: 50 });
-  const sound = h('input', { type: 'text', maxlength: 50 });
-  const note = h('textarea', { rows: 3, maxlength: 500 });
-  const name = h('input', { type: 'text', maxlength: 30 });
-  const msg = h('p', { class: 'note2' });
-  const send = h('button', { class: 'pill solid', type: 'button' }, '送出');
-  const dlg = h('dialog', { class: 'report' },
-    h('h3', { text: '回報字音問題' }),
-    h('p', { class: 'note2', text: `${chapter}：${sentence}` }),
-    field('有問題的字（或詞）', word), field('正確讀音（注音，可不填）', sound),
-    field('補充說明（可不填）', note), field('您的稱呼（可不填）', name), msg,
-    h('div', { class: 'btns' }, send, h('button', { class: 'pill', type: 'button', onclick: () => dlg.close() }, '關閉')));
-  send.onclick = async () => {
-    if (!word.value.trim() && !note.value.trim()) { msg.textContent = '請填寫有問題的字，或補充說明。'; return; }
-    send.disabled = true; msg.textContent = '送出中…';
-    try {
-      const body = new URLSearchParams({ chapter, sentence, speech: speech || sentence, word: word.value, sound: sound.value, note: note.value, name: name.value });
-      const r = await fetch(url, { method: 'POST', body });
-      if (!r.ok || (await r.text()).trim() !== 'OK') throw new Error('HTTP ' + r.status);
-      msg.textContent = '已收到，謝謝您的回報！'; send.remove();
-    } catch {
-      msg.textContent = '送出失敗，請確認網路後再試。'; send.disabled = false;
-    }
-  };
-  dlg.addEventListener('close', () => dlg.remove());
-  document.body.append(dlg);
-  dlg.showModal();
 }
 function reportCurrent() { reportSentence(R.cur >= 0 ? R.cur : 0); }
 
@@ -472,7 +446,7 @@ function setMediaSession(m) {
 
 for (const ev of ['wheel', 'touchmove']) window.addEventListener(ev, () => { if (location.hash.startsWith('#/ch/') && R.follow) setFollow(false); }, { passive: true });
 window.addEventListener('keydown', (e) => {
-  if (!location.hash.startsWith('#/ch/') || $('dialog[open]') || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName) || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (!location.hash.startsWith('#/ch/') || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName) || e.ctrlKey || e.metaKey || e.altKey) return;
   if (e.code === 'Space') { e.preventDefault(); togglePlay(); }
   else if (e.key === 'ArrowLeft') { e.preventDefault(); prevSentence(); }
   else if (e.key === 'ArrowRight') { e.preventDefault(); nextSentence(); }
@@ -495,7 +469,7 @@ async function showSettings() {
     row(`文字大小：${S.settings.fontSize}`, null, h('input', { type: 'range', min: 14, max: 40, step: 2, value: S.settings.fontSize, oninput: (e) => { S.settings.fontSize = +e.target.value; saveSettings(); e.target.closest('.set').querySelector('.lab').firstChild.textContent = `文字大小：${S.settings.fontSize}`; } })),
     row('已下載的內容', est ? `目前約佔 ${mb(est.usage)}（瀏覽器可用 ${mb(est.quota)}）` : null,
       h('button', { class: 'pill', onclick: async () => { if (confirm('要刪除所有已下載的章節嗎？（目錄與設定會保留）')) { if (hasCache) await caches.delete(CONFIG.DATA_CACHE); lsSet('jl.rev', {}); await reloadIndex(); location.hash = '#/'; } } }, '全部刪除')),
-    h('p', { class: 'note2' }, '播放時長按任何一句（電腦：按右鍵），或按控制列的 ⚑，可以回報字音問題。',
+    h('p', { class: 'note2' }, '播放時長按任何一句（電腦：按右鍵），或按控制列的 ⚑，可以回報字音問題（會開啟 GitHub 回報頁面）。',
       h('br'), '快速鍵：空白鍵 播放／暫停；← → 上一句／下一句。'))));
 }
 

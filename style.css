@@ -49,7 +49,9 @@ a.pill { text-decoration: none; display: inline-block; }
 @media (hover: hover) { .sent:hover { background: color-mix(in srgb, var(--hi) 35%, transparent); } }
 .sent.active { background: var(--hi); }
 .glyph { height: 1.15em; width: 1.15em; vertical-align: -0.2em; object-fit: contain; border-radius: 2px; }
-:root[data-theme="dark"] .glyph, :root[data-theme="dark"] .fig img { background: #FAF6EE; } /* 小圖是黑字白底／透明底，夜間模式要墊淺色底才看得到 */
+:root[data-theme="dark"] .glyph, :root[data-theme="dark"] .fig[data-i] { cursor: pointer; }
+.fig.active { outline: 3px solid var(--accent); outline-offset: 6px; border-radius: 4px; transition: outline-color .15s; }
+.fig img { background: #FAF6EE; } /* 小圖是黑字白底／透明底，夜間模式要墊淺色底才看得到 */
 .fig { margin: 12px 0; text-align: center; }
 .fig img { max-width: 100%; max-height: 300px; object-fit: contain; }
 .fig .note { font: 12px var(--ui); color: var(--sub); }
@@ -75,10 +77,3 @@ a.pill { text-decoration: none; display: inline-block; }
 .note2 { color: var(--sub); font-size: 13px; line-height: 1.6; margin-top: 16px; }
 
 @media (min-width: 900px) { .reading { padding-left: 40px; padding-right: 40px; } }
-
-/* 字音回報表單 */
-.report { width: min(92vw, 420px); box-sizing: border-box; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--text); padding: 16px; }
-.report::backdrop { background: #0008; }
-.report h3 { margin: 0 0 8px; }
-.rf { display: block; margin: 10px 0; font-size: 14px; }
-.rf input, .rf textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; font: inherit; font-size: 16px; padding: 6px 8px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; }

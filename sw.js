@@ -1,5 +1,5 @@
 // 離線外殼：快取網頁本身（HTML/CSS/JS/圖示）。經文與音檔由 app.js 用 Cache Storage 自己管理。
-const VERSION = 'v2';
+const VERSION = 'v1';
 const SHELL = 'jiulian-shell-' + VERSION;
 const DATA_CACHE = 'jiulian-data-v1';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
