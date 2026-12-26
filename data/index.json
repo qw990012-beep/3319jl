@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22T20:48:51",
+ "version": "2026-12-26T13:15:13",
  "chapters": [
   {
    "order": 1,
@@ -7,9 +7,9 @@
    "title": "薪火品第一",
    "audio": "ch003.mp3",
    "manifest": "ch003.json",
-   "duration": 350.533,
-   "size": 1674949,
-   "rev": "5b6a5b11212b"
+   "duration": 370.423,
+   "size": 2237675,
+   "rev": "946638614f0e"
   },
   {
    "order": 2,
