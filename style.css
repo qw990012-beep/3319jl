@@ -77,3 +77,4 @@ a.pill { text-decoration: none; display: inline-block; }
 .note2 { color: var(--sub); font-size: 13px; line-height: 1.6; margin-top: 16px; }
 
 @media (min-width: 900px) { .reading { padding-left: 40px; padding-right: 40px; } }
+.aitag { font-size: 11px; color: var(--sub); text-align: center; flex: 1; }
