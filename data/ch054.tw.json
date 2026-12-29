@@ -1,0 +1,537 @@
+{
+ "order": 50,
+ "id": 54,
+ "title": "公道品第五十",
+ "audio": "ch054.tw.mp3",
+ "duration": 378.68,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "公道品第五十",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：赤兔法會，神人一同，心法印證，為明明命，如是本然公道現矣！",
+     "speech": null,
+     "start": 2.88,
+     "end": 14.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修子是非坑人，一旦豁然明心見性，則懺悔難過，如是何不立刻放下，則不待來日。",
+     "speech": null,
+     "start": 14.76,
+     "end": 27.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今有證果菩薩者三，均非聖職者何以故？",
+     "speech": null,
+     "start": 27.72,
+     "end": 33.8
+    },
+    {
+     "text": "其心無礙也。",
+     "speech": null,
+     "start": 34.1,
+     "end": 36.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師獎聖心，開荒東瀛日本，範於修子，若有聞之起心而疾者是敵也。",
+     "speech": null,
+     "start": 36.78,
+     "end": 46.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如有不及者可學師母床頭懺，為師如是。",
+     "speech": null,
+     "start": 47.04,
+     "end": 52.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：聖子！",
+     "speech": null,
+     "start": 53.38,
+     "end": 55.0
+    },
+    {
+     "text": "無修無證云何？",
+     "speech": null,
+     "start": 55.3,
+     "end": 57.86
+    },
+    {
+     "text": "孫鼎勝！",
+     "speech": null,
+     "start": 58.16,
+     "end": 59.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勝曰：師心相印，以至隨師無為轉輪，則達不達，不達而達，名無修無證。",
+     "speech": null,
+     "start": 60.42,
+     "end": 71.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：為師修否？",
+     "speech": null,
+     "start": 72.3,
+     "end": 75.08
+    },
+    {
+     "text": "梁正育！",
+     "speech": null,
+     "start": 75.38,
+     "end": 76.7
+    },
+    {
+     "text": "陳觀心！",
+     "speech": null,
+     "start": 77.0,
+     "end": 78.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "育曰：無修。",
+     "speech": null,
+     "start": 79.16,
+     "end": 81.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心曰：師尊師母已達道，故不必修。",
+     "speech": null,
+     "start": 81.9,
+     "end": 87.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：聖人無修，則達道，凡夫無修，則放肆。",
+     "speech": null,
+     "start": 87.88,
+     "end": 95.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：本然面目者聖凡無殊。",
+     "speech": null,
+     "start": 95.9,
+     "end": 100.54
+    },
+    {
+     "text": "若自然呈現，則不偏不倚，故不必修證。",
+     "speech": null,
+     "start": 100.84,
+     "end": 106.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "有修有證，則謗佛道，若達無修無證，以蒞天下，則鬼不神，神亦不神，名公道。",
+     "speech": null,
+     "start": 107.44,
+     "end": 119.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今聖子有福，隨母再次懇乞祖師大人恩賜品名。",
+     "speech": null,
+     "start": 120.06,
+     "end": 127.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：公道者無修證之執，達即天地合德，今之問答則名公道品。",
+     "speech": null,
+     "start": 127.86,
+     "end": 137.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：何謂公道，聖子明乎？",
+     "speech": null,
+     "start": 138.34,
+     "end": 142.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "公者，天之與人，無有徇情，若人智慧，聖凡無有等差，唯識有別者流俗所礙也。",
+     "speech": null,
+     "start": 143.04,
+     "end": 155.3
+    },
+    {
+     "text": "是以因緣結果有殊，皆由自取，非天作孽。",
+     "speech": null,
+     "start": 155.6,
+     "end": 161.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "根塵所會，故有是非黑白，聖人達道，虛懷不礙天賦，所以不勉而中，不思而得，從容中道，其心休休，若天之可以成人，可以成物。",
+     "speech": null,
+     "start": 162.56,
+     "end": 182.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修者如是，則聖凡無名，是名知性，是名知天，至於此者無有公道可道也。",
+     "speech": null,
+     "start": 183.14,
+     "end": 194.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "六根六塵，其意云何？",
+     "speech": null,
+     "start": 195.34,
+     "end": 198.48
+    },
+    {
+     "text": "梁正育！",
+     "speech": null,
+     "start": 198.78,
+     "end": 200.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "育曰：眼耳鼻舌身意名六根，色聲香味觸法名六塵。",
+     "speech": null,
+     "start": 200.8,
+     "end": 209.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：根，植於內心深處，塵，緣於外在事物，心緣相會，益己者是，損己者非，故是非所由生也。",
+     "speech": null,
+     "start": 210.36,
+     "end": 225.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "其心休休，於意云何？",
+     "speech": null,
+     "start": 226.64,
+     "end": 229.88
+    },
+    {
+     "text": "許勝南！",
+     "speech": null,
+     "start": 230.18,
+     "end": 231.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "南曰：無雜念也。",
+     "speech": null,
+     "start": 232.42,
+     "end": 235.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：去七情邪慾以達理，更沒有理障，亦沒有慧障佛障，名其心休休。",
+     "speech": null,
+     "start": 235.76,
+     "end": 246.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：昔孫祖囑普，既明聖意，去也休也，皆為鋤理障耳！",
+     "speech": null,
+     "start": 246.86,
+     "end": 255.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "菩薩理障不破，於心深處，得理不饒人，即非菩薩，恕矣！",
+     "speech": null,
+     "start": 256.3,
+     "end": 264.88
+    },
+    {
+     "text": "恕矣！",
+     "speech": null,
+     "start": 265.18,
+     "end": 266.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：公道者善與之善，惡與之惡，富貴貧賤，壽殀窮通，是人自擇，天堂地獄亦若是也。",
+     "speech": null,
+     "start": 266.82,
+     "end": 279.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "所以法界一切眾生之類，皆由也受也，由也生也，受生善惡，故聖者不昧。",
+     "speech": null,
+     "start": 280.46,
+     "end": 292.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，善惡云何？",
+     "speech": null,
+     "start": 292.98,
+     "end": 296.16
+    },
+    {
+     "text": "周明進！",
+     "speech": null,
+     "start": 296.46,
+     "end": 297.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "進曰：對待之名，不平等之觀。",
+     "speech": null,
+     "start": 298.54,
+     "end": 303.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：善惡本無名，失本然所以見，舉之若不盡，勢可行善而不為則是惡，勢可作惡而不為則是善，楊震成名，如是也。",
+     "speech": null,
+     "start": 303.74,
+     "end": 320.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鳴東！",
+     "speech": null,
+     "start": 321.04,
+     "end": 322.16
+    },
+    {
+     "text": "身職法院庭長，其勢亦若是乎？",
+     "speech": null,
+     "start": 322.46,
+     "end": 327.06
+    },
+    {
+     "text": "明乎青天之義乎？",
+     "speech": null,
+     "start": 327.36,
+     "end": 330.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：青天，朗朗乾坤，光明正大，無偏無私，故古以青天讚譽公正廉明法官。",
+     "speech": null,
+     "start": 330.7,
+     "end": 343.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：願聖子點燃法燈，如是青天，涵蓋遊子，鼎泰六十，一眾無漏。",
+     "speech": null,
+     "start": 344.04,
+     "end": 354.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問聖子，本然見否？",
+     "speech": null,
+     "start": 355.68,
+     "end": 359.02
+    },
+    {
+     "text": "林德雄！",
+     "speech": null,
+     "start": 359.32,
+     "end": 360.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：形於外也。",
+     "speech": null,
+     "start": 361.38,
+     "end": 364.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：或不見者，聖人誑人乎？",
+     "speech": null,
+     "start": 364.96,
+     "end": 369.08
+    },
+    {
+     "text": "或見者，於乎在？",
+     "speech": null,
+     "start": 369.38,
+     "end": 371.66
+    },
+    {
+     "text": "若會師心，隨處可見，不會師心，所見非見。",
+     "speech": null,
+     "start": 371.96,
+     "end": 377.98
+    }
+   ]
+  }
+ ]
+}

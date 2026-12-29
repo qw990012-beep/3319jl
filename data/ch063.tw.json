@@ -1,0 +1,288 @@
+{
+ "order": 59,
+ "id": 63,
+ "title": "孫祖禪機品第五十九",
+ "audio": "ch063.tw.mp3",
+ "duration": 223.76,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "孫祖禪機品第五十九",
+     "speech": null,
+     "start": 0.0,
+     "end": 3.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時三明樞機院令光如、其祿，率眾來泰，於崇明佛堂，伏受法旨，領道師命，開煉性法會。",
+     "speech": null,
+     "start": 4.3,
+     "end": 19.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：七八交接將屆，六成收圓無疑，孫祖諭示禪讖玄機，逐次揭曉，聖子悟乎？",
+     "speech": null,
+     "start": 20.16,
+     "end": 32.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讖曰：到時候假祖師出世，與假弓長合成一致。",
+     "speech": null,
+     "start": 33.28,
+     "end": 40.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "則今之三六七二，正義與子系諸組，合為聖教而立，謂世界小大同。",
+     "speech": null,
+     "start": 40.86,
+     "end": 51.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讖曰：午時成道，巳時墜。",
+     "speech": null,
+     "start": 52.02,
+     "end": 56.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "臨之始終也，二盤起於民國十九庚午，接線止於七八己巳是也。",
+     "speech": null,
+     "start": 56.84,
+     "end": 65.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讖曰：天也變，地也變，時也變，事也變，爾也變，我也變，不變怎麼辦！",
+     "speech": null,
+     "start": 66.52,
+     "end": 76.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天變地變者氣數變也，時變事變者卦數變而道運亦變，故水風井變火風鼎，二盤變三盤，天地人之一大事也。",
+     "speech": null,
+     "start": 77.64,
+     "end": 95.84
+    },
+    {
+     "text": "爾變我變則通通變接三盤，不變怎麼辦者，沒有金線如何修辦！",
+     "speech": null,
+     "start": 96.14,
+     "end": 105.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讖曰：變變變，變成白陽盤。",
+     "speech": null,
+     "start": 105.96,
+     "end": 110.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "經此三變，變成白陽三盤。",
+     "speech": null,
+     "start": 111.0,
+     "end": 115.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讖曰：燈乾油盡。",
+     "speech": null,
+     "start": 115.82,
+     "end": 118.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傳道名傳燈，油盡燈熄，其命盡矣！",
+     "speech": null,
+     "start": 119.16,
+     "end": 124.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讖曰：真的隱，假的顯，千萬別亂，接金線。",
+     "speech": null,
+     "start": 125.52,
+     "end": 131.64
+    },
+    {
+     "text": "隱者傳道，顯則說教，故千萬別亂，接金線。",
+     "speech": null,
+     "start": 131.94,
+     "end": 139.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讖曰：線斷也能接上。",
+     "speech": null,
+     "start": 139.74,
+     "end": 143.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二祖涅槃滅度，可接三盤。",
+     "speech": null,
+     "start": 143.9,
+     "end": 148.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讖曰：連環圈裏套連環，天設玄機妙機關。",
+     "speech": null,
+     "start": 148.78,
+     "end": 156.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "薪傳錦囊乎！",
+     "speech": null,
+     "start": 156.8,
+     "end": 159.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讖曰：日月無光雖暗淡，繁星光燦爛。",
+     "speech": null,
+     "start": 159.88,
+     "end": 165.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "十星其一者也。",
+     "speech": null,
+     "start": 166.5,
+     "end": 168.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讖曰：母雖歸天命遺世，眾徒珍重辦末程，母之天命額已滿，截止交旨老無生。",
+     "speech": null,
+     "start": 169.22,
+     "end": 181.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "命遺世者無斷也，辦末程則接線，額已滿則二盤盡，故截止交旨老無生。",
+     "speech": null,
+     "start": 182.42,
+     "end": 193.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "讖曰：時局有變先垂象，心靜自能妙機通。",
+     "speech": null,
+     "start": 194.44,
+     "end": 202.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "孔聖出，黃河澄清，孫祖臨台，鐵樹開花，三盤接命，香蕉開蓮花，祖師堂萬年青開花，觀音竹獻瑞，佛母倒裝垂象耳！",
+     "speech": null,
+     "start": 202.82,
+     "end": 223.06
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "order": 54,
+ "id": 58,
+ "title": "在家出家品第五十四",
+ "audio": "ch058.tw.mp3",
+ "duration": 100.18,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "在家出家品第五十四",
+     "speech": null,
+     "start": 0.0,
+     "end": 3.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "赤兔法會圓滿，三明四暗全，明成火虎，暗立赤兔，理數至而三四全也。",
+     "speech": null,
+     "start": 3.8,
+     "end": 16.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖職人事，各就崗位而司其責，為生死事大，普度群生。",
+     "speech": null,
+     "start": 16.72,
+     "end": 25.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "樞機院率主理，集三明修子六組，在堯黌聖道院，將身歷法會之見證，沐浴同道，開證覺班二天。",
+     "speech": null,
+     "start": 26.58,
+     "end": 41.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎光禹德開荒泰北，北辰闇然而日章於寶島，一季未盡，拓開佛堂十多。",
+     "speech": null,
+     "start": 42.1,
+     "end": 52.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明命主理德雄，為證覺同道，越洋電請祖師以覺修子，在家出家之道。",
+     "speech": null,
+     "start": 53.56,
+     "end": 64.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：修子執縛，所以歸家無期，自古修者以為出家無家，執縛也。",
+     "speech": null,
+     "start": 64.82,
+     "end": 74.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "在家出家猶然，出家是乎？",
+     "speech": null,
+     "start": 74.88,
+     "end": 78.5
+    },
+    {
+     "text": "在家是乎？",
+     "speech": null,
+     "start": 78.8,
+     "end": 80.28
+    },
+    {
+     "text": "明乎佛聖不出家，亦不在家，佛聖無家，天下皆我家，所以無域。",
+     "speech": null,
+     "start": 80.58,
+     "end": 90.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無域是域，無三界，何處出家，是故佛聖不出家，亦不在家。",
+     "speech": null,
+     "start": 90.76,
+     "end": 99.48
+    }
+   ]
+  }
+ ]
+}

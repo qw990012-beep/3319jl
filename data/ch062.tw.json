@@ -1,0 +1,346 @@
+{
+ "order": 58,
+ "id": 62,
+ "title": "觀心品第五十八",
+ "audio": "ch062.tw.mp3",
+ "duration": 266.12,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "觀心品第五十八",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時賴復成泰北開荒，聞祖師開泰以來三年，遷居十處，屢被追逐，忖思蝸尚有廬，一代宗師，安無衡門容膝之所，而與黃欵道師商量，趕來泰京，護駕祖師安全離開，師徒談心。",
+     "speech": null,
+     "start": 3.4,
+     "end": 29.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：居處不安，若心無止處，如浮雲於空中，遇風則飄矣！",
+     "speech": null,
+     "start": 30.46,
+     "end": 39.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：赤兔法會，賜陳現法號觀心，未知悟乎？",
+     "speech": null,
+     "start": 40.36,
+     "end": 47.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無風雲不動，無觀法不生，水不在嶺不成瀑布，無現常心若枯木死灰，恐無常心，故賜之觀心。",
+     "speech": null,
+     "start": 48.36,
+     "end": 63.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：前許勝南來泰，遇一資蘊修子，莊建基者，欲乞明心見性法門。",
+     "speech": null,
+     "start": 63.78,
+     "end": 74.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：其也何如？",
+     "speech": null,
+     "start": 75.38,
+     "end": 77.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：聞其言，吾亦無法。",
+     "speech": null,
+     "start": 78.64,
+     "end": 82.34
+    },
+    {
+     "text": "願聞吾師，如之何？",
+     "speech": null,
+     "start": 82.64,
+     "end": 85.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：身外無佛，勉強不可得，見性惟從明心，明心惟在無私。",
+     "speech": null,
+     "start": 86.32,
+     "end": 95.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：何謂也？",
+     "speech": null,
+     "start": 96.3,
+     "end": 98.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：其無私也，不為己，是故我相、人相、眾生相、壽者相，為脱俗之禍胎。",
+     "speech": null,
+     "start": 99.22,
+     "end": 111.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：日前盧玉凰乞示：常聞坤道之身，加修五百歲，未審然乎？",
+     "speech": null,
+     "start": 112.22,
+     "end": 122.44
+    },
+    {
+     "text": "母謂：然也。",
+     "speech": null,
+     "start": 122.74,
+     "end": 124.4
+    },
+    {
+     "text": "未知悟乎？",
+     "speech": null,
+     "start": 124.7,
+     "end": 126.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "乾陽坤陰，陰陽之心，皆未盡俗氣，所以證氣天者其壽五百歲。",
+     "speech": null,
+     "start": 127.02,
+     "end": 136.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：敢問吾祖師，臨盤六十，修子多未得親沐二祖甘霖法雨，清修乾坤，多半形軀有患，上下入門無路乎？",
+     "speech": null,
+     "start": 137.52,
+     "end": 154.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道本自然，有法者謗佛，用之者不到彼岸也。",
+     "speech": null,
+     "start": 155.06,
+     "end": 162.58
+    },
+    {
+     "text": "千萬法門同一道，修子有常心，不受法縛，則法輪可轉。",
+     "speech": null,
+     "start": 162.88,
+     "end": 171.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：形軀所患者何以故？",
+     "speech": null,
+     "start": 172.32,
+     "end": 176.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：無洞房也。",
+     "speech": null,
+     "start": 177.12,
+     "end": 179.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：清修者安可？",
+     "speech": null,
+     "start": 180.4,
+     "end": 183.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：孤陰不生，獨陽不長，非有媒婆導引，獨守閨房，其氣塞則形軀不全。",
+     "speech": null,
+     "start": 184.4,
+     "end": 195.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：道家功夫乎？",
+     "speech": null,
+     "start": 196.24,
+     "end": 199.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：雖患其身，非身則道不彰，二氣絪縕，萬物化醇結實，北冥之鯤將徙於南冥矣！",
+     "speech": null,
+     "start": 200.08,
+     "end": 213.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：神功乎？",
+     "speech": null,
+     "start": 213.7,
+     "end": 216.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：用其形解脫其形，用其心解脫其心，用其神解脫其神，以至於不勉不解，則已矣！",
+     "speech": null,
+     "start": 216.9,
+     "end": 229.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：太極十八式，如之何？",
+     "speech": null,
+     "start": 230.38,
+     "end": 234.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天象與！",
+     "speech": null,
+     "start": 235.34,
+     "end": 237.68
+    },
+    {
+     "text": "天象與！",
+     "speech": null,
+     "start": 237.98,
+     "end": 239.5
+    },
+    {
+     "text": "能悟之者可以入道也。",
+     "speech": null,
+     "start": 239.8,
+     "end": 243.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：皇極象天，太極氣天，無極理天，十八式，十九式，吾愛此身，吾患此身，不可說！",
+     "speech": null,
+     "start": 243.76,
+     "end": 256.9
+    },
+    {
+     "text": "不可說！",
+     "speech": null,
+     "start": 257.2,
+     "end": 258.44
+    },
+    {
+     "text": "皆大歡喜，作禮辭叩，恭祝吾師一路順風。",
+     "speech": null,
+     "start": 258.74,
+     "end": 265.42
+    }
+   ]
+  }
+ ]
+}

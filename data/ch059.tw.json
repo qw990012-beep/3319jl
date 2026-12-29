@@ -1,0 +1,152 @@
+{
+ "order": 55,
+ "id": 59,
+ "title": "聖職品第五十五",
+ "audio": "ch059.tw.mp3",
+ "duration": 115.96,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖職品第五十五",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時禹德總道師賴復成，侍祖於泰京萬林梵剎，待命泰北開荒，師徒談心。",
+     "speech": null,
+     "start": 3.52,
+     "end": 15.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：三盤聖職人事，與二盤職稱何殊？",
+     "speech": null,
+     "start": 15.78,
+     "end": 22.08
+    },
+    {
+     "text": "復成！",
+     "speech": null,
+     "start": 22.38,
+     "end": 23.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：弟子所悟，前人所授者名點傳師，祖師親授者名道師。",
+     "speech": null,
+     "start": 24.26,
+     "end": 35.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 35.76,
+     "end": 37.46
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 37.76,
+     "end": 38.76
+    },
+    {
+     "text": "非經住世祖師敕命之功高長者，名老前人；經住世祖師敕命之功高長者，名道長，道長則道師長也。",
+     "speech": null,
+     "start": 39.06,
+     "end": 55.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：經理之聖職云何？",
+     "speech": null,
+     "start": 55.84,
+     "end": 59.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道盤聖職，樞機則代祖師率主理綱領三明，主理則代樞機綱領一方，總道長則代主理綱領一支，道師則點道綱領基層也。",
+     "speech": null,
+     "start": 60.22,
+     "end": 80.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "悟道經論者名經理，解而未覺經論者名講師，代祖師放命者名法王。",
+     "speech": null,
+     "start": 81.02,
+     "end": 92.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "成曰：今明老前人、點傳師、經理，皆非祖師敕命職稱。",
+     "speech": null,
+     "start": 92.86,
+     "end": 101.58
+    },
+    {
+     "text": "而長老職稱云何？",
+     "speech": null,
+     "start": 101.88,
+     "end": 104.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：四暗也。",
+     "speech": null,
+     "start": 105.4,
+     "end": 107.46
+    },
+    {
+     "text": "三明四暗若居諸迭運，不失其則，天道之總收圓。",
+     "speech": null,
+     "start": 107.76,
+     "end": 115.26
+    }
+   ]
+  }
+ ]
+}
