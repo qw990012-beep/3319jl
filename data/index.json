@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29T14:56:46",
+ "version": "2026-12-30T05:48:40",
  "chapters": [
   {
    "order": 1,
@@ -26,7 +26,14 @@
    "manifest": "ch006.json",
    "duration": 119.247,
    "size": 630892,
-   "rev": "84d24846f263"
+   "rev": "84d24846f263",
+   "tw": {
+    "manifest": "ch006.tw.json",
+    "audio": "ch006.tw.mp3",
+    "duration": 165.82,
+    "size": 998943,
+    "rev": "02415d43b899"
+   }
   },
   {
    "order": 3,
@@ -36,7 +43,14 @@
    "manifest": "ch007.json",
    "duration": 140.354,
    "size": 703177,
-   "rev": "f913c5aabb5b"
+   "rev": "f913c5aabb5b",
+   "tw": {
+    "manifest": "ch007.tw.json",
+    "audio": "ch007.tw.mp3",
+    "duration": 187.48,
+    "size": 1130373,
+    "rev": "c94f646219b3"
+   }
   },
   {
    "order": 4,
@@ -46,7 +60,14 @@
    "manifest": "ch008.json",
    "duration": 784.478,
    "size": 3897185,
-   "rev": "b254452a9cf3"
+   "rev": "b254452a9cf3",
+   "tw": {
+    "manifest": "ch008.tw.json",
+    "audio": "ch008.tw.mp3",
+    "duration": 1035.7,
+    "size": 6240141,
+    "rev": "81c2e943de61"
+   }
   },
   {
    "order": 5,
@@ -56,7 +77,14 @@
    "manifest": "ch009.json",
    "duration": 225.774,
    "size": 1181154,
-   "rev": "19c96d186cbb"
+   "rev": "19c96d186cbb",
+   "tw": {
+    "manifest": "ch009.tw.json",
+    "audio": "ch009.tw.mp3",
+    "duration": 306.7,
+    "size": 1847135,
+    "rev": "1a39a7e97204"
+   }
   },
   {
    "order": 6,
@@ -66,7 +94,14 @@
    "manifest": "ch010.json",
    "duration": 242.318,
    "size": 1204319,
-   "rev": "e9068c5cb7a4"
+   "rev": "e9068c5cb7a4",
+   "tw": {
+    "manifest": "ch010.tw.json",
+    "audio": "ch010.tw.mp3",
+    "duration": 319.84,
+    "size": 1927945,
+    "rev": "9f961de774b5"
+   }
   },
   {
    "order": 7,
@@ -76,7 +111,14 @@
    "manifest": "ch011.json",
    "duration": 271.816,
    "size": 1401456,
-   "rev": "d46350c8c277"
+   "rev": "d46350c8c277",
+   "tw": {
+    "manifest": "ch011.tw.json",
+    "audio": "ch011.tw.mp3",
+    "duration": 372.0,
+    "size": 2240661,
+    "rev": "3c4af36ff5dd"
+   }
   },
   {
    "order": 8,
@@ -86,7 +128,14 @@
    "manifest": "ch012.json",
    "duration": 206.821,
    "size": 970704,
-   "rev": "74194bc6b43f"
+   "rev": "74194bc6b43f",
+   "tw": {
+    "manifest": "ch012.tw.json",
+    "audio": "ch012.tw.mp3",
+    "duration": 254.96,
+    "size": 1539071,
+    "rev": "17ac01a9f7d6"
+   }
   },
   {
    "order": 9,
@@ -96,7 +145,14 @@
    "manifest": "ch013.json",
    "duration": 222.468,
    "size": 1139605,
-   "rev": "3d6c6d6bcaa9"
+   "rev": "3d6c6d6bcaa9",
+   "tw": {
+    "manifest": "ch013.tw.json",
+    "audio": "ch013.tw.mp3",
+    "duration": 297.18,
+    "size": 1790521,
+    "rev": "892ec11eecb8"
+   }
   },
   {
    "order": 10,
@@ -106,7 +162,14 @@
    "manifest": "ch014.json",
    "duration": 146.863,
    "size": 743623,
-   "rev": "225464093ea1"
+   "rev": "225464093ea1",
+   "tw": {
+    "manifest": "ch014.tw.json",
+    "audio": "ch014.tw.mp3",
+    "duration": 190.2,
+    "size": 1146574,
+    "rev": "41a43b07ecb9"
+   }
   },
   {
    "order": 11,
@@ -116,7 +179,14 @@
    "manifest": "ch015.json",
    "duration": 505.972,
    "size": 2542962,
-   "rev": "f569e9854609"
+   "rev": "f569e9854609",
+   "tw": {
+    "manifest": "ch015.tw.json",
+    "audio": "ch015.tw.mp3",
+    "duration": 667.7,
+    "size": 4023680,
+    "rev": "ec5b3ecf81d6"
+   }
   },
   {
    "order": 12,
@@ -126,7 +196,14 @@
    "manifest": "ch016.json",
    "duration": 575.548,
    "size": 2884606,
-   "rev": "f5852b8f588f"
+   "rev": "f5852b8f588f",
+   "tw": {
+    "manifest": "ch016.tw.json",
+    "audio": "ch016.tw.mp3",
+    "duration": 756.66,
+    "size": 4559690,
+    "rev": "6c46398406ee"
+   }
   },
   {
    "order": 13,
@@ -136,7 +213,14 @@
    "manifest": "ch017.json",
    "duration": 523.728,
    "size": 2635332,
-   "rev": "331b031bceb8"
+   "rev": "331b031bceb8",
+   "tw": {
+    "manifest": "ch017.tw.json",
+    "audio": "ch017.tw.mp3",
+    "duration": 691.74,
+    "size": 4168650,
+    "rev": "7cf9d168e74f"
+   }
   },
   {
    "order": 14,
@@ -146,7 +230,14 @@
    "manifest": "ch018.json",
    "duration": 409.586,
    "size": 2011279,
-   "rev": "2c6c59e86cf3"
+   "rev": "2c6c59e86cf3",
+   "tw": {
+    "manifest": "ch018.tw.json",
+    "audio": "ch018.tw.mp3",
+    "duration": 540.24,
+    "size": 3256192,
+    "rev": "2a28c86b6a91"
+   }
   },
   {
    "order": 15,
@@ -156,7 +247,14 @@
    "manifest": "ch019.json",
    "duration": 282.282,
    "size": 1439512,
-   "rev": "5a1433071220"
+   "rev": "5a1433071220",
+   "tw": {
+    "manifest": "ch019.tw.json",
+    "audio": "ch019.tw.mp3",
+    "duration": 376.52,
+    "size": 2268579,
+    "rev": "4326464066d2"
+   }
   },
   {
    "order": 16,
@@ -166,7 +264,14 @@
    "manifest": "ch020.json",
    "duration": 481.552,
    "size": 2490990,
-   "rev": "c34f78190f73"
+   "rev": "c34f78190f73",
+   "tw": {
+    "manifest": "ch020.tw.json",
+    "audio": "ch020.tw.mp3",
+    "duration": 655.54,
+    "size": 3948229,
+    "rev": "71ff4bb8cd12"
+   }
   },
   {
    "order": 17,
@@ -176,7 +281,14 @@
    "manifest": "ch021.json",
    "duration": 350.346,
    "size": 1746729,
-   "rev": "e945e1c14321"
+   "rev": "e945e1c14321",
+   "tw": {
+    "manifest": "ch021.tw.json",
+    "audio": "ch021.tw.mp3",
+    "duration": 470.02,
+    "size": 2832582,
+    "rev": "e42b0a5ddd9d"
+   }
   },
   {
    "order": 18,
@@ -186,7 +298,14 @@
    "manifest": "ch022.json",
    "duration": 219.413,
    "size": 1113318,
-   "rev": "867cf79114ba"
+   "rev": "867cf79114ba",
+   "tw": {
+    "manifest": "ch022.tw.json",
+    "audio": "ch022.tw.mp3",
+    "duration": 305.2,
+    "size": 1838587,
+    "rev": "d697481a3217"
+   }
   },
   {
    "order": 19,
@@ -196,7 +315,14 @@
    "manifest": "ch023.json",
    "duration": 469.435,
    "size": 2196483,
-   "rev": "37519775d727"
+   "rev": "37519775d727",
+   "tw": {
+    "manifest": "ch023.tw.json",
+    "audio": "ch023.tw.mp3",
+    "duration": 579.42,
+    "size": 3495322,
+    "rev": "49c01fd47ed5"
+   }
   },
   {
    "order": 20,
@@ -206,7 +332,14 @@
    "manifest": "ch024.json",
    "duration": 356.661,
    "size": 1737487,
-   "rev": "20dafc55b9a5"
+   "rev": "20dafc55b9a5",
+   "tw": {
+    "manifest": "ch024.tw.json",
+    "audio": "ch024.tw.mp3",
+    "duration": 458.7,
+    "size": 2765097,
+    "rev": "c74bc2da550c"
+   }
   },
   {
    "order": 21,
@@ -216,7 +349,14 @@
    "manifest": "ch025.json",
    "duration": 350.861,
    "size": 1703188,
-   "rev": "d9662eef79c1"
+   "rev": "d9662eef79c1",
+   "tw": {
+    "manifest": "ch025.tw.json",
+    "audio": "ch025.tw.mp3",
+    "duration": 440.12,
+    "size": 2653757,
+    "rev": "3eaaa1d70286"
+   }
   },
   {
    "order": 22,
@@ -226,7 +366,14 @@
    "manifest": "ch026.json",
    "duration": 394.064,
    "size": 2008552,
-   "rev": "dab5fbb6cfa3"
+   "rev": "dab5fbb6cfa3",
+   "tw": {
+    "manifest": "ch026.tw.json",
+    "audio": "ch026.tw.mp3",
+    "duration": 521.98,
+    "size": 3144504,
+    "rev": "62076b88f6a9"
+   }
   },
   {
    "order": 23,
@@ -236,7 +383,14 @@
    "manifest": "ch027.json",
    "duration": 563.988,
    "size": 2688937,
-   "rev": "cbfb7aac3ed4"
+   "rev": "cbfb7aac3ed4",
+   "tw": {
+    "manifest": "ch027.tw.json",
+    "audio": "ch027.tw.mp3",
+    "duration": 715.08,
+    "size": 4312517,
+    "rev": "68da18bdb17a"
+   }
   },
   {
    "order": 24,
@@ -246,7 +400,14 @@
    "manifest": "ch028.json",
    "duration": 766.995,
    "size": 3960906,
-   "rev": "932a0d6178de"
+   "rev": "932a0d6178de",
+   "tw": {
+    "manifest": "ch028.tw.json",
+    "audio": "ch028.tw.mp3",
+    "duration": 1047.1,
+    "size": 6305366,
+    "rev": "19b933632db2"
+   }
   },
   {
    "order": 25,
@@ -256,7 +417,14 @@
    "manifest": "ch029.json",
    "duration": 209.792,
    "size": 1062869,
-   "rev": "cd16d1d492c0"
+   "rev": "cd16d1d492c0",
+   "tw": {
+    "manifest": "ch029.tw.json",
+    "audio": "ch029.tw.mp3",
+    "duration": 279.14,
+    "size": 1682161,
+    "rev": "6936df378d28"
+   }
   },
   {
    "order": 26,
@@ -266,7 +434,14 @@
    "manifest": "ch030.json",
    "duration": 174.797,
    "size": 875826,
-   "rev": "e440724c2846"
+   "rev": "e440724c2846",
+   "tw": {
+    "manifest": "ch030.tw.json",
+    "audio": "ch030.tw.mp3",
+    "duration": 227.38,
+    "size": 1370968,
+    "rev": "798ad5f48bbc"
+   }
   },
   {
    "order": 27,
@@ -276,7 +451,14 @@
    "manifest": "ch031.json",
    "duration": 257.785,
    "size": 1271694,
-   "rev": "34f1f4f3777e"
+   "rev": "34f1f4f3777e",
+   "tw": {
+    "manifest": "ch031.tw.json",
+    "audio": "ch031.tw.mp3",
+    "duration": 332.76,
+    "size": 2005850,
+    "rev": "4a1b603e0c09"
+   }
   },
   {
    "order": 28,
@@ -286,7 +468,14 @@
    "manifest": "ch032.json",
    "duration": 209.114,
    "size": 1078346,
-   "rev": "9f3e2366303c"
+   "rev": "9f3e2366303c",
+   "tw": {
+    "manifest": "ch032.tw.json",
+    "audio": "ch032.tw.mp3",
+    "duration": 276.92,
+    "size": 1668922,
+    "rev": "9b7e06f0b46b"
+   }
   },
   {
    "order": 29,
@@ -296,7 +485,14 @@
    "manifest": "ch033.json",
    "duration": 1015.333,
    "size": 5289339,
-   "rev": "c3b5453daccc"
+   "rev": "c3b5453daccc",
+   "tw": {
+    "manifest": "ch033.tw.json",
+    "audio": "ch033.tw.mp3",
+    "duration": 1398.58,
+    "size": 8419292,
+    "rev": "070cc7710ad6"
+   }
   },
   {
    "order": 30,
@@ -306,7 +502,14 @@
    "manifest": "ch034.json",
    "duration": 544.25,
    "size": 2890342,
-   "rev": "075a0d21a8cc"
+   "rev": "075a0d21a8cc",
+   "tw": {
+    "manifest": "ch034.tw.json",
+    "audio": "ch034.tw.mp3",
+    "duration": 755.82,
+    "size": 4549971,
+    "rev": "3af8383f0cc3"
+   }
   },
   {
    "order": 31,
@@ -316,7 +519,14 @@
    "manifest": "ch035.json",
    "duration": 294.432,
    "size": 1393877,
-   "rev": "c45d4e1e6a5a"
+   "rev": "c45d4e1e6a5a",
+   "tw": {
+    "manifest": "ch035.tw.json",
+    "audio": "ch035.tw.mp3",
+    "duration": 373.68,
+    "size": 2253967,
+    "rev": "e0bac323f6ad"
+   }
   },
   {
    "order": 32,
@@ -326,7 +536,14 @@
    "manifest": "ch036.json",
    "duration": 154.606,
    "size": 726139,
-   "rev": "891627d69a32"
+   "rev": "891627d69a32",
+   "tw": {
+    "manifest": "ch036.tw.json",
+    "audio": "ch036.tw.mp3",
+    "duration": 193.64,
+    "size": 1168606,
+    "rev": "6ba84e4dbe5d"
+   }
   },
   {
    "order": 33,
@@ -336,7 +553,14 @@
    "manifest": "ch037.json",
    "duration": 114.652,
    "size": 543302,
-   "rev": "f7654b9b483e"
+   "rev": "f7654b9b483e",
+   "tw": {
+    "manifest": "ch037.tw.json",
+    "audio": "ch037.tw.mp3",
+    "duration": 144.54,
+    "size": 872213,
+    "rev": "1179fccf816b"
+   }
   },
   {
    "order": 34,
@@ -346,7 +570,14 @@
    "manifest": "ch038.json",
    "duration": 269.731,
    "size": 1291695,
-   "rev": "3a95df6a94de"
+   "rev": "3a95df6a94de",
+   "tw": {
+    "manifest": "ch038.tw.json",
+    "audio": "ch038.tw.mp3",
+    "duration": 349.94,
+    "size": 2109858,
+    "rev": "1737523c4ff5"
+   }
   },
   {
    "order": 35,
@@ -356,7 +587,14 @@
    "manifest": "ch039.json",
    "duration": 263.735,
    "size": 1278706,
-   "rev": "62bbb297910a"
+   "rev": "62bbb297910a",
+   "tw": {
+    "manifest": "ch039.tw.json",
+    "audio": "ch039.tw.mp3",
+    "duration": 347.52,
+    "size": 2095255,
+    "rev": "3387a87c3fbb"
+   }
   },
   {
    "order": 36,
@@ -366,7 +604,14 @@
    "manifest": "ch040.json",
    "duration": 474.424,
    "size": 2235319,
-   "rev": "d3dc76164553"
+   "rev": "d3dc76164553",
+   "tw": {
+    "manifest": "ch040.tw.json",
+    "audio": "ch040.tw.mp3",
+    "duration": 623.18,
+    "size": 3759130,
+    "rev": "95e37d465fd9"
+   }
   },
   {
    "order": 37,
@@ -376,7 +621,14 @@
    "manifest": "ch041.json",
    "duration": 69.666,
    "size": 354450,
-   "rev": "69e12cd4e597"
+   "rev": "69e12cd4e597",
+   "tw": {
+    "manifest": "ch041.tw.json",
+    "audio": "ch041.tw.mp3",
+    "duration": 94.74,
+    "size": 571528,
+    "rev": "62b02d7ae73e"
+   }
   },
   {
    "order": 38,
@@ -386,7 +638,14 @@
    "manifest": "ch042.json",
    "duration": 140.026,
    "size": 696588,
-   "rev": "77b11b276497"
+   "rev": "77b11b276497",
+   "tw": {
+    "manifest": "ch042.tw.json",
+    "audio": "ch042.tw.mp3",
+    "duration": 183.22,
+    "size": 1104629,
+    "rev": "daea99f0febf"
+   }
   },
   {
    "order": 39,
@@ -396,7 +655,14 @@
    "manifest": "ch043.json",
    "duration": 319.432,
    "size": 1522031,
-   "rev": "635eeef750a5"
+   "rev": "635eeef750a5",
+   "tw": {
+    "manifest": "ch043.tw.json",
+    "audio": "ch043.tw.mp3",
+    "duration": 403.08,
+    "size": 2431343,
+    "rev": "a7ef11cf5c36"
+   }
   },
   {
    "order": 40,
@@ -406,7 +672,14 @@
    "manifest": "ch044.json",
    "duration": 495.767,
    "size": 2326536,
-   "rev": "92f714f0e2f4"
+   "rev": "92f714f0e2f4",
+   "tw": {
+    "manifest": "ch044.tw.json",
+    "audio": "ch044.tw.mp3",
+    "duration": 615.84,
+    "size": 3714345,
+    "rev": "ee87fdca6529"
+   }
   },
   {
    "order": 41,
@@ -416,7 +689,14 @@
    "manifest": "ch045.json",
    "duration": 188.713,
    "size": 928981,
-   "rev": "f99dffec4538"
+   "rev": "f99dffec4538",
+   "tw": {
+    "manifest": "ch045.tw.json",
+    "audio": "ch045.tw.mp3",
+    "duration": 244.78,
+    "size": 1476298,
+    "rev": "19e4f38df508"
+   }
   },
   {
    "order": 42,
@@ -426,7 +706,14 @@
    "manifest": "ch046.json",
    "duration": 547.315,
    "size": 2698823,
-   "rev": "1781f6faa428"
+   "rev": "1781f6faa428",
+   "tw": {
+    "manifest": "ch046.tw.json",
+    "audio": "ch046.tw.mp3",
+    "duration": 716.96,
+    "size": 4320694,
+    "rev": "88ae61e1e143"
+   }
   },
   {
    "order": 43,
@@ -436,7 +723,14 @@
    "manifest": "ch047.json",
    "duration": 158.923,
    "size": 807968,
-   "rev": "a1f9caf2b68c"
+   "rev": "a1f9caf2b68c",
+   "tw": {
+    "manifest": "ch047.tw.json",
+    "audio": "ch047.tw.mp3",
+    "duration": 216.68,
+    "size": 1305596,
+    "rev": "9c05202eba9f"
+   }
   },
   {
    "order": 44,
@@ -446,7 +740,14 @@
    "manifest": "ch048.json",
    "duration": 255.425,
    "size": 1206520,
-   "rev": "9d092a71a21b"
+   "rev": "9d092a71a21b",
+   "tw": {
+    "manifest": "ch048.tw.json",
+    "audio": "ch048.tw.mp3",
+    "duration": 326.56,
+    "size": 1969846,
+    "rev": "58377976c52f"
+   }
   },
   {
    "order": 45,
@@ -456,7 +757,14 @@
    "manifest": "ch049.json",
    "duration": 346.183,
    "size": 1716706,
-   "rev": "ddf4b6f58fcc"
+   "rev": "ddf4b6f58fcc",
+   "tw": {
+    "manifest": "ch049.tw.json",
+    "audio": "ch049.tw.mp3",
+    "duration": 452.7,
+    "size": 2728521,
+    "rev": "c7ade8935dec"
+   }
   },
   {
    "order": 46,
@@ -466,7 +774,14 @@
    "manifest": "ch050.json",
    "duration": 185.078,
    "size": 932855,
-   "rev": "6da58c3d94fc"
+   "rev": "6da58c3d94fc",
+   "tw": {
+    "manifest": "ch050.tw.json",
+    "audio": "ch050.tw.mp3",
+    "duration": 249.56,
+    "size": 1503905,
+    "rev": "552aa564e958"
+   }
   },
   {
    "order": 47,
@@ -476,7 +791,14 @@
    "manifest": "ch051.json",
    "duration": 146.249,
    "size": 659930,
-   "rev": "713069d2150d"
+   "rev": "713069d2150d",
+   "tw": {
+    "manifest": "ch051.tw.json",
+    "audio": "ch051.tw.mp3",
+    "duration": 181.26,
+    "size": 1094480,
+    "rev": "494e58a67248"
+   }
   },
   {
    "order": 48,
@@ -486,7 +808,14 @@
    "manifest": "ch052.json",
    "duration": 357.558,
    "size": 1644449,
-   "rev": "56c4da10b8ee"
+   "rev": "56c4da10b8ee",
+   "tw": {
+    "manifest": "ch052.tw.json",
+    "audio": "ch052.tw.mp3",
+    "duration": 439.14,
+    "size": 2650232,
+    "rev": "02be0b459389"
+   }
   },
   {
    "order": 49,
@@ -496,7 +825,14 @@
    "manifest": "ch053.json",
    "duration": 173.055,
    "size": 783267,
-   "rev": "98050c51ffc4"
+   "rev": "98050c51ffc4",
+   "tw": {
+    "manifest": "ch053.tw.json",
+    "audio": "ch053.tw.mp3",
+    "duration": 211.78,
+    "size": 1278564,
+    "rev": "0d2e3f0ca57e"
+   }
   },
   {
    "order": 50,
@@ -506,7 +842,14 @@
    "manifest": "ch054.json",
    "duration": 296.787,
    "size": 1418205,
-   "rev": "cfbb760592bf"
+   "rev": "cfbb760592bf",
+   "tw": {
+    "manifest": "ch054.tw.json",
+    "audio": "ch054.tw.mp3",
+    "duration": 378.68,
+    "size": 2283583,
+    "rev": "6733f1eec350"
+   }
   },
   {
    "order": 51,
@@ -516,7 +859,14 @@
    "manifest": "ch055.json",
    "duration": 107.764,
    "size": 525523,
-   "rev": "90807740588a"
+   "rev": "90807740588a",
+   "tw": {
+    "manifest": "ch055.tw.json",
+    "audio": "ch055.tw.mp3",
+    "duration": 143.58,
+    "size": 866358,
+    "rev": "e14cf8d9f307"
+   }
   },
   {
    "order": 52,
@@ -526,7 +876,14 @@
    "manifest": "ch056.json",
    "duration": 208.253,
    "size": 989853,
-   "rev": "45ac0acf1114"
+   "rev": "45ac0acf1114",
+   "tw": {
+    "manifest": "ch056.tw.json",
+    "audio": "ch056.tw.mp3",
+    "duration": 266.8,
+    "size": 1609787,
+    "rev": "fecd2fdea4d8"
+   }
   },
   {
    "order": 53,
@@ -536,7 +893,14 @@
    "manifest": "ch057.json",
    "duration": 292.183,
    "size": 1479201,
-   "rev": "0e7555f1dac1"
+   "rev": "0e7555f1dac1",
+   "tw": {
+    "manifest": "ch057.tw.json",
+    "audio": "ch057.tw.mp3",
+    "duration": 376.14,
+    "size": 2267142,
+    "rev": "c3de1431ea28"
+   }
   },
   {
    "order": 54,
@@ -546,7 +910,14 @@
    "manifest": "ch058.json",
    "duration": 76.324,
    "size": 388041,
-   "rev": "104dcb9f854b"
+   "rev": "104dcb9f854b",
+   "tw": {
+    "manifest": "ch058.tw.json",
+    "audio": "ch058.tw.mp3",
+    "duration": 100.18,
+    "size": 604410,
+    "rev": "c6533dd333a1"
+   }
   },
   {
    "order": 55,
@@ -556,7 +927,14 @@
    "manifest": "ch059.json",
    "duration": 85.655,
    "size": 428603,
-   "rev": "8986cb94ab25"
+   "rev": "8986cb94ab25",
+   "tw": {
+    "manifest": "ch059.tw.json",
+    "audio": "ch059.tw.mp3",
+    "duration": 115.96,
+    "size": 699750,
+    "rev": "31b3ae4c75e7"
+   }
   },
   {
    "order": 56,
@@ -566,7 +944,14 @@
    "manifest": "ch060.json",
    "duration": 104.446,
    "size": 521974,
-   "rev": "5bd9e4288f89"
+   "rev": "5bd9e4288f89",
+   "tw": {
+    "manifest": "ch060.tw.json",
+    "audio": "ch060.tw.mp3",
+    "duration": 137.56,
+    "size": 829920,
+    "rev": "6f4e0fdfd4d1"
+   }
   },
   {
    "order": 57,
@@ -576,7 +961,14 @@
    "manifest": "ch061.json",
    "duration": 155.974,
    "size": 745037,
-   "rev": "6e597e320bcb"
+   "rev": "6e597e320bcb",
+   "tw": {
+    "manifest": "ch061.tw.json",
+    "audio": "ch061.tw.mp3",
+    "duration": 198.28,
+    "size": 1196287,
+    "rev": "1f71123c6270"
+   }
   },
   {
    "order": 58,
@@ -586,7 +978,14 @@
    "manifest": "ch062.json",
    "duration": 204.236,
    "size": 990596,
-   "rev": "81115e202929"
+   "rev": "81115e202929",
+   "tw": {
+    "manifest": "ch062.tw.json",
+    "audio": "ch062.tw.mp3",
+    "duration": 266.12,
+    "size": 1604681,
+    "rev": "11f237037ed3"
+   }
   },
   {
    "order": 59,
@@ -596,7 +995,14 @@
    "manifest": "ch063.json",
    "duration": 166.342,
    "size": 822081,
-   "rev": "d6f467dea22b"
+   "rev": "d6f467dea22b",
+   "tw": {
+    "manifest": "ch063.tw.json",
+    "audio": "ch063.tw.mp3",
+    "duration": 223.76,
+    "size": 1349159,
+    "rev": "bb24c6dc3ef8"
+   }
   },
   {
    "order": 60,
@@ -606,7 +1012,14 @@
    "manifest": "ch064.json",
    "duration": 397.521,
    "size": 1883216,
-   "rev": "030f72da9bc2"
+   "rev": "030f72da9bc2",
+   "tw": {
+    "manifest": "ch064.tw.json",
+    "audio": "ch064.tw.mp3",
+    "duration": 499.98,
+    "size": 3015526,
+    "rev": "4977f077b10c"
+   }
   },
   {
    "order": 61,
@@ -616,7 +1029,14 @@
    "manifest": "ch065.json",
    "duration": 355.443,
    "size": 1621679,
-   "rev": "4f45f3706bde"
+   "rev": "4f45f3706bde",
+   "tw": {
+    "manifest": "ch065.tw.json",
+    "audio": "ch065.tw.mp3",
+    "duration": 432.38,
+    "size": 2610012,
+    "rev": "510163faac32"
+   }
   },
   {
    "order": 62,
@@ -626,7 +1046,14 @@
    "manifest": "ch066.json",
    "duration": 323.647,
    "size": 1637248,
-   "rev": "e1278bebf512"
+   "rev": "e1278bebf512",
+   "tw": {
+    "manifest": "ch066.tw.json",
+    "audio": "ch066.tw.mp3",
+    "duration": 432.06,
+    "size": 2602934,
+    "rev": "7e765b138adc"
+   }
   },
   {
    "order": 63,
@@ -636,7 +1063,14 @@
    "manifest": "ch067.json",
    "duration": 281.184,
    "size": 1427599,
-   "rev": "571e8f10a775"
+   "rev": "571e8f10a775",
+   "tw": {
+    "manifest": "ch067.tw.json",
+    "audio": "ch067.tw.mp3",
+    "duration": 377.98,
+    "size": 2276955,
+    "rev": "6fcf01de1869"
+   }
   },
   {
    "order": 64,
@@ -646,7 +1080,14 @@
    "manifest": "ch068.json",
    "duration": 241.566,
    "size": 1204008,
-   "rev": "5a9515a1a166"
+   "rev": "5a9515a1a166",
+   "tw": {
+    "manifest": "ch068.tw.json",
+    "audio": "ch068.tw.mp3",
+    "duration": 314.6,
+    "size": 1896011,
+    "rev": "d448b794a6bd"
+   }
   },
   {
    "order": 65,
@@ -656,7 +1097,14 @@
    "manifest": "ch069.json",
    "duration": 202.429,
    "size": 1105253,
-   "rev": "ccbf18b66ce0"
+   "rev": "ccbf18b66ce0",
+   "tw": {
+    "manifest": "ch069.tw.json",
+    "audio": "ch069.tw.mp3",
+    "duration": 291.3,
+    "size": 1753616,
+    "rev": "490617c24977"
+   }
   },
   {
    "order": 66,
@@ -666,7 +1114,14 @@
    "manifest": "ch070.json",
    "duration": 173.468,
    "size": 829266,
-   "rev": "211cd75c9e86"
+   "rev": "211cd75c9e86",
+   "tw": {
+    "manifest": "ch070.tw.json",
+    "audio": "ch070.tw.mp3",
+    "duration": 223.58,
+    "size": 1348537,
+    "rev": "b96b345d1eb5"
+   }
   },
   {
    "order": 67,
@@ -676,7 +1131,14 @@
    "manifest": "ch071.json",
    "duration": 216.017,
    "size": 1129904,
-   "rev": "4d7367d99d24"
+   "rev": "4d7367d99d24",
+   "tw": {
+    "manifest": "ch071.tw.json",
+    "audio": "ch071.tw.mp3",
+    "duration": 292.9,
+    "size": 1764620,
+    "rev": "76548be19e05"
+   }
   },
   {
    "order": 68,
@@ -686,7 +1148,14 @@
    "manifest": "ch072.json",
    "duration": 314.814,
    "size": 1516418,
-   "rev": "8ea82c17bab6"
+   "rev": "8ea82c17bab6",
+   "tw": {
+    "manifest": "ch072.tw.json",
+    "audio": "ch072.tw.mp3",
+    "duration": 396.56,
+    "size": 2391679,
+    "rev": "07cb506301b1"
+   }
   },
   {
    "order": 69,
@@ -696,7 +1165,14 @@
    "manifest": "ch073.json",
    "duration": 177.823,
    "size": 849858,
-   "rev": "7a327ec5398e"
+   "rev": "7a327ec5398e",
+   "tw": {
+    "manifest": "ch073.tw.json",
+    "audio": "ch073.tw.mp3",
+    "duration": 225.26,
+    "size": 1359413,
+    "rev": "0e83d55168d4"
+   }
   },
   {
    "order": 70,
@@ -706,7 +1182,14 @@
    "manifest": "ch074.json",
    "duration": 348.913,
    "size": 1756070,
-   "rev": "4ad7189b4b8a"
+   "rev": "4ad7189b4b8a",
+   "tw": {
+    "manifest": "ch074.tw.json",
+    "audio": "ch074.tw.mp3",
+    "duration": 474.36,
+    "size": 2857624,
+    "rev": "a427a16303db"
+   }
   },
   {
    "order": 71,
@@ -716,7 +1199,14 @@
    "manifest": "ch075.json",
    "duration": 133.001,
    "size": 621595,
-   "rev": "c5ff23689d8d"
+   "rev": "c5ff23689d8d",
+   "tw": {
+    "manifest": "ch075.tw.json",
+    "audio": "ch075.tw.mp3",
+    "duration": 164.74,
+    "size": 994680,
+    "rev": "df5a4ab711bb"
+   }
   },
   {
    "order": 72,
@@ -726,7 +1216,14 @@
    "manifest": "ch076.json",
    "duration": 326.696,
    "size": 1617184,
-   "rev": "6fe18a4bafc3"
+   "rev": "6fe18a4bafc3",
+   "tw": {
+    "manifest": "ch076.tw.json",
+    "audio": "ch076.tw.mp3",
+    "duration": 426.64,
+    "size": 2571765,
+    "rev": "40235cf6989d"
+   }
   },
   {
    "order": 73,
@@ -736,7 +1233,14 @@
    "manifest": "ch077.json",
    "duration": 253.472,
    "size": 1234506,
-   "rev": "0e21a8d3a0ad"
+   "rev": "0e21a8d3a0ad",
+   "tw": {
+    "manifest": "ch077.tw.json",
+    "audio": "ch077.tw.mp3",
+    "duration": 331.8,
+    "size": 2000590,
+    "rev": "2b3e89b3afcf"
+   }
   },
   {
    "order": 74,
@@ -746,7 +1250,14 @@
    "manifest": "ch078.json",
    "duration": 167.194,
    "size": 822282,
-   "rev": "b5660a2c31df"
+   "rev": "b5660a2c31df",
+   "tw": {
+    "manifest": "ch078.tw.json",
+    "audio": "ch078.tw.mp3",
+    "duration": 219.06,
+    "size": 1320587,
+    "rev": "055e9501f118"
+   }
   },
   {
    "order": 75,
@@ -756,7 +1267,14 @@
    "manifest": "ch079.json",
    "duration": 401.966,
    "size": 2032636,
-   "rev": "d250cfe6ee3c"
+   "rev": "d250cfe6ee3c",
+   "tw": {
+    "manifest": "ch079.tw.json",
+    "audio": "ch079.tw.mp3",
+    "duration": 536.6,
+    "size": 3232392,
+    "rev": "65d3b64a9b5a"
+   }
   },
   {
    "order": 76,
@@ -766,7 +1284,14 @@
    "manifest": "ch080.json",
    "duration": 294.344,
    "size": 1495035,
-   "rev": "3edc591b63da"
+   "rev": "3edc591b63da",
+   "tw": {
+    "manifest": "ch080.tw.json",
+    "audio": "ch080.tw.mp3",
+    "duration": 394.62,
+    "size": 2377190,
+    "rev": "4e7ce0fe8656"
+   }
   },
   {
    "order": 77,
@@ -776,7 +1301,14 @@
    "manifest": "ch081.json",
    "duration": 293.518,
    "size": 1486016,
-   "rev": "1af0d7928d0e"
+   "rev": "1af0d7928d0e",
+   "tw": {
+    "manifest": "ch081.tw.json",
+    "audio": "ch081.tw.mp3",
+    "duration": 386.72,
+    "size": 2330214,
+    "rev": "fc5222d04cfc"
+   }
   },
   {
    "order": 78,
@@ -786,7 +1318,14 @@
    "manifest": "ch082.json",
    "duration": 305.147,
    "size": 1560392,
-   "rev": "dc0b74a4773a"
+   "rev": "dc0b74a4773a",
+   "tw": {
+    "manifest": "ch082.tw.json",
+    "audio": "ch082.tw.mp3",
+    "duration": 404.32,
+    "size": 2435744,
+    "rev": "c29318962b82"
+   }
   },
   {
    "order": 79,
@@ -796,7 +1335,14 @@
    "manifest": "ch083.json",
    "duration": 306.898,
    "size": 1528403,
-   "rev": "3d7026613886"
+   "rev": "3d7026613886",
+   "tw": {
+    "manifest": "ch083.tw.json",
+    "audio": "ch083.tw.mp3",
+    "duration": 402.52,
+    "size": 2425838,
+    "rev": "92e0a884375c"
+   }
   },
   {
    "order": 80,
@@ -806,7 +1352,14 @@
    "manifest": "ch084.json",
    "duration": 214.4,
    "size": 1035054,
-   "rev": "689fe70ae42c"
+   "rev": "689fe70ae42c",
+   "tw": {
+    "manifest": "ch084.tw.json",
+    "audio": "ch084.tw.mp3",
+    "duration": 270.3,
+    "size": 1630356,
+    "rev": "8c3551f75bb6"
+   }
   },
   {
    "order": 81,
@@ -816,7 +1369,14 @@
    "manifest": "ch085.json",
    "duration": 314.543,
    "size": 1584471,
-   "rev": "3d98219fad13"
+   "rev": "3d98219fad13",
+   "tw": {
+    "manifest": "ch085.tw.json",
+    "audio": "ch085.tw.mp3",
+    "duration": 412.64,
+    "size": 2486711,
+    "rev": "bfbbcbb5888d"
+   }
   },
   {
    "order": 82,
@@ -826,7 +1386,14 @@
    "manifest": "ch086.json",
    "duration": 342.739,
    "size": 1724331,
-   "rev": "6b82b38e6e4d"
+   "rev": "6b82b38e6e4d",
+   "tw": {
+    "manifest": "ch086.tw.json",
+    "audio": "ch086.tw.mp3",
+    "duration": 447.82,
+    "size": 2698369,
+    "rev": "bcfc89183582"
+   }
   },
   {
    "order": 83,
@@ -836,7 +1403,14 @@
    "manifest": "ch087.json",
    "duration": 265.657,
    "size": 1335262,
-   "rev": "25f70412e839"
+   "rev": "25f70412e839",
+   "tw": {
+    "manifest": "ch087.tw.json",
+    "audio": "ch087.tw.mp3",
+    "duration": 355.5,
+    "size": 2141916,
+    "rev": "5ced4c93e606"
+   }
   },
   {
    "order": 84,
@@ -846,7 +1420,14 @@
    "manifest": "ch088.json",
    "duration": 211.591,
    "size": 1044455,
-   "rev": "dea7e2a77d78"
+   "rev": "dea7e2a77d78",
+   "tw": {
+    "manifest": "ch088.tw.json",
+    "audio": "ch088.tw.mp3",
+    "duration": 275.58,
+    "size": 1661198,
+    "rev": "ea2eaf4761c5"
+   }
   },
   {
    "order": 85,
@@ -856,7 +1437,14 @@
    "manifest": "ch089.json",
    "duration": 725.321,
    "size": 3575705,
-   "rev": "06739f561a3f"
+   "rev": "06739f561a3f",
+   "tw": {
+    "manifest": "ch089.tw.json",
+    "audio": "ch089.tw.mp3",
+    "duration": 939.76,
+    "size": 5663501,
+    "rev": "b17a7d99df11"
+   }
   },
   {
    "order": 86,
@@ -866,7 +1454,14 @@
    "manifest": "ch090.json",
    "duration": 329.856,
    "size": 1641716,
-   "rev": "2c4e93d0d227"
+   "rev": "2c4e93d0d227",
+   "tw": {
+    "manifest": "ch090.tw.json",
+    "audio": "ch090.tw.mp3",
+    "duration": 431.82,
+    "size": 2602636,
+    "rev": "2ba82328f796"
+   }
   },
   {
    "order": 87,
@@ -876,7 +1471,14 @@
    "manifest": "ch091.json",
    "duration": 368.903,
    "size": 1860571,
-   "rev": "2b53182eb393"
+   "rev": "2b53182eb393",
+   "tw": {
+    "manifest": "ch091.tw.json",
+    "audio": "ch091.tw.mp3",
+    "duration": 482.24,
+    "size": 2906440,
+    "rev": "48cf0ffab70e"
+   }
   },
   {
    "order": 88,
@@ -886,7 +1488,14 @@
    "manifest": "ch092.json",
    "duration": 475.002,
    "size": 2352412,
-   "rev": "8258ea5a8883"
+   "rev": "8258ea5a8883",
+   "tw": {
+    "manifest": "ch092.tw.json",
+    "audio": "ch092.tw.mp3",
+    "duration": 612.86,
+    "size": 3693492,
+    "rev": "105c5d30e1a7"
+   }
   },
   {
    "order": 89,
@@ -896,7 +1505,14 @@
    "manifest": "ch093.json",
    "duration": 405.1,
    "size": 1963112,
-   "rev": "761e0c98430b"
+   "rev": "761e0c98430b",
+   "tw": {
+    "manifest": "ch093.tw.json",
+    "audio": "ch093.tw.mp3",
+    "duration": 515.32,
+    "size": 3107050,
+    "rev": "1b953223424f"
+   }
   },
   {
    "order": 90,
@@ -906,7 +1522,14 @@
    "manifest": "ch094.json",
    "duration": 352.116,
    "size": 1723812,
-   "rev": "371e13bb4981"
+   "rev": "371e13bb4981",
+   "tw": {
+    "manifest": "ch094.tw.json",
+    "audio": "ch094.tw.mp3",
+    "duration": 446.58,
+    "size": 2692536,
+    "rev": "ff8e70555c48"
+   }
   },
   {
    "order": 91,
@@ -916,7 +1539,14 @@
    "manifest": "ch095.json",
    "duration": 408.439,
    "size": 2033972,
-   "rev": "dbb87a77cb06"
+   "rev": "dbb87a77cb06",
+   "tw": {
+    "manifest": "ch095.tw.json",
+    "audio": "ch095.tw.mp3",
+    "duration": 531.9,
+    "size": 3205381,
+    "rev": "ce7f4b61e261"
+   }
   },
   {
    "order": 92,
@@ -926,7 +1556,14 @@
    "manifest": "ch096.json",
    "duration": 550.359,
    "size": 2689349,
-   "rev": "4d87e2b04739"
+   "rev": "4d87e2b04739",
+   "tw": {
+    "manifest": "ch096.tw.json",
+    "audio": "ch096.tw.mp3",
+    "duration": 708.58,
+    "size": 4272361,
+    "rev": "4d9910b8b514"
+   }
   },
   {
    "order": 93,
@@ -936,7 +1573,14 @@
    "manifest": "ch097.json",
    "duration": 548.181,
    "size": 2691885,
-   "rev": "9f712049d6f9"
+   "rev": "9f712049d6f9",
+   "tw": {
+    "manifest": "ch097.tw.json",
+    "audio": "ch097.tw.mp3",
+    "duration": 705.52,
+    "size": 4252911,
+    "rev": "2c11b17f5dd8"
+   }
   },
   {
    "order": 94,
@@ -946,7 +1590,14 @@
    "manifest": "ch098.json",
    "duration": 873.332,
    "size": 4403675,
-   "rev": "4a955729bd89"
+   "rev": "4a955729bd89",
+   "tw": {
+    "manifest": "ch098.tw.json",
+    "audio": "ch098.tw.mp3",
+    "duration": 1164.42,
+    "size": 7014567,
+    "rev": "995f111978e5"
+   }
   },
   {
    "order": 95,
@@ -956,7 +1607,14 @@
    "manifest": "ch099.json",
    "duration": 1045.596,
    "size": 5210670,
-   "rev": "061b57359d92"
+   "rev": "061b57359d92",
+   "tw": {
+    "manifest": "ch099.tw.json",
+    "audio": "ch099.tw.mp3",
+    "duration": 1380.32,
+    "size": 8315826,
+    "rev": "37fb5380a3e4"
+   }
   },
   {
    "order": 96,
@@ -966,7 +1624,14 @@
    "manifest": "ch1113.json",
    "duration": 1060.757,
    "size": 6401346,
-   "rev": "8fc1e6520cd8"
+   "rev": "8fc1e6520cd8",
+   "tw": {
+    "manifest": "ch1113.tw.json",
+    "audio": "ch1113.tw.mp3",
+    "duration": 1369.6,
+    "size": 8252235,
+    "rev": "dcd1b4c8886a"
+   }
   },
   {
    "order": 97,
@@ -976,7 +1641,14 @@
    "manifest": "ch1129.json",
    "duration": 613.571,
    "size": 3705092,
-   "rev": "4fe484e355ce"
+   "rev": "4fe484e355ce",
+   "tw": {
+    "manifest": "ch1129.tw.json",
+    "audio": "ch1129.tw.mp3",
+    "duration": 770.74,
+    "size": 4647793,
+    "rev": "7de5fc5093ee"
+   }
   },
   {
    "order": 98,
@@ -986,7 +1658,14 @@
    "manifest": "ch1166.json",
    "duration": 385.371,
    "size": 2324060,
-   "rev": "a17bb4b1db5f"
+   "rev": "a17bb4b1db5f",
+   "tw": {
+    "manifest": "ch1166.tw.json",
+    "audio": "ch1166.tw.mp3",
+    "duration": 521.74,
+    "size": 3142214,
+    "rev": "6e74ccb55f35"
+   }
   },
   {
    "order": 99,
@@ -996,7 +1675,14 @@
    "manifest": "ch1167.json",
    "duration": 399.842,
    "size": 2413099,
-   "rev": "d2425c038190"
+   "rev": "d2425c038190",
+   "tw": {
+    "manifest": "ch1167.tw.json",
+    "audio": "ch1167.tw.mp3",
+    "duration": 531.72,
+    "size": 3204013,
+    "rev": "ac511a2fe07e"
+   }
   },
   {
    "order": 100,
@@ -1006,7 +1692,14 @@
    "manifest": "ch1186.json",
    "duration": 659.166,
    "size": 3975558,
-   "rev": "fd251c7913d5"
+   "rev": "fd251c7913d5",
+   "tw": {
+    "manifest": "ch1186.tw.json",
+    "audio": "ch1186.tw.mp3",
+    "duration": 879.84,
+    "size": 5299243,
+    "rev": "e565cf1361e3"
+   }
   },
   {
    "order": 101,
@@ -1016,7 +1709,14 @@
    "manifest": "ch1221.json",
    "duration": 955.671,
    "size": 5763551,
-   "rev": "f5988a652ec8"
+   "rev": "f5988a652ec8",
+   "tw": {
+    "manifest": "ch1221.tw.json",
+    "audio": "ch1221.tw.mp3",
+    "duration": 1292.06,
+    "size": 7779998,
+    "rev": "12558607f761"
+   }
   },
   {
    "order": 102,
@@ -1026,7 +1726,14 @@
    "manifest": "ch1235.json",
    "duration": 481.082,
    "size": 2901321,
-   "rev": "58c83327b8f2"
+   "rev": "58c83327b8f2",
+   "tw": {
+    "manifest": "ch1235.tw.json",
+    "audio": "ch1235.tw.mp3",
+    "duration": 640.0,
+    "size": 3854619,
+    "rev": "5090a93eaaba"
+   }
   }
  ],
  "rareChars": {
