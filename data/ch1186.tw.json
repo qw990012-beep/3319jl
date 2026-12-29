@@ -1,0 +1,841 @@
+{
+ "order": 100,
+ "id": 1186,
+ "title": "先天後天品第一○○",
+ "audio": "ch1186.tw.mp3",
+ "duration": 879.84,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "先天後天品第一○○",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "晚春穀雨，守時迎夏，務實智慧結晶傳世，農諺云：清明斷雪，穀雨斷霜。",
+     "speech": null,
+     "start": 3.36,
+     "end": 14.86
+    },
+    {
+     "text": "又云：清明見芽，穀雨見茶。",
+     "speech": null,
+     "start": 15.16,
+     "end": 19.12
+    },
+    {
+     "text": "縮影台灣，穩定農穫年均二作。",
+     "speech": null,
+     "start": 19.42,
+     "end": 24.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時乙巳一期稻作近抽穗揚花期，澎湖海域風平浪靜，旅遊季，花火節暖身。",
+     "speech": null,
+     "start": 24.86,
+     "end": 36.74
+    },
+    {
+     "text": "院務週遊巡禮，首站澎湖，宿安興，饍聖美，遊七美訪期美，古蹟名勝，海天景觀，美不勝收。",
+     "speech": null,
+     "start": 37.04,
+     "end": 50.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "海島之一抹翡綠，正法植生，友波淵識載道，發心之貴，勗以抱守成功五大不退轉，堪為汪洋中砥柱。",
+     "speech": null,
+     "start": 51.3,
+     "end": 66.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "友波擅五十度茶道，可飲水或沸備以待，烹茗當下宜溫不宜沸，茶揉碎細，低溫萃取，鎖住茶多酚，恭請大人品茗。",
+     "speech": null,
+     "start": 67.24,
+     "end": 82.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖　曰：也殊之見聞，又別於冷泡。",
+     "speech": null,
+     "start": 83.24,
+     "end": 87.86
+    },
+    {
+     "text": "茶香溢室，何也？",
+     "speech": null,
+     "start": 88.16,
+     "end": 90.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "波 　曰：茶葉乃茶農精心之作，天地人和合之力，集諸而成茗，念此恩感，享啜茶酚莫費其醇。",
+     "speech": null,
+     "start": 91.24,
+     "end": 104.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖　曰：茶葉細碎不得浸乎！",
+     "speech": null,
+     "start": 104.78,
+     "end": 108.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "波　曰：訣竅溫和緩，出水旋繞以沖之，滲流飄香，茶色潤美。",
+     "speech": null,
+     "start": 109.24,
+     "end": 119.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "福爾摩薩曰：茶壺有故事耶！",
+     "speech": null,
+     "start": 119.94,
+     "end": 123.68
+    },
+    {
+     "text": "友波堂主但說之，恭祈祖慈，可允否！",
+     "speech": null,
+     "start": 123.98,
+     "end": 129.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖　曰：諾。",
+     "speech": null,
+     "start": 130.24,
+     "end": 131.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "波　曰：冬寒時節烹茶，壺溫適暖，高齡母搵手取暖，母子溫馨頤享天倫。",
+     "speech": null,
+     "start": 132.34,
+     "end": 143.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "弟子自許隨遇而安，今喜得面聖，得賜墨寶期美善妙，有感深刻，實在誠惶誠恐，也更生法喜，明確修辦來路。",
+     "speech": null,
+     "start": 143.84,
+     "end": 161.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖　曰：可見孝道。",
+     "speech": null,
+     "start": 161.92,
+     "end": 164.56
+    },
+    {
+     "text": "願此隨遇而安之志，相應如是我聞處。",
+     "speech": null,
+     "start": 164.86,
+     "end": 170.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今一壺茶已七沖，茶味仍豐，回甘生津，烹茗也專家，啜茗也專家乎！",
+     "speech": null,
+     "start": 171.34,
+     "end": 180.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "寶文曰：又一茶博士。",
+     "speech": null,
+     "start": 181.36,
+     "end": 184.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "常德曰：宅中茶器齊備，尚缺工夫而已。",
+     "speech": null,
+     "start": 185.08,
+     "end": 190.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖　曰：言及工夫，後天本領耳。",
+     "speech": null,
+     "start": 191.32,
+     "end": 195.82
+    },
+    {
+     "text": "專家者，成事之前不眠不休，不廢甚大心志，實且恆之非易事，興頭起半途而棄者多，成功達陣者較寡。",
+     "speech": null,
+     "start": 196.12,
+     "end": 212.28
+    },
+    {
+     "text": "修道如是，知禮知法，伶口俐舌者眾，唯去我執習慣不易，後天負拖先天，惜哉！",
+     "speech": null,
+     "start": 212.58,
+     "end": 224.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪 　曰：口齒生津香，若醒後天叩應先天開闔。",
+     "speech": null,
+     "start": 225.44,
+     "end": 232.84
+    },
+    {
+     "text": "凡夫嘴乾喉闊，大口過速叩應不及。",
+     "speech": null,
+     "start": 233.14,
+     "end": 238.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "波 　曰：濃淡適中，津湧源源，末尾一白水餟口，回甘無窮。",
+     "speech": null,
+     "start": 238.88,
+     "end": 247.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "新照曰：誠意呷水甜。",
+     "speech": null,
+     "start": 248.16,
+     "end": 251.02
+    },
+    {
+     "text": "五星級，有省錢。",
+     "speech": null,
+     "start": 251.32,
+     "end": 253.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪　曰：心識何必用功夫，真有省錢乎！",
+     "speech": null,
+     "start": 254.44,
+     "end": 259.96
+    },
+    {
+     "text": "真理修辦，真誠感應，有求必應，真是有省錢。",
+     "speech": null,
+     "start": 260.26,
+     "end": 266.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖　曰：在在用心，友波茶，意外之獲！",
+     "speech": null,
+     "start": 267.58,
+     "end": 272.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "巡禮繼續，金毅妙理佛恩，堂主堂史，聖凡道程經歷見聞，有求知，有相應，禮理融匯，師徒相談甚歡。",
+     "speech": null,
+     "start": 273.18,
+     "end": 290.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "先天後天慧子見證，如之何？",
+     "speech": null,
+     "start": 290.76,
+     "end": 295.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "慧子曰：仙佛顯慈悲，領悟由衷，願引有緣渡之與。",
+     "speech": null,
+     "start": 296.06,
+     "end": 304.06
+    },
+    {
+     "text": "日前寐寤彷聞天語：慧子謁祖，滔滔不絕。",
+     "speech": null,
+     "start": 304.36,
+     "end": 309.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖 　曰：可也。",
+     "speech": null,
+     "start": 310.52,
+     "end": 312.32
+    },
+    {
+     "text": "既來之則安之。",
+     "speech": null,
+     "start": 312.62,
+     "end": 314.66
+    },
+    {
+     "text": "盡說無妨！",
+     "speech": null,
+     "start": 314.96,
+     "end": 316.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "慧子曰：弟子甚是幸運，始自二盤，經常感知仙佛指示，當合天心，從而不敢造次，聽命照辦，發願建設先後天道場，業已十數年矣。",
+     "speech": null,
+     "start": 317.4,
+     "end": 338.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖　曰：汝謂先後天定義何也？",
+     "speech": null,
+     "start": 338.88,
+     "end": 342.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "慧子曰：先天無極老母也，後天玉皇大帝也。",
+     "speech": null,
+     "start": 343.66,
+     "end": 350.46
+    },
+    {
+     "text": "先天後天本無分別一家親，肉體為後天，靈性為先天，借假修真，常思九蓮聖經，有云修道則易，除去污染便是。",
+     "speech": null,
+     "start": 350.76,
+     "end": 368.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖　曰：佛性平等，本來各具足，落於後天，上中下等分別境出。",
+     "speech": null,
+     "start": 368.86,
+     "end": 378.3
+    },
+    {
+     "text": "播種出芽，熟有先後，救生之事，和光同塵，無有衝突。",
+     "speech": null,
+     "start": 378.6,
+     "end": 387.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "慧子曰：慧子亦喜修禪，自覺內禪甚要，禪修唸無字天書。",
+     "speech": null,
+     "start": 387.7,
+     "end": 397.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖　曰：悟時點點，務實點點，內觀精進，德行以繼，相吻天地不二。",
+     "speech": null,
+     "start": 397.98,
+     "end": 408.2
+    },
+    {
+     "text": "囑汝請經當代，可知何？",
+     "speech": null,
+     "start": 408.5,
+     "end": 412.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "慧子曰：九蓮聖經。",
+     "speech": null,
+     "start": 412.7,
+     "end": 415.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "正德曰：白陽心經，救生解藥。",
+     "speech": null,
+     "start": 416.5,
+     "end": 421.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖　曰：天賦與人，白走世間不可能也。",
+     "speech": null,
+     "start": 421.72,
+     "end": 427.34
+    },
+    {
+     "text": "薛金興、覺禕獻地，如是即知即行，建設總動員，福爾摩薩拋磚引玉，有力出力，三施並進，專業不落人後，現場正德、神在如斯。",
+     "speech": null,
+     "start": 427.64,
+     "end": 447.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "真理之大，並融十方之細微妙，或言不盡及，人在其中之藐，如觀螻蟻之嘆，反身求全，原來你我他各具佛本。",
+     "speech": null,
+     "start": 448.12,
+     "end": 464.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "先天後天如何作言？",
+     "speech": null,
+     "start": 465.3,
+     "end": 468.52
+    },
+    {
+     "text": "寶文、常德、新照、王明祥、覺禕、薛金興，各抒見解！",
+     "speech": null,
+     "start": 468.82,
+     "end": 477.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文　曰：弟子淺見，開荒澎湖叢林，緣始慎賓道師，又長老福爾摩薩率聖職接龍，乞伏神一切人一切共辦。",
+     "speech": null,
+     "start": 477.88,
+     "end": 493.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大道普傳，先天源也，有賴後天善信發心悟，程度雖異，傳辦聖職率性師模，營造生機，隨師轉輪，可融化之。",
+     "speech": null,
+     "start": 494.38,
+     "end": 512.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德　曰：大虛空何有先天後天，因有法界故有名相，正法傳辦，相末法各執據立，紛紛雜雜，紅塵慍懟，當懷大包容度，引之度之救之。",
+     "speech": null,
+     "start": 513.42,
+     "end": 533.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "照　曰：先天以正法顯世，後天以仙佛神真打幫助道。",
+     "speech": null,
+     "start": 534.66,
+     "end": 543.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祥　曰：後天者信仰，先天者道以貫之，白陽至今正法九蓮也。",
+     "speech": null,
+     "start": 543.9,
+     "end": 553.38
+    },
+    {
+     "text": "道乃先天，餘者作為，皆不足取論。",
+     "speech": null,
+     "start": 553.68,
+     "end": 558.8
+    },
+    {
+     "text": "道統有序，俗云攑香綴拜，千萬不可兒戲。",
+     "speech": null,
+     "start": 559.1,
+     "end": 565.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "禕 　曰：廣結善緣，引迷入悟，能自悟不能自證，善言輸誠，先天後天，修辦無師不能。",
+     "speech": null,
+     "start": 566.2,
+     "end": 579.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "興　曰：結緣可已，謂後天，導引入先天，本道也。",
+     "speech": null,
+     "start": 579.88,
+     "end": 587.24
+    },
+    {
+     "text": "借以後天濟世，度化還復本來，成就先天，未知是否，感乞祖慈！",
+     "speech": null,
+     "start": 587.54,
+     "end": 597.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖　曰：各言見解，雖無關對錯，然謹記言出無礙，於事於人無傷。",
+     "speech": null,
+     "start": 598.34,
+     "end": 608.6
+    },
+    {
+     "text": "若各執據為是，以先混後，或住念舛訛，搖擺先後，相距達觀尚猶遠，況乎達道復本究竟。",
+     "speech": null,
+     "start": 608.9,
+     "end": 622.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "先天後天，理則一也，宇宙之初，天生地成，啟之開闔自然，無違體用，動不二過，靜不自負，動以潤生，靜以守中，動無有失偏，靜無有妖孽。",
+     "speech": null,
+     "start": 622.72,
+     "end": 645.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "身內眾生不起不降，動靜正道，何患身外眾生伺隙觀釁。",
+     "speech": null,
+     "start": 646.0,
+     "end": 654.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今賜薛金興法號元興、王明祥法號元祥、李惠美法號元惠。",
+     "speech": null,
+     "start": 655.62,
+     "end": 665.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾　曰：同賀共喜！",
+     "speech": null,
+     "start": 666.66,
+     "end": 669.22
+    },
+    {
+     "text": "隨願宏展！",
+     "speech": null,
+     "start": 669.52,
+     "end": 671.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖 　曰：如是！",
+     "speech": null,
+     "start": 672.24,
+     "end": 673.96
+    },
+    {
+     "text": "開荒運拓，蠻力耐不可得，和氣生才，私心債解脫。",
+     "speech": null,
+     "start": 674.26,
+     "end": 682.08
+    },
+    {
+     "text": "願眾整正心緒，以序以續。",
+     "speech": null,
+     "start": 682.38,
+     "end": 686.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不獨善不排他，無揣奪無瀆犯，理禮載道，先後兩全各安，德行跡不草率，菩薩道摩訶果，美哉，可道範爾。",
+     "speech": null,
+     "start": 687.42,
+     "end": 703.5
+    },
+    {
+     "text": "述讚：",
+     "speech": null,
+     "start": 703.8,
+     "end": 704.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "香齋不等空摩訶薩，肩上是膽，掌上工夫一把把，眼中有平等，心中有乾坤，足下盡是救生路。",
+     "speech": null,
+     "start": 705.62,
+     "end": 720.44
+    },
+    {
+     "text": "心細入微，急捷不粗糙，護道敬師優先，傳辦攜後，為法忘軀，在所不辭。",
+     "speech": null,
+     "start": 720.74,
+     "end": 732.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "守玄摩訶薩，性情溫和，不事張揚，經歷二三正法盤，一馬當先開荒拓蕪，智慧歷劫六至關，彷若重生，握機民主正宗，誓願隨師轉輪。",
+     "speech": null,
+     "start": 733.18,
+     "end": 754.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "香嚴摩訶薩，效聖為道不婚，勞怨不經心，安然自在，心無波瀾，不與人爭短長，常自歉稱無才，原來德芳早已蘊養，殊榮聖域侍祖師側，見證聖人德儀，誓願不退轉。",
+     "speech": null,
+     "start": 755.48,
+     "end": 781.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鐘鳴摩訶薩，虔老普世心，不辭老，慈祥潤有緣，三施勤，尊師重道，三代齊家，堅定開道家鄉金門，乘航金夏小三通，遊覓佛緣傳辦耄勤。",
+     "speech": null,
+     "start": 781.8,
+     "end": 804.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "精進摩訶薩，入道始知性命貴，得遇天命更是尊，從而伏善修剔端身事道，重聖明命大身順行，堅心志道十字始終。",
+     "speech": null,
+     "start": 805.24,
+     "end": 824.02
+    },
+    {
+     "text": "更先機華山之地利，守堂成就。",
+     "speech": null,
+     "start": 824.32,
+     "end": 829.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "九達萬有菩薩，滿身盡書香，冰清氣骨盡道範，開荒蕪播道種，隻身無懼，明天理審人情，篤握正法金線，以智慧歷接線考，六至考，未濟考，攜後護後安然過關，聖域直達無有障礙。",
+     "speech": null,
+     "start": 830.22,
+     "end": 858.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "實盡開荒路，傳道授業解惑，代天地化人，誠承師志，不為自己求安樂，但願眾生脫苦淵。",
+     "speech": null,
+     "start": 858.96,
+     "end": 872.92
+    },
+    {
+     "text": "先天後天，如如十方事，如是果無漏。",
+     "speech": null,
+     "start": 873.22,
+     "end": 879.14
+    }
+   ]
+  }
+ ]
+}
