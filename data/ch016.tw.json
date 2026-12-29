@@ -1,0 +1,902 @@
+{
+ "order": 12,
+ "id": 16,
+ "title": "大衍品第十二",
+ "audio": "ch016.tw.mp3",
+ "duration": 756.66,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大衍品第十二",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復次道師陳樹仁，晉祖於北欖府，事畢，伏請開示周易上傳九章。",
+     "speech": null,
+     "start": 2.88,
+     "end": 13.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：易之奧也，變化無窮也，知之神也，雖稱萬經之母者，未之悟也。",
+     "speech": null,
+     "start": 14.02,
+     "end": 24.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修子立文字紙經翻轉，轉之又轉，萬劫不明，窮劫不見佛，非真經耳！",
+     "speech": null,
+     "start": 24.84,
+     "end": 35.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "萬經之母眾指之謂易，吾曰不然，不如自具心經，自性良心經不外萬經之母耳！",
+     "speech": null,
+     "start": 36.24,
+     "end": 48.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道藏儒典，佛經三藏十二部，一切由心出，是故紙經非經，自性心經無名，紙經更非經，是以強言耳！",
+     "speech": null,
+     "start": 49.5,
+     "end": 65.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛本非學，法亦非法，促其性暢其心而已，故名謂法，明自本性流之本心，性心一貫名謂佛，仁知之否？",
+     "speech": null,
+     "start": 66.28,
+     "end": 82.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：師尊慈悲，師母慈悲，願樂教誨。",
+     "speech": null,
+     "start": 83.68,
+     "end": 89.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：憶十餘年前，萬壽山下淨土法門一僧，造詣甚得諸眾，著作頗多，被邀入內，沙彌奉茗，談及佛法甚深法門欲度於吾同入淨土。",
+     "speech": null,
+     "start": 90.4,
+     "end": 110.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "吾曰：吾倆談道，和尚奉水，飲雖止渴，水何無味？",
+     "speech": null,
+     "start": 111.1,
+     "end": 118.82
+    },
+    {
+     "text": "僧未悟，思之良久曰：其是不加茶茗故，沙彌不知加之，恕之恕之。",
+     "speech": null,
+     "start": 119.12,
+     "end": 128.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁！",
+     "speech": null,
+     "start": 128.86,
+     "end": 129.7
+    },
+    {
+     "text": "其意云何？",
+     "speech": null,
+     "start": 130.0,
+     "end": 131.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：弟子不敏，師尊慈悲。",
+     "speech": null,
+     "start": 132.36,
+     "end": 136.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：六祖承命，匿於獵人隊中一十五載，後遇二僧論及風吹旛動，六祖破之非風動，非旛動，仁者心動，二僧開悟。",
+     "speech": null,
+     "start": 137.06,
+     "end": 154.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "水之無味何怪沙彌未加茶茗，心若不動何以知其無味，是故心動無味耳！",
+     "speech": null,
+     "start": 155.26,
+     "end": 165.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是時，師母奉來杯水恭祖止渴曰：請師尊用水！",
+     "speech": null,
+     "start": 165.84,
+     "end": 173.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖飲之復問曰：吾若問道，此水無味，汝當作何解？",
+     "speech": null,
+     "start": 174.08,
+     "end": 181.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：祖知無味，則已矣！",
+     "speech": null,
+     "start": 181.92,
+     "end": 185.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：何以故？",
+     "speech": null,
+     "start": 185.9,
+     "end": 187.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：大道本無言，吾若作答非道也，飲水知無味是味也。",
+     "speech": null,
+     "start": 188.56,
+     "end": 196.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大道作是言非常道，飲水無味若道不言，無味出自祖口，則祖自答，還可言者非祖師心法相印。",
+     "speech": null,
+     "start": 197.36,
+     "end": 211.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "虛空豈有相否？",
+     "speech": null,
+     "start": 211.94,
+     "end": 214.32
+    },
+    {
+     "text": "虛空無相萬象具在，若了虛空故，若了水之無味耳！",
+     "speech": null,
+     "start": 214.62,
+     "end": 222.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛在靈山會上，拈花示眾，迦葉微笑，師徒心心相印也；祖之談水，吾奉水，言行合心，還有何作答乎！",
+     "speech": null,
+     "start": 222.78,
+     "end": 239.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：晤！",
+     "speech": null,
+     "start": 240.4,
+     "end": 241.48
+    },
+    {
+     "text": "善哉！",
+     "speech": null,
+     "start": 241.78,
+     "end": 242.92
+    },
+    {
+     "text": "微笑。",
+     "speech": null,
+     "start": 243.22,
+     "end": 244.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：晤！",
+     "speech": null,
+     "start": 245.02,
+     "end": 246.06
+    },
+    {
+     "text": "點頭微笑。",
+     "speech": null,
+     "start": 246.36,
+     "end": 248.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：是！",
+     "speech": null,
+     "start": 248.74,
+     "end": 250.1
+    },
+    {
+     "text": "是！",
+     "speech": null,
+     "start": 250.4,
+     "end": 251.1
+    },
+    {
+     "text": "微笑。",
+     "speech": null,
+     "start": 251.4,
+     "end": 252.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：大道雖契悟，心身須合一，若了無為故，無為無不為，易經理雖奧，不如現心經，心經各具有， 流行合自然，是佛是經，無佛無經，全是佛全是經，全非佛全非經。",
+     "speech": null,
+     "start": 253.2,
+     "end": 278.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：時已不早，仁兒恭請易經上傳九章，請祖作解。",
+     "speech": null,
+     "start": 279.2,
+     "end": 287.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：真經非關文字言名，若以文字覓經，成道盡出博學。",
+     "speech": null,
+     "start": 287.98,
+     "end": 296.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "古聖經書已合易，知書達理，經也；看經轉經，不執經用經，則已矣！",
+     "speech": null,
+     "start": 297.46,
+     "end": 307.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "易上傳九章，天地大衍之數也，求卦之法，可學不可執耳！",
+     "speech": null,
+     "start": 307.96,
+     "end": 317.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天一地二，天三地四，天五地六，天七地八，天九地十。",
+     "speech": null,
+     "start": 317.92,
+     "end": 326.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天數五，地數五，五位相得而各有合，天數二十有五，地數三十，凡天地之數五十有五，此所以成變化而行鬼神也。",
+     "speech": null,
+     "start": 327.46,
+     "end": 346.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天奇一三五七九，地偶二四六八十，此陰陽所以為五也。",
+     "speech": null,
+     "start": 347.24,
+     "end": 355.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "奇五相合二十有五，偶五相合三十，天地奇偶陰陽之數五十有五。",
+     "speech": null,
+     "start": 356.06,
+     "end": 366.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如是天地陰陽兩五，十位之數，推而演之，其變化無窮，若鬼神之德也。",
+     "speech": null,
+     "start": 367.32,
+     "end": 378.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大衍之數五十，其用四十有九，分而為二，以象兩。",
+     "speech": null,
+     "start": 378.82,
+     "end": 386.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大演理數五十蓍竹，留一象徵無極一理，用其四十九而分二，以象天地兩儀也。",
+     "speech": null,
+     "start": 387.04,
+     "end": 398.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "奇偶五十五而用五十者，以象天地五行，故減其五不用，是謂天地萬成五行居中。",
+     "speech": null,
+     "start": 398.98,
+     "end": 411.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "掛一以象三。",
+     "speech": null,
+     "start": 412.24,
+     "end": 414.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "蓍竹四十九分而成天地二策，取之地策一支掛之無名謂人，此象三才立矣！",
+     "speech": null,
+     "start": 414.96,
+     "end": 425.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "揲之以四，以象四時，歸奇以扐。",
+     "speech": null,
+     "start": 426.66,
+     "end": 430.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地二策以四而四分之，餘數扐以手指間，此象天地四時運行也。",
+     "speech": null,
+     "start": 431.5,
+     "end": 441.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "以象閏。",
+     "speech": null,
+     "start": 442.28,
+     "end": 443.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "右手取之天策，四而四數之，餘數掛之中指，此象三年有閏也。",
+     "speech": null,
+     "start": 444.38,
+     "end": 454.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五歲再閏。",
+     "speech": null,
+     "start": 454.88,
+     "end": 456.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "左手取之地策，四而四數之，餘數掛之食指，此象五年兩閏也。",
+     "speech": null,
+     "start": 457.24,
+     "end": 467.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "故再而後掛。",
+     "speech": null,
+     "start": 467.96,
+     "end": 469.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如是掛於左手蓍竹取出，非五則九，則成一變，天地策數，非四十則四十有四。",
+     "speech": null,
+     "start": 470.62,
+     "end": 482.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復以天地策合之，一理不動，再而順序如前行之，則成二變，非四則八。",
+     "speech": null,
+     "start": 482.98,
+     "end": 493.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復以天地策合之，如前行之，則成三變，非四則八。",
+     "speech": null,
+     "start": 494.2,
+     "end": 502.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如是天地合之，三十六者老陽，三十二者小陰，二十八者小陽，二十四者老陰，三變一爻，十八變六爻，而成一卦也。",
+     "speech": null,
+     "start": 502.7,
+     "end": 519.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "乾之策，二百一十有六。",
+     "speech": null,
+     "start": 519.86,
+     "end": 522.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "乾為九以乘四，三十六也，乘四以象四時。",
+     "speech": null,
+     "start": 523.64,
+     "end": 530.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三十六以乘六，二百一十六也，乘六以象每卦六爻。",
+     "speech": null,
+     "start": 530.82,
+     "end": 538.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坤之策，百四十有四。",
+     "speech": null,
+     "start": 539.4,
+     "end": 542.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坤為六以乘四，二十四也，乘四以象四時。",
+     "speech": null,
+     "start": 543.28,
+     "end": 549.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二十四以乘六，百四十有四也，乘六以象每卦六爻。",
+     "speech": null,
+     "start": 550.54,
+     "end": 558.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "凡三百有六十，當期之日。",
+     "speech": null,
+     "start": 558.92,
+     "end": 563.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三百六十乾坤二策相加，一年之數耳！",
+     "speech": null,
+     "start": 563.7,
+     "end": 569.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二篇之策，萬有一千五百二十，萬物之數也。",
+     "speech": null,
+     "start": 570.2,
+     "end": 576.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "周易上下六十四卦，三百八十四爻，陰陽各有一百九十二數。",
+     "speech": null,
+     "start": 577.4,
+     "end": 586.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "陽九乘四，得之三十六，陰六乘四，得之二十四，各乘一百九十二，陰陽相加，萬有一千五百二十也，此當萬物之數也。",
+     "speech": null,
+     "start": 586.74,
+     "end": 604.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是故四營而成易，十有八變而成卦，八卦而小成。",
+     "speech": null,
+     "start": 605.3,
+     "end": 613.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是以四而數之營求，可成易數之變化，三變一爻，十有八變成一卦，聖人畫八卦乃初成而已耳！",
+     "speech": null,
+     "start": 614.1,
+     "end": 628.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "引而伸之，觸數而長之，天下之事畢矣！",
+     "speech": null,
+     "start": 629.12,
+     "end": 634.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "八卦小成，推之伸之，繼而長之而成六十有四，再而三百八十有四，成以易之一書，天下事理盡在其中矣！",
+     "speech": null,
+     "start": 635.6,
+     "end": 651.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "顯道神德行。",
+     "speech": null,
+     "start": 652.22,
+     "end": 654.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "演易之道玄妙如神，非言之道證之顯之天下，如神玄德，充沛人間之行為耳！",
+     "speech": null,
+     "start": 655.14,
+     "end": 667.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是故可以酬神，可以祐神矣！",
+     "speech": null,
+     "start": 667.92,
+     "end": 671.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "易之變化，可使人間往來覺悟，人生真諦，雖處人間，可以若神明之莫測也。",
+     "speech": null,
+     "start": 672.38,
+     "end": 683.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "子曰：知變化之道者，其知神之所為乎！",
+     "speech": null,
+     "start": 684.56,
+     "end": 690.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明乎易之變化者，則明宇寰之有相無相神妙莫測造化耳！",
+     "speech": null,
+     "start": 690.7,
+     "end": 699.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "樹仁！",
+     "speech": null,
+     "start": 700.56,
+     "end": 701.74
+    },
+    {
+     "text": "人心奇以學易，演易卜以求神妙，不知易在心中，向外覓求，於經打轉，誤事眾矣！",
+     "speech": null,
+     "start": 702.04,
+     "end": 714.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "欲知修道本無功夫，放下便是，心識淨盡，天理流行，用功去識，愈去愈縛，去其私我，執其真我，雖去是執。",
+     "speech": null,
+     "start": 715.52,
+     "end": 732.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "十方如來，十方如去，做如如十方事，一旦豁然，人心通天理，功夫做何！",
+     "speech": null,
+     "start": 732.88,
+     "end": 743.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：成佛之道不在功夫，能放其心，能復本然，伏跪謝恩，作禮而回。",
+     "speech": null,
+     "start": 744.46,
+     "end": 755.96
+    }
+   ]
+  }
+ ]
+}
