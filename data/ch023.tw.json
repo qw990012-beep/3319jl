@@ -1,0 +1,943 @@
+{
+ "order": 19,
+ "id": 23,
+ "title": "返照品第十九",
+ "audio": "ch023.tw.mp3",
+ "duration": 579.42,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "返照品第十九",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時甲子秋典，星洲道師樹仁率孫聖德至泰京，陳曉勤、康瑞英等，同到華南峯晉謁三祖，樹仁為上首，伏受法旨，聆受教誨。",
+     "speech": null,
+     "start": 3.3,
+     "end": 23.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：今奉祖諭於揚發，未審今之在堂者誰？",
+     "speech": null,
+     "start": 24.62,
+     "end": 31.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：弟子孫聖德。",
+     "speech": null,
+     "start": 32.34,
+     "end": 35.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：徒兒陳曉勤。",
+     "speech": null,
+     "start": 36.0,
+     "end": 38.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：今之應諾者誰。",
+     "speech": null,
+     "start": 39.48,
+     "end": 42.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：吾人之性也。",
+     "speech": null,
+     "start": 43.66,
+     "end": 46.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：母之問者與應諾者也。",
+     "speech": null,
+     "start": 47.32,
+     "end": 51.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：問者是誰。",
+     "speech": null,
+     "start": 52.4,
+     "end": 55.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：應諾者何以獨自到來？",
+     "speech": null,
+     "start": 55.7,
+     "end": 59.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：而人有性故。",
+     "speech": null,
+     "start": 60.36,
+     "end": 63.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：其是孤獨長者，獨立而不改，週行而不殆，孤獨者可以為天下母，故獨自到來。",
+     "speech": null,
+     "start": 63.92,
+     "end": 75.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：善哉！",
+     "speech": null,
+     "start": 76.58,
+     "end": 78.28
+    },
+    {
+     "text": "祖在爾面前，見乎？",
+     "speech": null,
+     "start": 78.58,
+     "end": 81.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：見。",
+     "speech": null,
+     "start": 81.94,
+     "end": 83.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：何以有見？",
+     "speech": null,
+     "start": 83.98,
+     "end": 85.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：萬里無雲萬里天。",
+     "speech": null,
+     "start": 86.56,
+     "end": 89.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：萬里無雲則可見萬里天，何以盲者不見萬里天？",
+     "speech": null,
+     "start": 90.58,
+     "end": 97.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：惟有性故可以見。",
+     "speech": null,
+     "start": 98.26,
+     "end": 101.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：惟有道故可以見。",
+     "speech": null,
+     "start": 101.88,
+     "end": 105.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：盲人有性否？",
+     "speech": null,
+     "start": 105.86,
+     "end": 108.88
+    },
+    {
+     "text": "盲人有道否？",
+     "speech": null,
+     "start": 109.18,
+     "end": 111.18
+    },
+    {
+     "text": "性道有貴賤否？",
+     "speech": null,
+     "start": 111.48,
+     "end": 114.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾異口同聲曰：有性，有道，道無貴賤也。",
+     "speech": null,
+     "start": 114.72,
+     "end": 121.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：盲人有性有道，且無貴賤，何以不見？",
+     "speech": null,
+     "start": 122.1,
+     "end": 128.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：盲人業障大，故不見。",
+     "speech": null,
+     "start": 129.02,
+     "end": 133.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：甚有業障更甚於盲人者，其何以有見？",
+     "speech": null,
+     "start": 133.96,
+     "end": 139.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "英曰：盲人有耳，聽其聲亦知祖在堂。",
+     "speech": null,
+     "start": 140.64,
+     "end": 146.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：祖若無聲，盲人知否？",
+     "speech": null,
+     "start": 146.96,
+     "end": 151.1
+    },
+    {
+     "text": "設若不知何以知之？",
+     "speech": null,
+     "start": 151.4,
+     "end": 153.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：人之有眼也，故能見祖之在堂，甚見於大家，甚見於內外也。",
+     "speech": null,
+     "start": 154.6,
+     "end": 164.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：善哉！",
+     "speech": null,
+     "start": 165.06,
+     "end": 166.76
+    },
+    {
+     "text": "人之有眼故能見。",
+     "speech": null,
+     "start": 167.06,
+     "end": 169.72
+    },
+    {
+     "text": "母今問爾，何以有眼即見，死人同有眼，何以不見？",
+     "speech": null,
+     "start": 170.02,
+     "end": 176.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：死人有眼無神，故不見，是謂無識。",
+     "speech": null,
+     "start": 177.02,
+     "end": 182.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：何以識之於眼則見？",
+     "speech": null,
+     "start": 183.44,
+     "end": 186.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：有靈性故有見。",
+     "speech": null,
+     "start": 187.24,
+     "end": 190.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：印宗法師論道，風吹旛動，一曰風動，一曰旛動，六祖破之非風動，非旛動，仁者心動，二法師開悟。",
+     "speech": null,
+     "start": 190.94,
+     "end": 207.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "方才所云有性則見，盲人亦有性，若有識則見，亦有不見者何以故？",
+     "speech": null,
+     "start": 208.28,
+     "end": 217.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：眼雖有識，而心動故有見，根塵相照，引入於心故見也。",
+     "speech": null,
+     "start": 218.38,
+     "end": 228.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：善哉！",
+     "speech": null,
+     "start": 228.92,
+     "end": 230.62
+    },
+    {
+     "text": "心動識引，見之萬物，何以故？",
+     "speech": null,
+     "start": 230.92,
+     "end": 235.24
+    },
+    {
+     "text": "聖德！",
+     "speech": null,
+     "start": 235.54,
+     "end": 236.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：有性故。",
+     "speech": null,
+     "start": 237.28,
+     "end": 239.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：大家有性否？",
+     "speech": null,
+     "start": 240.18,
+     "end": 242.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：有。",
+     "speech": null,
+     "start": 243.42,
+     "end": 245.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：既大家有性，各取自性給師看看如何？",
+     "speech": null,
+     "start": 245.72,
+     "end": 251.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：性無形不可見，真空虛妙不可道，故道可道非常道。",
+     "speech": null,
+     "start": 252.24,
+     "end": 261.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：性不可見，祖師以何傳道，何以使眾生見性？",
+     "speech": null,
+     "start": 261.78,
+     "end": 269.38
+    },
+    {
+     "text": "樹仁！",
+     "speech": null,
+     "start": 269.68,
+     "end": 270.86
+    },
+    {
+     "text": "何以故？",
+     "speech": null,
+     "start": 271.16,
+     "end": 272.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：雖名傳道，實非傳道，道本自有，個個具足，道若可傳，則非真道，豈非謗道，母之動靜乎！",
+     "speech": null,
+     "start": 273.18,
+     "end": 288.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：善哉！",
+     "speech": null,
+     "start": 288.72,
+     "end": 290.42
+    },
+    {
+     "text": "如是既到彼岸，何佛之可謗否？",
+     "speech": null,
+     "start": 290.72,
+     "end": 294.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：師尊師母慈悲開示。",
+     "speech": null,
+     "start": 295.68,
+     "end": 299.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：泰國榴槤聞名塵寰，嘗過否？",
+     "speech": null,
+     "start": 300.54,
+     "end": 306.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：有嘗，有未嘗。",
+     "speech": null,
+     "start": 306.74,
+     "end": 310.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：香蕉嘗過否？",
+     "speech": null,
+     "start": 310.76,
+     "end": 313.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：嘗過。",
+     "speech": null,
+     "start": 314.68,
+     "end": 316.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：其味如何？",
+     "speech": null,
+     "start": 317.4,
+     "end": 319.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：香甜可口。",
+     "speech": null,
+     "start": 320.34,
+     "end": 323.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：可否形之香甜滋味？",
+     "speech": null,
+     "start": 323.74,
+     "end": 327.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾良久不答，曰：雖知其味而不可道也。",
+     "speech": null,
+     "start": 328.0,
+     "end": 333.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：請師尊給大家啟示不可道之妙。",
+     "speech": null,
+     "start": 334.06,
+     "end": 339.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：知而不可道曰妙，謂妙不可見，如人飲水冷暖自知，大道之妙如是耳！",
+     "speech": null,
+     "start": 340.02,
+     "end": 351.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "能置心身於其中，則猶滋味之不可道。",
+     "speech": null,
+     "start": 351.78,
+     "end": 357.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今復問爾，耳目可見否？",
+     "speech": null,
+     "start": 357.94,
+     "end": 361.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：耳目不可見。",
+     "speech": null,
+     "start": 361.78,
+     "end": 364.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：耳目不可見，何法可見？",
+     "speech": null,
+     "start": 365.2,
+     "end": 369.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：雖不見，照鏡則見。",
+     "speech": null,
+     "start": 370.18,
+     "end": 373.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：爾之性可見否？",
+     "speech": null,
+     "start": 374.28,
+     "end": 377.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：性無形不可見。",
+     "speech": null,
+     "start": 378.04,
+     "end": 381.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：若不可見，何來明心見性？",
+     "speech": null,
+     "start": 381.98,
+     "end": 386.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：求祖慈悲開示。",
+     "speech": null,
+     "start": 387.46,
+     "end": 390.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：耳目不見，照鏡則見，自性不見，非以眼識之見，迴光返照，性心身一貫流行，名謂見。",
+     "speech": null,
+     "start": 391.3,
+     "end": 405.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "動靜之中顯現本來面目，內心無染，不隨世流，不住善惡，不去不來，非垢非淨，湛然自在，不生不滅，名謂見性，大家明否！",
+     "speech": null,
+     "start": 406.16,
+     "end": 424.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復云：天堂地獄可見否？",
+     "speech": null,
+     "start": 425.28,
+     "end": 428.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：徒兒不敏，今之所聞，誠如當頭一棒，今知性不可見，若能返照，心身置其道中，與虛空同融化，返照心身，是謂見也。",
+     "speech": null,
+     "start": 429.48,
+     "end": 448.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉！",
+     "speech": null,
+     "start": 449.22,
+     "end": 451.02
+    },
+    {
+     "text": "善哉！",
+     "speech": null,
+     "start": 451.32,
+     "end": 452.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "心地光明天堂路現，心地黑暗地獄門開，不光明不黑暗，無妄想無求真，來則應去不留，不造天堂路，是謂不思善，不開地獄門，是謂不思惡，隨往無礙，亦無聖凡境界，萬境自如如，無道可修，是謂正與麼時，名謂天堂。",
+     "speech": null,
+     "start": 453.16,
+     "end": 487.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雖名天堂亦非天堂，已無天堂，是名達天堂。",
+     "speech": null,
+     "start": 488.24,
+     "end": 495.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤！",
+     "speech": null,
+     "start": 495.86,
+     "end": 496.7
+    },
+    {
+     "text": "今有外道謗言是非，謗入吾道者必下地獄，聞之懊否？",
+     "speech": null,
+     "start": 497.0,
+     "end": 504.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勤曰：懊也。",
+     "speech": null,
+     "start": 505.52,
+     "end": 507.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天堂地獄隨人心而開闔，非關人言，天地之所以能長且久者，其有不變之真理也。",
+     "speech": null,
+     "start": 507.94,
+     "end": 521.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坑人下地獄者己必下地獄，捧人上天堂者己亦上天堂，吾道欲盡天下眾生，爾若菩薩則不可懊，當行饒益，救之與！",
+     "speech": null,
+     "start": 522.0,
+     "end": 539.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人之是非則成全之理，見見虛空，可思量否？",
+     "speech": null,
+     "start": 539.74,
+     "end": 546.32
+    },
+    {
+     "text": "無始以來塵垢不塞，日月星辰，萬物色象，盡在其中，故能為虛空。",
+     "speech": null,
+     "start": 546.62,
+     "end": 556.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "虛而無間，萬物入而自化，重濁入而自墜，虛空則虛空，爾若如是，必無逆耳之懊，大家知否？",
+     "speech": null,
+     "start": 557.34,
+     "end": 570.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：今得教誨，如沐春風，心清如此，作禮而退。",
+     "speech": null,
+     "start": 571.32,
+     "end": 578.72
+    }
+   ]
+  }
+ ]
+}
