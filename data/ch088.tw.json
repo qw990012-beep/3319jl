@@ -1,0 +1,334 @@
+{
+ "order": 84,
+ "id": 88,
+ "title": "構成品第八十四",
+ "audio": "ch088.tw.mp3",
+ "duration": 275.58,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "構成品第八十四",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "拂曉曙星閃爍，諸眾如是隨師聖安坪健身運動。",
+     "speech": null,
+     "start": 3.42,
+     "end": 11.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師示眾曰：心齋神室寡進入，昏闇陋道眾人行，三態具力，理氣象亦然，指顧玄赤樹木，根枝為平衡之用，物以構成，剛柔見焉！",
+     "speech": null,
+     "start": 12.04,
+     "end": 31.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "日通氣層，化育萬物，衛氣之功，地親陰氣，榮之化養，日與地交，物有陰陽，天地放能，故長養萬物也。",
+     "speech": null,
+     "start": 32.1,
+     "end": 48.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "陰陽交媾，萬物生成自化，故無以為力，氣與象不可與其齊。",
+     "speech": null,
+     "start": 49.0,
+     "end": 57.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白雲曰：師遨遊自然無心，聞於法，諸眾若沾時雨矣！",
+     "speech": null,
+     "start": 58.22,
+     "end": 66.5
+    },
+    {
+     "text": "日昨綉岑憂師恐傷聖體。",
+     "speech": null,
+     "start": 66.8,
+     "end": 70.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：茂林蓊鬱，秋令至矣！",
+     "speech": null,
+     "start": 71.2,
+     "end": 74.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：未解聖意云何？",
+     "speech": null,
+     "start": 75.62,
+     "end": 78.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：夕陽雖美，黃昏已近。",
+     "speech": null,
+     "start": 79.36,
+     "end": 83.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "易之交錯，振振遂生，舉物施使塵寰，商周暴仁，鏡考可以知前。",
+     "speech": null,
+     "start": 84.02,
+     "end": 94.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：靖心問道，觀蓮嗄之，有聲無聲也。",
+     "speech": null,
+     "start": 94.9,
+     "end": 101.26
+    },
+    {
+     "text": "靖心不解；又曰：觀蓮之祖師堂下冰雹也。",
+     "speech": null,
+     "start": 101.56,
+     "end": 107.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "洪駿傑若鶴孵卵，蘊育時日，鶴蛋化鳥，非尋常可比。",
+     "speech": null,
+     "start": 108.52,
+     "end": 117.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：願志高遠，若逸鶴任風，懷理運物，親上下法則而不滯，定情萬物。",
+     "speech": null,
+     "start": 117.8,
+     "end": 129.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師母昔問駿傑、慎德：終日辛勤，忘軀為事，倦餒身形否？",
+     "speech": null,
+     "start": 129.76,
+     "end": 138.94
+    },
+    {
+     "text": "二曰：弗也，無餒其志，形不倦勞。",
+     "speech": null,
+     "start": 139.24,
+     "end": 143.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：非弗倦勤，不懼也。",
+     "speech": null,
+     "start": 144.48,
+     "end": 148.02
+    },
+    {
+     "text": "志餒形累，有情無曉知還，故建德非無，遊方不執德耳。",
+     "speech": null,
+     "start": 148.32,
+     "end": 156.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：立德不執，一貫流行乎？",
+     "speech": null,
+     "start": 157.42,
+     "end": 161.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：流行則形隨心正，象隨氣化，心隨性正，氣隨理率，不失任遊，一貫流行。",
+     "speech": null,
+     "start": 162.64,
+     "end": 175.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：欲無欲其微於心，若菌細於身，害之為邪，利之為正，害則天厭之，天敵否？",
+     "speech": null,
+     "start": 176.56,
+     "end": 188.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：仁者無敵。",
+     "speech": null,
+     "start": 189.32,
+     "end": 191.72
+    },
+    {
+     "text": "至仁知性，遨遊自然知天，窮源可據，和隨之珍，奈我以何！",
+     "speech": null,
+     "start": 192.02,
+     "end": 201.58
+    },
+    {
+     "text": "生剋制化是名天敵。",
+     "speech": null,
+     "start": 201.88,
+     "end": 205.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "以欲爭勝，非敗小勝，幾十春秋而已；霸甚天下，不得天力，逍遙者貨財無善沽，吾無欲已，故無欲則剛。",
+     "speech": null,
+     "start": 205.74,
+     "end": 221.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：靖心問道不解，嗄之有聲無聲，如之何否？",
+     "speech": null,
+     "start": 221.8,
+     "end": 229.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：鼓響那個善信悟明西來意，鐘聲寄問是誰知曉法王家。",
+     "speech": null,
+     "start": 229.76,
+     "end": 238.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "淨蓮曰：素問，天不足西北，地不滿東南，云何否？",
+     "speech": null,
+     "start": 239.52,
+     "end": 247.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：古聖托意，上陽之所居，下陰之所居，故天不足西北，地不滿東南。",
+     "speech": null,
+     "start": 247.72,
+     "end": 258.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "下並行於上，上並行於下，失佈上下則陰陽不能全也。",
+     "speech": null,
+     "start": 259.34,
+     "end": 267.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：如是人為天子，一貫若天，作禮而退。",
+     "speech": null,
+     "start": 268.52,
+     "end": 274.88
+    }
+   ]
+  }
+ ]
+}
