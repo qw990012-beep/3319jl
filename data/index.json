@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26T20:35:47",
+ "version": "2026-12-29T14:56:46",
  "chapters": [
   {
    "order": 1,
@@ -9,7 +9,14 @@
    "manifest": "ch003.json",
    "duration": 369.373,
    "size": 2231024,
-   "rev": "894d7441dd0f"
+   "rev": "894d7441dd0f",
+   "tw": {
+    "manifest": "ch003.tw.json",
+    "audio": "ch003.tw.mp3",
+    "duration": 468.46,
+    "size": 2825395,
+    "rev": "d16d9a761eed"
+   }
   },
   {
    "order": 2,
