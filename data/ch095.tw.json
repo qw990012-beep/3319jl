@@ -1,0 +1,624 @@
+{
+ "order": 91,
+ "id": 95,
+ "title": "與天循齊品第九十一",
+ "audio": "ch095.tw.mp3",
+ "duration": 531.9,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "與天循齊品第九十一",
+     "speech": null,
+     "start": 0.0,
+     "end": 3.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "夫悠悠靈光本天真，逍遙下凡塵，無拘無束無一物，無須掃迷嗔，三身自在同造化，千百億化身，不動道場不造作，古始聖佛神。",
+     "speech": null,
+     "start": 3.98,
+     "end": 23.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如如來去應斯年，沒有是非圈，無礙無滯三曹貫，無約方寸田，隨師轉輪應紫白，遨遊十方天，既濟甘露水火煉，遍灑眾誠虔。",
+     "speech": null,
+     "start": 24.36,
+     "end": 44.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "我本瀟灑西來子，化育紫白期，無煩無惱無牽掛，解凍萬教夷，性心身遮暴風雨，大志揚天威，盛世大同我來造，萬八祖師隨。",
+     "speech": null,
+     "start": 44.72,
+     "end": 64.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時季秋朝聖團回普光山，隨師循外龍潭晨運，復經功德塔本處，凌梭雨縫中，無淋半滴水，邃古和出，常在世居。",
+     "speech": null,
+     "start": 65.18,
+     "end": 83.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：復返本處，未審云何？",
+     "speech": null,
+     "start": 84.5,
+     "end": 88.74
+    },
+    {
+     "text": "白雪！",
+     "speech": null,
+     "start": 89.04,
+     "end": 90.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪曰：自問者可知也。",
+     "speech": null,
+     "start": 90.78,
+     "end": 94.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "正德曰：白陽九蓮聖經如璞，不識者當其珷玞，瑰璠是棄，欲玷染磊，怠悞佛性，以為無佛性。",
+     "speech": null,
+     "start": 94.7,
+     "end": 106.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "覺者悟其瑛琤，以響佛光，啟憬無欲，無無欲，故無字經弗人看無佛言，無法可言說，無佛可言說。",
+     "speech": null,
+     "start": 107.34,
+     "end": 121.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昔聖教修子誑語九蓮，瞀言文不華，我看無境界。",
+     "speech": null,
+     "start": 121.74,
+     "end": 128.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：知我者無境界也。",
+     "speech": null,
+     "start": 129.28,
+     "end": 132.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "山再高不可抗天，德再大也應順命；教門傳天音，三人共五目，日後無長短腳話，愚悞眾生慧命，鄉愿也。",
+     "speech": null,
+     "start": 133.2,
+     "end": 149.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：一息意念萬劫存，因果果由生。",
+     "speech": null,
+     "start": 150.28,
+     "end": 155.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：怎修怎證因果還，禽物有佛性，無成道之因。",
+     "speech": null,
+     "start": 156.56,
+     "end": 164.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白雲曰：莫非無三心順用其生？",
+     "speech": null,
+     "start": 164.96,
+     "end": 169.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 170.56,
+     "end": 172.26
+    },
+    {
+     "text": "三心善用不必善用而成道，超絕往聖法音，惜寡人知行，寡行佛在在，佛乃弗人，弗人又弗佛，是佛也！",
+     "speech": null,
+     "start": 172.56,
+     "end": 188.16
+    },
+    {
+     "text": "今遇佛聖殺佛聖，殺、殺、殺，殺到無處可躲。",
+     "speech": null,
+     "start": 188.46,
+     "end": 194.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "如梅曰：曩羅東一儒者暢遊神州，忽有啞童猛扯衣襟，驚瞠竟為失散兒，遭人斷舌乞食異鄉。",
+     "speech": null,
+     "start": 195.14,
+     "end": 208.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師聞之涕泣曰：良心愍喪，道德隱亡，困礙天心。",
+     "speech": null,
+     "start": 209.24,
+     "end": 216.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "淚道不行乎！",
+     "speech": null,
+     "start": 217.52,
+     "end": 219.4
+    },
+    {
+     "text": "淚眾生賣佛乎！",
+     "speech": null,
+     "start": 219.7,
+     "end": 222.2
+    },
+    {
+     "text": "淚己欲乎！",
+     "speech": null,
+     "start": 222.5,
+     "end": 224.0
+    },
+    {
+     "text": "淚己屈辱乎！",
+     "speech": null,
+     "start": 224.3,
+     "end": 226.22
+    },
+    {
+     "text": "悟者，不益己而成己，迴施群生復初哉！",
+     "speech": null,
+     "start": 226.52,
+     "end": 232.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：天地氣數，互推制化，有象示明。",
+     "speech": null,
+     "start": 233.22,
+     "end": 239.46
+    },
+    {
+     "text": "戊寅秋分晨，聖域龍潭，群雁憬懌，逸逸迴翔，鳴音喨喈，北循勁翅。",
+     "speech": null,
+     "start": 239.76,
+     "end": 250.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：南雁北飛將近了，天象之！",
+     "speech": null,
+     "start": 251.1,
+     "end": 256.0
+    },
+    {
+     "text": "物象之！",
+     "speech": null,
+     "start": 256.3,
+     "end": 257.68
+    },
+    {
+     "text": "囑咐正德於講師證道法會示眾明曉，時至則行。",
+     "speech": null,
+     "start": 257.98,
+     "end": 265.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪曰：南雁即將飛返神州矣！",
+     "speech": null,
+     "start": 266.26,
+     "end": 270.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：開荒諸國叢林是為南雁北飛之基。",
+     "speech": null,
+     "start": 271.62,
+     "end": 277.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "旁門外道以欲指天路，欲愛人，欲導人，欲界渾，若狼披羊皮，偽善害道，漂變本心，不見天日，非其錯，緣生欲境，浸淪只抵天界耶！",
+     "speech": null,
+     "start": 277.8,
+     "end": 297.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "妙道普傳，人性為本，導欲還自然，自然無欲自然有欲揚人性，人性見天性。",
+     "speech": null,
+     "start": 298.64,
+     "end": 310.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：正道化眾不化眾，願人人有道，至人人無道可修，是道矣！",
+     "speech": null,
+     "start": 311.58,
+     "end": 321.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：昔父庭訓竊取他物，多寡以評愚智乎？",
+     "speech": null,
+     "start": 321.76,
+     "end": 328.34
+    },
+    {
+     "text": "孝女菩薩！",
+     "speech": null,
+     "start": 328.64,
+     "end": 330.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "女曰：無之！",
+     "speech": null,
+     "start": 330.86,
+     "end": 332.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉！",
+     "speech": null,
+     "start": 333.14,
+     "end": 334.94
+    },
+    {
+     "text": "財富有量，道德無無價；文正率教不謂孝，孝女自能純懿感動天，故為孝行孝不是孝。",
+     "speech": null,
+     "start": 335.24,
+     "end": 348.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "先聖為公，老子公，孔子公，遺範後人法，無價至寶，大利人寰享真理。",
+     "speech": null,
+     "start": 349.5,
+     "end": 360.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：天地不仁，至情生殺萬物，德乎？",
+     "speech": null,
+     "start": 361.52,
+     "end": 367.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：人合萬物：至親至密哉！",
+     "speech": null,
+     "start": 367.92,
+     "end": 372.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天地運息無漏彈指頃，至公至正，無言無聲，衡生蔬果，眾皆可食，至仁無曰，物務之功無功，天道如是，佛聖同然。",
+     "speech": null,
+     "start": 373.18,
+     "end": 392.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "逞慾荼毒生靈，傷物盡折天態，眾生失仁不仁，天地不仁是仁，好生之德，萬物無廢，如是圓融也。",
+     "speech": null,
+     "start": 393.1,
+     "end": 407.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：長天微笑可謂道否？",
+     "speech": null,
+     "start": 408.66,
+     "end": 412.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師：微笑不言。",
+     "speech": null,
+     "start": 413.0,
+     "end": 415.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：謂道演化否？",
+     "speech": null,
+     "start": 416.04,
+     "end": 418.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：可也！",
+     "speech": null,
+     "start": 419.66,
+     "end": 421.46
+    },
+    {
+     "text": "南方微笑，北方微笑如然也。",
+     "speech": null,
+     "start": 421.76,
+     "end": 426.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一言有細，謂之漸法，長天微笑，頓法亦無耳！",
+     "speech": null,
+     "start": 426.72,
+     "end": 433.38
+    },
+    {
+     "text": "大道本無頓漸，世人迷法失道面目，故有頓漸之名。",
+     "speech": null,
+     "start": 433.68,
+     "end": 441.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：實道無實，盡德無盡，十字經十方耀而無耀，故佛光外來非是。",
+     "speech": null,
+     "start": 441.8,
+     "end": 452.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：吾道直入人心，見性成道不成道，超時空文明通具，地球域村，超越先聖列國行。",
+     "speech": null,
+     "start": 453.0,
+     "end": 466.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "效聖人之德，行聖人之志，超越聖人之跡，有心超越非超越，無超越之心，無無超越，是名超越也。",
+     "speech": null,
+     "start": 467.62,
+     "end": 483.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不動道場，佛性無無，與天循齊不循齊，是循齊耳！",
+     "speech": null,
+     "start": 484.02,
+     "end": 491.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：",
+     "speech": null,
+     "start": 492.58,
+     "end": 493.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "日月精光無一不照　大德養物謙謐孕寶",
+     "speech": null,
+     "start": 494.28,
+     "end": 500.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "風雲雷電順勢作動　雨露霓霞天工演道",
+     "speech": null,
+     "start": 500.72,
+     "end": 507.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "通天理氣象，有無息息，聖人行行，不作自然妙露，祖德昭世，黃黃果實大豐收，萬八應時栽。",
+     "speech": null,
+     "start": 507.7,
+     "end": 522.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾有悟長天微笑，如是作禮古宮，各就崗位，以實聖職。",
+     "speech": null,
+     "start": 522.7,
+     "end": 531.2
+    }
+   ]
+  }
+ ]
+}
