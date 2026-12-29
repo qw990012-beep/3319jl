@@ -1,0 +1,875 @@
+{
+ "order": 42,
+ "id": 46,
+ "title": "佛規品第四十二",
+ "audio": "ch046.tw.mp3",
+ "duration": 716.96,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛規品第四十二",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天理法會，繼續三天，諸眾領略深義，天理無為洞然一貫三身，塵務經心弗擾，何必靈山修持佛道！",
+     "speech": null,
+     "start": 3.18,
+     "end": 18.62
+    },
+    {
+     "text": "十五佛規亦免。",
+     "speech": null,
+     "start": 18.92,
+     "end": 21.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：蘇正盛！",
+     "speech": null,
+     "start": 21.78,
+     "end": 24.06
+    },
+    {
+     "text": "法會三天悟乎？",
+     "speech": null,
+     "start": 24.36,
+     "end": 26.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盛曰：願乞祖師印證。",
+     "speech": null,
+     "start": 27.64,
+     "end": 31.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：執事有恪乎？",
+     "speech": null,
+     "start": 31.84,
+     "end": 34.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盛曰：恪。",
+     "speech": null,
+     "start": 35.02,
+     "end": 36.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：謹恪者何？",
+     "speech": null,
+     "start": 36.88,
+     "end": 39.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盛曰：謹恪天命。",
+     "speech": null,
+     "start": 39.82,
+     "end": 42.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：汝恪諶何人？",
+     "speech": null,
+     "start": 43.08,
+     "end": 45.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盛曰：己也。",
+     "speech": null,
+     "start": 45.88,
+     "end": 47.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：何謂？",
+     "speech": null,
+     "start": 48.32,
+     "end": 50.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盛曰：人為悅己者眾。",
+     "speech": null,
+     "start": 50.76,
+     "end": 54.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：何謂也？",
+     "speech": null,
+     "start": 54.7,
+     "end": 56.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盛曰：天上天下惟我獨尊。",
+     "speech": null,
+     "start": 57.42,
+     "end": 61.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：釋其懷者不亦可乎，云何恪己？",
+     "speech": null,
+     "start": 62.36,
+     "end": 67.3
+    },
+    {
+     "text": "正盛！",
+     "speech": null,
+     "start": 67.6,
+     "end": 68.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盛曰：諶之毋自欺也。",
+     "speech": null,
+     "start": 69.52,
+     "end": 72.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：休者已矣！",
+     "speech": null,
+     "start": 72.92,
+     "end": 75.1
+    },
+    {
+     "text": "未諶者弗齋其道不行也，故戒有未全，所立佛規，修子未全。",
+     "speech": null,
+     "start": 75.4,
+     "end": 84.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "尊敬仙佛：恪諶仙佛也。",
+     "speech": null,
+     "start": 85.04,
+     "end": 87.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仙佛涵養天地正氣，齊之陰陽，天地合德，名完人。",
+     "speech": null,
+     "start": 88.68,
+     "end": 97.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "養天地正氣，法古今完人，名尊敬仙佛，表則非斯也。",
+     "speech": null,
+     "start": 97.8,
+     "end": 106.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "尊前提後：踐前聖之跡，開後賢之能也。",
+     "speech": null,
+     "start": 107.28,
+     "end": 113.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "前後一貫登堂入室，覺悟心性，印證古神天真，名尊前提後，表則非斯也。",
+     "speech": null,
+     "start": 114.6,
+     "end": 126.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "齋莊中正：磊落心地，赫赫威儀也。",
+     "speech": null,
+     "start": 127.28,
+     "end": 132.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二者無虧，可以中正，至於無有加工作勞，遏動如然，名齋莊中正，表則非斯也。",
+     "speech": null,
+     "start": 133.34,
+     "end": 145.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "循規蹈矩：舉止方圓也。",
+     "speech": null,
+     "start": 146.24,
+     "end": 149.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三千循之無情，故日月星辰運行不息，毫釐不謬，故天長地久。",
+     "speech": null,
+     "start": 150.52,
+     "end": 160.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人之循以，形與神俱，若天地方圓，若天地長久，可以壽矣！",
+     "speech": null,
+     "start": 161.44,
+     "end": 170.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大也如是可以為聖，小也不違可以為君子，名聖人君子，循規蹈矩，表則非斯也。",
+     "speech": null,
+     "start": 171.02,
+     "end": 183.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "責任負起：使命也。",
+     "speech": null,
+     "start": 184.16,
+     "end": 187.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "只知修性不修命，修道第一病，是故不知命無以為君子。",
+     "speech": null,
+     "start": 187.86,
+     "end": 195.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "繼聖人絕學，為天地立心，為修子立命，祖師使命也。",
+     "speech": null,
+     "start": 196.66,
+     "end": 205.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "代祖師開來學，救人心以進大同，道師使命也。",
+     "speech": null,
+     "start": 205.86,
+     "end": 212.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "為政安邦，為民忠國，為人父止於慈，為人子至於孝，自天子以至於庶人，懷命抱任，名責任負起，表則非斯也。",
+     "speech": null,
+     "start": 213.68,
+     "end": 231.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "重聖輕凡：明體達用，厚薄分明也。",
+     "speech": null,
+     "start": 231.7,
+     "end": 237.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖凡惟心，萬法惟心，非事指數，六四分判以為是，經濟危矣！",
+     "speech": null,
+     "start": 238.14,
+     "end": 248.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "從事而務，聖凡有殊，遊乎塵垢，絕乎塵垢，在塵非塵，雖俗是聖。",
+     "speech": null,
+     "start": 248.88,
+     "end": 259.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "檀越檀那，恆沙七寶，聖塵經心，非絕塵垢，雖遊道盤，雖聖是凡。",
+     "speech": null,
+     "start": 260.2,
+     "end": 271.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "惟心者從事於俗而心非俗，事於道絕乎道，棄塵絕道，若遊天行，不亦聖乎！",
+     "speech": null,
+     "start": 271.96,
+     "end": 284.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "從事遊道而塵經心，導引胎息，飛錫行止，履葦渡江，不亦凡乎！",
+     "speech": null,
+     "start": 284.98,
+     "end": 295.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "了達聖凡之心，絕凡棄聖，至於不絕不棄，亦若是耳！",
+     "speech": null,
+     "start": 296.22,
+     "end": 303.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "重聖輕凡之道，表則非斯也。",
+     "speech": null,
+     "start": 304.62,
+     "end": 309.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "謙恭和藹：禮也。",
+     "speech": null,
+     "start": 309.98,
+     "end": 312.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "古之執事，尊卑修容合宜，出言尤貴有章，禮所生也。",
+     "speech": null,
+     "start": 313.32,
+     "end": 322.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "下者惇惇若訥，似不敢直，若不能容，趨亦趨， 步亦步，謙恭和藹也。",
+     "speech": null,
+     "start": 323.16,
+     "end": 331.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "上者恂恂和悅，怡怡勃色，謹肅慈容可親，謙恭和藹也。",
+     "speech": null,
+     "start": 332.54,
+     "end": 341.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是故德由謙恭顯，尊由和藹得，不貢高不自大，自卑而人益重，如是厥輝愈揚。",
+     "speech": null,
+     "start": 342.68,
+     "end": 354.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "此非為尊而為之，本然之性耳，名謙恭和藹，表則非斯也。",
+     "speech": null,
+     "start": 355.62,
+     "end": 364.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勿棄聖訓：聖人之教不棄也。",
+     "speech": null,
+     "start": 365.48,
+     "end": 369.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "懷道抱德者不棄聖人之教。",
+     "speech": null,
+     "start": 370.46,
+     "end": 374.62
+    },
+    {
+     "text": "聖人為天地立心，而從陰陽以順四時，知其道而為生民立命，故修子勿棄聖訓，教之以道，則可以交通天地陰陽也。",
+     "speech": null,
+     "start": 374.92,
+     "end": 392.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "此非抱經書訓文，若破其覺，萬象皆幻，經書非真，心經不悟，雖執是棄，拳拳服膺，弗失聖人之教，名勿棄聖訓，表則非斯也。",
+     "speech": null,
+     "start": 393.24,
+     "end": 412.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "莫着形相：絕妄棄真也。",
+     "speech": null,
+     "start": 413.12,
+     "end": 416.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "棄形相易，絕心相難，執相是空，執空是相，相空不二，兩者具無，又入頑空。",
+     "speech": null,
+     "start": 417.22,
+     "end": 429.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人不顛倒，道無可求，心不妄想，行無可修。",
+     "speech": null,
+     "start": 430.46,
+     "end": 437.44
+    },
+    {
+     "text": "不知足不貪欲，煩惱無可名，棄絕若不是。",
+     "speech": null,
+     "start": 437.74,
+     "end": 443.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若入祖師室，即見祖師禪，若悟西來意，空相本如然，名莫着形相，表則非斯也。",
+     "speech": null,
+     "start": 444.26,
+     "end": 456.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "手續必清：不造因果，不昧因果也。",
+     "speech": null,
+     "start": 457.44,
+     "end": 462.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "欠錢還錢，欠債還債，三清四正，未來業因不造，累劫因果不昧。",
+     "speech": null,
+     "start": 463.4,
+     "end": 473.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "至於不修不覺，不營不造，不穢不淨，無生死無成佛，無善惡無正邪，無報應無升墜，即不論禪定，亦不論解脫，如是者名手續必清，表則非斯也。",
+     "speech": null,
+     "start": 474.0,
+     "end": 496.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "出告反面：如來如去也。",
+     "speech": null,
+     "start": 496.94,
+     "end": 500.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "上下全則體系不紊，出告反面，往復之道，陰陽之神惟聖人從之，故往則反而有七，無違者若日月盈昃，小也往返面告於上，大也來自無極之樸，返其虛然，有心無心，無心有心，可以出告反面，名出告反面，非圖其表，表則非斯也。",
+     "speech": null,
+     "start": 501.2,
+     "end": 536.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不亂系統：素其位而行也。",
+     "speech": null,
+     "start": 537.4,
+     "end": 541.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "尊卑有序，各正其位，不在其位，不謀其政，天之為天，地之為地，人之為人，三才定位，各居其所也。",
+     "speech": null,
+     "start": 542.06,
+     "end": 557.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大若星辰繁而不亂，司其責而有系，執事如是，道盤如是。",
+     "speech": null,
+     "start": 557.76,
+     "end": 566.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "知道者法於斯，象繫氣，氣繫理，理氣象一貫，名不亂系統，表則非斯也。",
+     "speech": null,
+     "start": 567.02,
+     "end": 578.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "愛惜公物：無有四相也。",
+     "speech": null,
+     "start": 578.76,
+     "end": 582.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大道之行也，天下為公，惟聖者若，無聖者若，安有公私愛惜乎？",
+     "speech": null,
+     "start": 583.16,
+     "end": 592.72
+    },
+    {
+     "text": "公於私顯，故聖則天下無公，非無公耶，是無私耳！",
+     "speech": null,
+     "start": 593.02,
+     "end": 600.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "滯之以兩者非，故公私非聖，無公無私亦非，愛惜之戒，戒之未達，不愛不惜，大道之行，名天下為公，名愛惜公物，表則非斯也。",
+     "speech": null,
+     "start": 601.5,
+     "end": 620.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "活潑應事：伶俐徇齊也。",
+     "speech": null,
+     "start": 621.4,
+     "end": 624.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "古神徇齊無礙，隨事變而不失節故常，非以心機取巧耳！",
+     "speech": null,
+     "start": 625.44,
+     "end": 633.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "其常也弗致玄妙之境，敦敏而無有作勞，名活潑應事，表則非斯也。",
+     "speech": null,
+     "start": 634.18,
+     "end": 644.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "謹言慎行：開闔中和，四時經紀，修身度也。",
+     "speech": null,
+     "start": 645.68,
+     "end": 653.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "弗言言者失言，弗行行者失行，不失言不失行，謹言慎行耳！",
+     "speech": null,
+     "start": 653.7,
+     "end": 662.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地弗言，萬象象之，天地弗德，萬象象之。",
+     "speech": null,
+     "start": 663.56,
+     "end": 670.02
+    },
+    {
+     "text": "人謹言以時言，慎行以時行，可以謹言慎行。",
+     "speech": null,
+     "start": 670.32,
+     "end": 677.08
+    },
+    {
+     "text": "不謹言不失言，不慎行不失行，開闔不滯中和，不必謹言慎行，不亦可乎！",
+     "speech": null,
+     "start": 677.38,
+     "end": 688.52
+    },
+    {
+     "text": "謹言慎行之道，表則非斯也。",
+     "speech": null,
+     "start": 688.82,
+     "end": 693.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天理法會一週圓滿，大眾深悟無忍、天理、無為、十五佛規，信受奉行，皆大歡喜，依依惜別，各正其位，為群生一大事因緣，不遺餘力，普濟群生。",
+     "speech": null,
+     "start": 694.1,
+     "end": 716.26
+    }
+   ]
+  }
+ ]
+}

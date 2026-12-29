@@ -1,0 +1,313 @@
+{
+ "order": 32,
+ "id": 36,
+ "title": "見地品第三十二",
+ "audio": "ch036.tw.mp3",
+ "duration": 193.64,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "見地品第三十二",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復次祖師升座，母告大眾，諸子各具如來清淨本性，皆可為佛，今令各自取出本性，令諸眾觀看。",
+     "speech": null,
+     "start": 3.24,
+     "end": 18.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾皆默然，不知所措。",
+     "speech": null,
+     "start": 19.66,
+     "end": 22.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：今令各取自性，印證心法，各自發揮多載所學見地。",
+     "speech": null,
+     "start": 23.58,
+     "end": 32.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：如來覺性清淨無形，不可言，不可名，不可見，更不可取之。",
+     "speech": null,
+     "start": 33.1,
+     "end": 42.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：不可見者，明心見性名以何來，佛將誑人乎！",
+     "speech": null,
+     "start": 43.42,
+     "end": 50.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鶴生！",
+     "speech": null,
+     "start": 51.34,
+     "end": 52.52
+    },
+    {
+     "text": "修子開悟與明心見性重否？",
+     "speech": null,
+     "start": 52.82,
+     "end": 57.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "生曰：甚重。",
+     "speech": null,
+     "start": 58.16,
+     "end": 60.18
+    },
+    {
+     "text": "開悟覺理，明心本然不塞，見性本然流暢無礙。",
+     "speech": null,
+     "start": 60.48,
+     "end": 67.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：凡夫執相蔽氣，修子知氣蔽理，羅漢覺理不達理，菩薩覺理暢理，佛不覺理不暢理，是以無理，故不覺理不暢理。",
+     "speech": null,
+     "start": 68.64,
+     "end": 85.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一場問答，諸子觀之聞之答之，誰還敢言不可見，不可說。",
+     "speech": null,
+     "start": 86.26,
+     "end": 94.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，如何明心見性，識自本心？",
+     "speech": null,
+     "start": 95.48,
+     "end": 101.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：返觀內省，自性流露真善美德行。",
+     "speech": null,
+     "start": 101.74,
+     "end": 108.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：莫非覓着自己，覓着本心，暢乎本心耳！",
+     "speech": null,
+     "start": 108.94,
+     "end": 114.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鳴東！",
+     "speech": null,
+     "start": 115.62,
+     "end": 116.74
+    },
+    {
+     "text": "天下有鬼神佛乎？",
+     "speech": null,
+     "start": 117.04,
+     "end": 119.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：有。",
+     "speech": null,
+     "start": 120.44,
+     "end": 121.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：見乎？",
+     "speech": null,
+     "start": 122.58,
+     "end": 124.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：無。",
+     "speech": null,
+     "start": 125.0,
+     "end": 126.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：無？",
+     "speech": null,
+     "start": 127.1,
+     "end": 128.54
+    },
+    {
+     "text": "爾當推事，法庭審判何事！",
+     "speech": null,
+     "start": 128.84,
+     "end": 133.14
+    },
+    {
+     "text": "惡者鬼，善者神，覺者佛。",
+     "speech": null,
+     "start": 133.44,
+     "end": 137.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "謗是非，坑人下地獄者鬼。",
+     "speech": null,
+     "start": 138.08,
+     "end": 141.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "述善言，捧人上天堂者神。",
+     "speech": null,
+     "start": 142.64,
+     "end": 146.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "辦天道，化人證菩提者佛。",
+     "speech": null,
+     "start": 147.56,
+     "end": 151.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天道修持首重實踐，真假不在人言。",
+     "speech": null,
+     "start": 152.54,
+     "end": 158.28
+    },
+    {
+     "text": "真則真，不隨人言而變假；假則假，亦不隨人言而變真。",
+     "speech": null,
+     "start": 158.58,
+     "end": 167.28
+    },
+    {
+     "text": "默默不待宣揚，精益求精，仰俯天地合德，不求成佛而佛證。",
+     "speech": null,
+     "start": 167.58,
+     "end": 176.3
+    },
+    {
+     "text": "若三盤百大弟子，已現二子之孝行，光如、鳴東，今之孝者也。",
+     "speech": null,
+     "start": 176.6,
+     "end": 186.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二子之孝，不待宣揚，留乎白陽青史耳！",
+     "speech": null,
+     "start": 186.88,
+     "end": 192.94
+    }
+   ]
+  }
+ ]
+}

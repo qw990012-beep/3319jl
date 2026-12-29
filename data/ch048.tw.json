@@ -1,0 +1,486 @@
+{
+ "order": 44,
+ "id": 48,
+ "title": "天象品第四十四",
+ "audio": "ch048.tw.mp3",
+ "duration": 326.56,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天象品第四十四",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時樹仁星馬返泰，晉謁祖師而白道況，現今聖教流行外丹功，修子可行乎？",
+     "speech": null,
+     "start": 3.44,
+     "end": 15.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天象與！",
+     "speech": null,
+     "start": 16.24,
+     "end": 18.58
+    },
+    {
+     "text": "天象與！",
+     "speech": null,
+     "start": 18.88,
+     "end": 20.4
+    },
+    {
+     "text": "所以外丹功聖教流行。",
+     "speech": null,
+     "start": 20.7,
+     "end": 24.28
+    },
+    {
+     "text": "昔龍馬出河，神龜出洛，其背有點，象符天地體用，故聖人則之。",
+     "speech": null,
+     "start": 24.58,
+     "end": 34.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今聖教流行外丹功則天象也，其功動者非三則九，實有至理焉！",
+     "speech": null,
+     "start": 35.34,
+     "end": 45.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "數至氣至，氣趕象顯，則之者知數也。",
+     "speech": null,
+     "start": 45.8,
+     "end": 52.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "寶島區運，中正高工之舞火球則象九，演出三陽開泰，薪火相傳，電視實況轉播，以明大眾，悟者若聖知天運數。",
+     "speech": null,
+     "start": 52.72,
+     "end": 71.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：其理云何？",
+     "speech": null,
+     "start": 71.72,
+     "end": 74.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：理之動也，天地不言惟象現，理氣象三者相繫。",
+     "speech": null,
+     "start": 74.84,
+     "end": 83.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：外丹功流行，修子可行乎？",
+     "speech": null,
+     "start": 83.94,
+     "end": 89.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：行與不行，惟心也。",
+     "speech": null,
+     "start": 89.98,
+     "end": 93.8
+    },
+    {
+     "text": "修子養生莫混超生則可行。",
+     "speech": null,
+     "start": 94.1,
+     "end": 98.62
+    },
+    {
+     "text": "凡事惟理，三千共通惟理無分合，不獨釋之體空，儒之實踐，道之直言，所以一貫。",
+     "speech": null,
+     "start": 98.92,
+     "end": 111.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：弟子常聞天道三教合一，以佛規戒，以儒禮儀，以道功夫，未審云何？",
+     "speech": null,
+     "start": 112.52,
+     "end": 123.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：立乎修子之未達也。",
+     "speech": null,
+     "start": 124.54,
+     "end": 128.28
+    },
+    {
+     "text": "戒者戒以五戒，禮儀者踐之五常，功夫者煉以五行，煉精化氣，煉氣化神，煉神還虛也。",
+     "speech": null,
+     "start": 128.58,
+     "end": 143.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：常聞教誨，自性即佛，萬法惟心，其法為未達所立，今煉者出偏，以為成仙丹道乎？",
+     "speech": null,
+     "start": 143.7,
+     "end": 157.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：善哉問！",
+     "speech": null,
+     "start": 158.56,
+     "end": 160.64
+    },
+    {
+     "text": "仰俯天地，形上形下，萬類悉備其然，人亦如是，無功可煉，亦無神仙可道。",
+     "speech": null,
+     "start": 160.94,
+     "end": 172.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若遠其然，戒之約之煉之，如筏喻者也。",
+     "speech": null,
+     "start": 173.16,
+     "end": 178.58
+    },
+    {
+     "text": "為成仙道以煉丹，實不明天道耳！",
+     "speech": null,
+     "start": 178.88,
+     "end": 183.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：然者弟子所悟，養生之道乎？",
+     "speech": null,
+     "start": 184.64,
+     "end": 190.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：是也非也，非也是也。",
+     "speech": null,
+     "start": 190.86,
+     "end": 195.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：是心是佛，是佛非佛，非佛是佛。",
+     "speech": null,
+     "start": 195.74,
+     "end": 201.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 202.62,
+     "end": 204.32
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 204.62,
+     "end": 205.62
+    },
+    {
+     "text": "遠其然者所以養生。",
+     "speech": null,
+     "start": 205.92,
+     "end": 208.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：若出世入世，入世出世。",
+     "speech": null,
+     "start": 209.66,
+     "end": 214.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：",
+     "speech": null,
+     "start": 214.76,
+     "end": 215.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無非不是，無昧不慧，無有不無，無色不空，",
+     "speech": null,
+     "start": 216.54,
+     "end": 222.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無黑不白，無邪不正，無假不真，無濁不清，",
+     "speech": null,
+     "start": 223.48,
+     "end": 229.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無輕不重，無小不大，無幼不長，無下不上，",
+     "speech": null,
+     "start": 230.52,
+     "end": 236.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無低不高，無近不遠，無後不前，無劣不優，",
+     "speech": null,
+     "start": 237.6,
+     "end": 243.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無拙不巧，無夜不晝，無暗不明，無冤不平，",
+     "speech": null,
+     "start": 244.28,
+     "end": 250.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無曲不直，無禍不福，無殀不壽，無貧不富，",
+     "speech": null,
+     "start": 250.96,
+     "end": 257.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無凡不聖，無敗不勝，無薄不厚，無偏不中，",
+     "speech": null,
+     "start": 257.78,
+     "end": 264.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無柔不剛，無弱不強，無生不死，無寒不熱，",
+     "speech": null,
+     "start": 265.18,
+     "end": 271.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無古不今，無遲不疾，無憂不樂，無濕不燥，",
+     "speech": null,
+     "start": 272.58,
+     "end": 278.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是故一切，凡所以對待而有法也。",
+     "speech": null,
+     "start": 279.22,
+     "end": 283.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "自古煉功以為成仙之訣，毀道也。",
+     "speech": null,
+     "start": 284.38,
+     "end": 289.42
+    },
+    {
+     "text": "道本自然不在煉，養生莫混超生。",
+     "speech": null,
+     "start": 289.72,
+     "end": 294.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：弟子形勞易倦，又今之世形勞妄作，願祖師教示養生之道以濟世，未審學者從何而入？",
+     "speech": null,
+     "start": 295.44,
+     "end": 309.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天象與！",
+     "speech": null,
+     "start": 310.06,
+     "end": 312.4
+    },
+    {
+     "text": "地象與！",
+     "speech": null,
+     "start": 312.7,
+     "end": 314.12
+    },
+    {
+     "text": "則之名養生之道。",
+     "speech": null,
+     "start": 314.42,
+     "end": 317.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：何以則之與？",
+     "speech": null,
+     "start": 317.8,
+     "end": 320.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：象天之道，法陰陽之則也。",
+     "speech": null,
+     "start": 320.94,
+     "end": 325.86
+    }
+   ]
+  }
+ ]
+}
