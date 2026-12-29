@@ -1,0 +1,386 @@
+{
+ "order": 78,
+ "id": 82,
+ "title": "古坑品第七十八",
+ "audio": "ch082.tw.mp3",
+ "duration": 404.32,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "古坑品第七十八",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "夫大宇無比，萬物生成以顯化，理氣象修道進德，強言以窮之，形與神，物化其所生，臨天下曰自然，其言無形有聲，耳神而有聽，若道不見而德見也。",
+     "speech": null,
+     "start": 3.12,
+     "end": 26.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不以自然吻道，正道藏邪，邪道藏正，果自輪迴；自然天性超生了死，率而不作天道，人心為人，妄心為鬼，聖人凡夫以此。",
+     "speech": null,
+     "start": 27.02,
+     "end": 46.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "喜怒過度，飲食失節，寒熱不適，勞役所傷，醫家八風，邪入榮衛，皮毛受傷，血行不暢，若邊防失守，城郭不固，盜賊易侵，志於道德如然，八風心動，欲求成道不可能也。",
+     "speech": null,
+     "start": 46.88,
+     "end": 73.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人行德如花盛開，無失所須，生成自有果實，明其位正其用，無窮之體盡在我心，推而行之，象而氣，氣而理，故親天也。",
+     "speech": null,
+     "start": 74.5,
+     "end": 93.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時丁丑季春，心靈自然道務推進大法會，師母命子護駕祖師返梓，大護法璽章、菩薩復成往護，菩薩文揚領眾，護衛菩薩、鼎強、振德、曉勤、玄淨、白雪、麗鳳、富美等一行機場迎駕，夜宿古坑劍湖山世界；次晨大眾隨師步道，劍湖山世界，萬花錦簇，颭颻林木若颺，恍如世外桃源，拂曉春風撲面，恍兮惚兮，惚兮恍兮，好似有道。",
+     "speech": null,
+     "start": 94.54,
+     "end": 147.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師指顧參木，曲直隨性，自然無有造作，發而中節，不是它是啥！",
+     "speech": null,
+     "start": 148.38,
+     "end": 159.18
+    },
+    {
+     "text": "雙手背後步行環山，諸子隨側聆聽。",
+     "speech": null,
+     "start": 159.48,
+     "end": 165.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：無悟之人若樹木無根，向天射魚必不可得，指鹿為馬，眾生不可悟。",
+     "speech": null,
+     "start": 165.82,
+     "end": 177.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎強曰：聞昔日田中用饍，未審如是否？",
+     "speech": null,
+     "start": 177.94,
+     "end": 183.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：饍常田中，宿常古坑，修子若不悟，有如迷人，悟性如灰，塑彫之佛。",
+     "speech": null,
+     "start": 184.38,
+     "end": 194.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大宇無比，鬼神變化，往復循常，眾生徘徊岐路，學道無他，則天地之妙，化人間之動，理氣象一貫流行，聖人如是。",
+     "speech": null,
+     "start": 195.68,
+     "end": 213.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "夫子言：未有學養子而後嫁者也。",
+     "speech": null,
+     "start": 214.2,
+     "end": 218.88
+    },
+    {
+     "text": "不悟者聖意難測，解經經亡，悟則實盡於汝心。",
+     "speech": null,
+     "start": 219.18,
+     "end": 226.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "公冶長可妻也，雖在縲絏之中非其罪也，以其子妻之。",
+     "speech": null,
+     "start": 226.86,
+     "end": 233.7
+    },
+    {
+     "text": "關雎若是，迷人不識耳！",
+     "speech": null,
+     "start": 234.0,
+     "end": 236.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "強曰：大地眾生有福，聆聆聖人法音者眾，悟聖境地，若暗室有燈，破開千年長夜。",
+     "speech": null,
+     "start": 237.62,
+     "end": 250.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昔聖鼎宗修子，遨遊劍湖山世界，茶坊邂逅泡茶能手，人稱茶博士，是日泡茗一壺，諸眾品嘗茗香，齊讚味覺絕塵。",
+     "speech": null,
+     "start": 251.12,
+     "end": 267.86
+    },
+    {
+     "text": "時問博士何以茶盡杯中猶香，博士莞爾微笑。",
+     "speech": null,
+     "start": 268.16,
+     "end": 274.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今隨祖師踱緩重遊舊地，退思修子遊方未歸，昔日博士微笑為答，敢乞祖師未審其意云何？",
+     "speech": null,
+     "start": 275.1,
+     "end": 288.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：無言作答，破顏微笑，大道隱現以言差矣！",
+     "speech": null,
+     "start": 288.98,
+     "end": 295.88
+    },
+    {
+     "text": "茶盡杯猶香，夫子在否？",
+     "speech": null,
+     "start": 296.18,
+     "end": 299.74
+    },
+    {
+     "text": "杯香否？",
+     "speech": null,
+     "start": 300.04,
+     "end": 301.5
+    },
+    {
+     "text": "茶香否？",
+     "speech": null,
+     "start": 301.8,
+     "end": 303.18
+    },
+    {
+     "text": "心動香乎！",
+     "speech": null,
+     "start": 303.48,
+     "end": 305.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師母：師在，大眾有方，其福不失耳！",
+     "speech": null,
+     "start": 306.1,
+     "end": 311.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天地生化，修子齊之齋之，行健以常，道德無可言。",
+     "speech": null,
+     "start": 312.12,
+     "end": 321.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昔饍普光山，飯食訖，淨蓮乞證天道於不言，曰：凡事一致，有方無方，不以理飾，可否？",
+     "speech": null,
+     "start": 322.06,
+     "end": 334.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師：不答一言。",
+     "speech": null,
+     "start": 334.8,
+     "end": 337.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "蓮曰：祖師循化，實盡以臨，若夫子之循循然善誘人可否？",
+     "speech": null,
+     "start": 337.7,
+     "end": 346.74
+    },
+    {
+     "text": "屢屢闡理講道乎？",
+     "speech": null,
+     "start": 347.04,
+     "end": 348.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師：無言。",
+     "speech": null,
+     "start": 349.3,
+     "end": 351.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "淨蓮：雙手合同於當胸，兩目守玄，跪於地上。",
+     "speech": null,
+     "start": 351.88,
+     "end": 359.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 360.02,
+     "end": 361.72
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 362.02,
+     "end": 363.02
+    },
+    {
+     "text": "淨蓮開悟了，但願如是見性明心，如是了悟。",
+     "speech": null,
+     "start": 363.32,
+     "end": 370.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "達德道成，無歉無習，實盡無有，直方不滯，無三綱五常，萬善不住於心，非無住也，常於那個，亦是這個，是名成道。",
+     "speech": null,
+     "start": 370.82,
+     "end": 388.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "強曰：蓬萊有佛出世，鼎運殊勝因緣，同修無棄，成道有份。",
+     "speech": null,
+     "start": 389.02,
+     "end": 398.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時日上三竿，循回本處用饍。",
+     "speech": null,
+     "start": 399.16,
+     "end": 403.62
+    }
+   ]
+  }
+ ]
+}

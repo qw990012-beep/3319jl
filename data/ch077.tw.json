@@ -1,0 +1,446 @@
+{
+ "order": 73,
+ "id": 77,
+ "title": "還原品第七十三",
+ "audio": "ch077.tw.mp3",
+ "duration": 331.8,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "還原品第七十三",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天道神明無滯，學者窮文障文。",
+     "speech": null,
+     "start": 3.34,
+     "end": 9.4
+    },
+    {
+     "text": "窮諸經而障諸經，窮諸法而障諸法，窮諸理而障諸理也。",
+     "speech": null,
+     "start": 9.7,
+     "end": 19.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "住真心困於真心，住聖心困於聖心，不得其門而入祖師室，不如放下，爾我他無真無假，無聖無俗耳！",
+     "speech": null,
+     "start": 19.7,
+     "end": 35.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：求道修道不得已也，猶弱鳥飛行，忽高忽下，故求則失之，修則缺之。",
+     "speech": null,
+     "start": 35.82,
+     "end": 46.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "靈台無垢，無有道場，修子以識心辦聖事，故聖人說萬法，對治萬種心，求道以至成道法門如是，眾生無心，聖人無法。",
+     "speech": null,
+     "start": 47.28,
+     "end": 66.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一、求道：接受天道洗禮，尋回失去面目。",
+     "speech": null,
+     "start": 67.14,
+     "end": 73.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二、學道：為了解本然行為，人生真諦。",
+     "speech": null,
+     "start": 73.94,
+     "end": 79.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三、修道：為修改不合理行為。",
+     "speech": null,
+     "start": 80.5,
+     "end": 84.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "四、辦道：代天宣化，代祖師傳道。",
+     "speech": null,
+     "start": 85.68,
+     "end": 91.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五、行道：普濟群生，利益有情，以至人人循道。",
+     "speech": null,
+     "start": 92.2,
+     "end": 99.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "六、了道：與真理融化一起。",
+     "speech": null,
+     "start": 100.18,
+     "end": 103.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "七、成道：歸根復命，返本還原。",
+     "speech": null,
+     "start": 104.66,
+     "end": 110.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：歸根復命者無道也，返本還原者無樸也，聖人談道說樸，強名耳！",
+     "speech": null,
+     "start": 110.7,
+     "end": 122.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：文揚菩薩！",
+     "speech": null,
+     "start": 122.72,
+     "end": 125.3
+    },
+    {
+     "text": "何處來否？",
+     "speech": null,
+     "start": 125.6,
+     "end": 127.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "揚曰：從天而來。",
+     "speech": null,
+     "start": 127.94,
+     "end": 130.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：如是者知天事乎？",
+     "speech": null,
+     "start": 131.04,
+     "end": 134.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "揚曰：知之也。",
+     "speech": null,
+     "start": 135.16,
+     "end": 137.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：知其若何？",
+     "speech": null,
+     "start": 137.82,
+     "end": 140.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "揚曰：知我者知性，知性者知天，知天者知道，知道則知天命，如是者可以率性，率性自知天事。",
+     "speech": null,
+     "start": 140.82,
+     "end": 155.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：菩薩者如是！",
+     "speech": null,
+     "start": 156.28,
+     "end": 159.08
+    },
+    {
+     "text": "文揚菩薩！",
+     "speech": null,
+     "start": 159.38,
+     "end": 161.12
+    },
+    {
+     "text": "有佛光否？",
+     "speech": null,
+     "start": 161.42,
+     "end": 162.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "揚曰：有佛性者有佛光。",
+     "speech": null,
+     "start": 163.68,
+     "end": 167.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：可照多少里程？",
+     "speech": null,
+     "start": 167.94,
+     "end": 170.92
+    },
+    {
+     "text": "或照室內，或照室外，或萬丈，或萬里，或透三天。",
+     "speech": null,
+     "start": 171.22,
+     "end": 178.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛母光照三天，文揚菩薩若何？",
+     "speech": null,
+     "start": 179.22,
+     "end": 184.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "揚曰：弟子不敢比擬。",
+     "speech": null,
+     "start": 184.7,
+     "end": 187.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：文揚光寄筆尖乎！",
+     "speech": null,
+     "start": 188.36,
+     "end": 192.18
+    },
+    {
+     "text": "千里訪師記，九蓮雜誌，皆是佛光，近在本地，遠及美國非洲耳！",
+     "speech": null,
+     "start": 192.48,
+     "end": 202.08
+    },
+    {
+     "text": "三明道務所到之處，亦是佛光普照之處。",
+     "speech": null,
+     "start": 202.38,
+     "end": 208.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "觀音佛母者，施及人間大地，幽冥地府，氣界諸天，凡雨露所降，日月所照之處，皆沾其光。",
+     "speech": null,
+     "start": 209.08,
+     "end": 223.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文揚！",
+     "speech": null,
+     "start": 224.22,
+     "end": 225.42
+    },
+    {
+     "text": "佛者覺也，覺性流露則佛光現，佛光普照則率性普施濟眾也。",
+     "speech": null,
+     "start": 225.72,
+     "end": 235.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：聖子！",
+     "speech": null,
+     "start": 236.36,
+     "end": 237.98
+    },
+    {
+     "text": "負有沈重行李乎？",
+     "speech": null,
+     "start": 238.28,
+     "end": 241.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：誰能與之，或不昧因果？",
+     "speech": null,
+     "start": 241.74,
+     "end": 246.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：祖師負有普度三曹行李，菩薩負眾生行李；菩薩煩惱，眾生負業，名利地位，眾生之煩惱也。",
+     "speech": null,
+     "start": 246.72,
+     "end": 263.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：若菩薩負菩薩行李，則非菩薩。",
+     "speech": null,
+     "start": 263.72,
+     "end": 269.32
+    },
+    {
+     "text": "眾生負業，修子負佛，佛負眾生，同道而不同道也。",
+     "speech": null,
+     "start": 269.62,
+     "end": 278.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "法身現則心湖不起波濤，若會自然，則隨緣不變，能不變隨緣，隨處可作道場化人。",
+     "speech": null,
+     "start": 278.96,
+     "end": 292.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "史帝芬生水沸發明火車動力，六祖破柴踏碓開悟見性，路祖煮飯見道，修者應知駿馬奔馳，雞鳴犬吠，鳥語花香，妙明盡在不可思議，隨處莫非道場！",
+     "speech": null,
+     "start": 292.88,
+     "end": 316.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地萬物之昭雖不語，恍惚而有妙趣文章，故聖人化境而無有修養定靜工夫，還原如是。",
+     "speech": null,
+     "start": 317.12,
+     "end": 331.1
+    }
+   ]
+  }
+ ]
+}

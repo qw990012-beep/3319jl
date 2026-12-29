@@ -1,0 +1,407 @@
+{
+ "order": 77,
+ "id": 81,
+ "title": "朕兆品第七十七",
+ "audio": "ch081.tw.mp3",
+ "duration": 386.72,
+ "engine": "bluemagpie-v2",
+ "voice": "臺中腔，嚴肅低沉",
+ "lang": "tw",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "朕兆品第七十七",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時仲秋氣爽，諸大眾隨師上山作健身運動，由南方微笑入龍崎，循龍園步道登長壽坡，斯時大眾休息，談自然天心。",
+     "speech": null,
+     "start": 3.3,
+     "end": 21.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師手指猗猗翠竹林木，曰：天命流行，各具所有，道之大也。",
+     "speech": null,
+     "start": 22.52,
+     "end": 31.2
+    },
+    {
+     "text": "人之為道莫非心路，動言大長，如是朕兆。",
+     "speech": null,
+     "start": 31.5,
+     "end": 38.24
+    },
+    {
+     "text": "鳥暢啾應，蝶瓣成趣亦復如是，時時為人說法也。",
+     "speech": null,
+     "start": 38.54,
+     "end": 45.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "惠慈曰：聖人說法言心，蒼天無言萬物顯象，眾生權益營鑽，為心不休，七赤之為政乎！",
+     "speech": null,
+     "start": 46.56,
+     "end": 61.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "香蕉曰：心清亦如此也。",
+     "speech": null,
+     "start": 61.82,
+     "end": 65.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：舉重須用力，無財裝闊佬，聖人任重，凡夫輕慮淺謀，道之障也。",
+     "speech": null,
+     "start": 66.04,
+     "end": 77.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白雲曰：其意云何？",
+     "speech": null,
+     "start": 77.86,
+     "end": 80.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：凡夫權益使眾，若道賊立教，欺騙修子，明心未已，非舉重須用力，無財裝闊佬是何！",
+     "speech": null,
+     "start": 81.28,
+     "end": 95.58
+    },
+    {
+     "text": "聖人任重，背負任重，凡夫輕慮淺謀，非自然坦蕩之心。",
+     "speech": null,
+     "start": 95.88,
+     "end": 105.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：道師未悟，修辦如之何？",
+     "speech": null,
+     "start": 105.86,
+     "end": 110.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：明者為眾明之，未明者師在；平則萬物生，缺則萬物殙，去缺取平，可以長久。",
+     "speech": null,
+     "start": 111.08,
+     "end": 124.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾生二見，常斷均為道障；常見以為真道，斷見以作不是，中道無有二執，修者斷斷無有他技，自現那個人。",
+     "speech": null,
+     "start": 124.74,
+     "end": 140.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "世人違之自然，斷鶴續鳧，參禪打坐，欲求成道未能也。",
+     "speech": null,
+     "start": 141.6,
+     "end": 149.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：天將雨而商羊起舞，凡夫識之，朕兆機微，非聖人難明，今日七赤當令，萬象更新云何？",
+     "speech": null,
+     "start": 150.54,
+     "end": 165.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：七赤鼎運和之，標新立異，銳利用勢，故財勢兩立。",
+     "speech": null,
+     "start": 166.32,
+     "end": 174.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "財團成立，銳之以財，鼎兌利己，選舉亦然，萬事如然。",
+     "speech": null,
+     "start": 175.24,
+     "end": 183.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：氣勢所至，家國以財，股票亦如是乎？",
+     "speech": null,
+     "start": 184.02,
+     "end": 190.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：股權乃投資明證而今非也，變相如賭，為政亦然。",
+     "speech": null,
+     "start": 190.86,
+     "end": 200.06
+    },
+    {
+     "text": "為政以德，為財以德，而今非也，玩政治乎！",
+     "speech": null,
+     "start": 200.36,
+     "end": 207.1
+    },
+    {
+     "text": "玩股票乎！",
+     "speech": null,
+     "start": 207.4,
+     "end": 209.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：屢屢套牢，未審云何？",
+     "speech": null,
+     "start": 210.1,
+     "end": 213.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：場沽寡人，思索不忭，忽忽忡忡，憂殙場沽，自裁身命以作解脫，如時者購點。",
+     "speech": null,
+     "start": 214.1,
+     "end": 224.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：售點云何？",
+     "speech": null,
+     "start": 225.64,
+     "end": 228.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：熱購紛紜，熹熹眾貌，如花圖綫，至極之美，老少歡悅，如時者售點。",
+     "speech": null,
+     "start": 229.14,
+     "end": 239.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三上一下，漲之朕兆，三下一上，落之朕兆，漲落緊急，短綫行以，凶凶迭勢，如天下銳劍，斯時進場若抱凶器，無死亦殆！",
+     "speech": null,
+     "start": 239.86,
+     "end": 257.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "七赤兌金，利以財團，金融投資以和兌令，有道是進，無道是退。",
+     "speech": null,
+     "start": 258.22,
+     "end": 268.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "有道言之自然吻道，無道言之離道，天道之行惟德，天然者道，天然相應者德，外來非真。",
+     "speech": null,
+     "start": 268.7,
+     "end": 282.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：道為自然己物，德乃自然己用。",
+     "speech": null,
+     "start": 282.88,
+     "end": 288.3
+    },
+    {
+     "text": "弘一大師斷食苦行，念經往生淨土，未知可否？",
+     "speech": null,
+     "start": 288.6,
+     "end": 295.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：可也，未若自然吻性，自然吻用，不為道不為德，道在其中，故佛有三乘。",
+     "speech": null,
+     "start": 296.46,
+     "end": 307.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "淨土宗念經往生西方易，律宗苦行亦易，禪宗悟道難，佛聖無宗可學，萬法惟心悟，惟心造。",
+     "speech": null,
+     "start": 308.34,
+     "end": 323.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "草木成長，手指菜豆，鳶鳴風生，知天命流行，以此朕兆悟道，故佛聖傳承無言，明道更難，名謂最上乘。",
+     "speech": null,
+     "start": 323.84,
+     "end": 341.14
+    },
+    {
+     "text": "佛道難悟，悟者碩果也。",
+     "speech": null,
+     "start": 341.44,
+     "end": 345.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白雪曰：萬物具有天命，流行十方，嬰兒喜哭，蠕蠕昆蟲，雨露滋潤，長長菜豆，莫非如是我聞乎！",
+     "speech": null,
+     "start": 345.84,
+     "end": 359.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：然也！",
+     "speech": null,
+     "start": 360.54,
+     "end": 362.3
+    },
+    {
+     "text": "光臨道師，為法忘軀，辛勤耕耘，沐雨櫛風，龍園營造，惟心流行耳！",
+     "speech": null,
+     "start": 362.6,
+     "end": 373.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾知悟道朕兆，動正為天命流行，為政以德，為財以德。",
+     "speech": null,
+     "start": 374.02,
+     "end": 382.68
+    },
+    {
+     "text": "皆大歡喜，作禮而退。",
+     "speech": null,
+     "start": 382.98,
+     "end": 386.02
+    }
+   ]
+  }
+ ]
+}
