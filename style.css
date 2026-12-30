@@ -78,3 +78,10 @@ a.pill { text-decoration: none; display: inline-block; }
 
 @media (min-width: 900px) { .reading { padding-left: 40px; padding-right: 40px; } }
 .aitag { font-size: 11px; color: var(--sub); text-align: center; flex: 1; }
+
+/* 字音回報表單 */
+.report { width: min(92vw, 420px); box-sizing: border-box; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--text); padding: 16px; }
+.report::backdrop { background: #0008; }
+.report h3 { margin: 0 0 8px; }
+.rf { display: block; margin: 10px 0; font-size: 14px; }
+.rf input, .rf textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; font: inherit; font-size: 16px; padding: 6px 8px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; }
