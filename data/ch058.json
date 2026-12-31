@@ -3,7 +3,7 @@
  "id": 58,
  "title": "在家出家品第五十四",
  "audio": "ch058.mp3",
- "duration": 76.319,
+ "duration": 76.324,
  "engine": "sapi",
  "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
  "blocks": [
@@ -78,9 +78,9 @@
    "sentences": [
     {
      "text": "祖曰：修子執縛，所以歸家無期，自古修者以為出家無家，執縛也。",
-     "speech": "祖曰：修子執扶，所以歸家無期，自古修者以為出家無家，執扶也。",
+     "speech": null,
      "start": 47.271,
-     "end": 54.708
+     "end": 54.713
     }
    ]
   },
@@ -90,20 +90,20 @@
     {
      "text": "在家出家猶然，出家是乎？",
      "speech": null,
-     "start": 55.308,
-     "end": 58.703
+     "start": 55.313,
+     "end": 58.708
     },
     {
      "text": "在家是乎？",
      "speech": null,
-     "start": 58.953,
-     "end": 60.713
+     "start": 58.958,
+     "end": 60.717
     },
     {
      "text": "明乎佛聖不出家，亦不在家，佛聖無家，天下皆我家，所以無域。",
      "speech": null,
-     "start": 60.963,
-     "end": 68.3
+     "start": 60.967,
+     "end": 68.305
     }
    ]
   },
@@ -113,8 +113,8 @@
     {
      "text": "無域是域，無三界，何處出家，是故佛聖不出家，亦不在家。",
      "speech": null,
-     "start": 68.9,
-     "end": 75.719
+     "start": 68.905,
+     "end": 75.724
     }
    ]
   }
