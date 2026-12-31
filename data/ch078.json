@@ -3,7 +3,7 @@
  "id": 78,
  "title": "鼎卦普釋品第七十四",
  "audio": "ch078.mp3",
- "duration": 167.194,
+ "duration": 167.181,
  "engine": "sapi",
  "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
  "blocks": [
@@ -243,9 +243,9 @@
    "sentences": [
     {
      "text": "凡拋開俗念，為眾生煩惱，即證菩提，菩薩縛菩薩，亦是眾生，願證果菩薩，好自為之。",
-     "speech": null,
+     "speech": "凡拋開俗念，為眾生煩惱，即證菩提，菩薩扶菩薩，亦是眾生，願證果菩薩，好自為之。",
      "start": 148.264,
-     "end": 158.026
+     "end": 158.013
     }
    ]
   },
@@ -255,8 +255,8 @@
     {
      "text": "三天法會圓滿，神人沾恩，祥煙瀰漫，皆大歡喜，各正其位，各奔道程。",
      "speech": null,
-     "start": 158.626,
-     "end": 166.594
+     "start": 158.613,
+     "end": 166.581
     }
    ]
   }
