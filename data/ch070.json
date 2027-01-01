@@ -3,7 +3,7 @@
  "id": 70,
  "title": "十誡品第六十六",
  "audio": "ch070.mp3",
- "duration": 173.468,
+ "duration": 173.508,
  "engine": "sapi",
  "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
  "blocks": [
@@ -301,9 +301,9 @@
    "sentences": [
     {
      "text": "明理謂之才，無悖謂之德，仰揆天度，俯察地數，中審人物，循之其生也全真，不可誡。",
-     "speech": null,
+     "speech": "明理謂之才，無悖謂之德，仰揆天度，俯察第數，中審人物，循之其生也全真，不可誡。",
      "start": 163.341,
-     "end": 172.868
+     "end": 172.908
     }
    ]
   }

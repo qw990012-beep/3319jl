@@ -3,7 +3,7 @@
  "id": 60,
  "title": "護法品第五十六",
  "audio": "ch060.mp3",
- "duration": 104.446,
+ "duration": 104.461,
  "engine": "sapi",
  "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
  "blocks": [
@@ -157,7 +157,7 @@
    "sentences": [
     {
      "text": "祖曰：博學者無需之財，雖富莫費；無需之言，雖閒莫談；無需之事，雖能莫為；無需之得，雖遇莫享。",
-     "speech": null,
+     "speech": "祖曰：博學者無需之財，雖富莫費；無需之言，雖閒莫談；無需之事，雖能莫為；無需之德，雖遇莫享。",
      "start": 84.287,
      "end": 95.494
     }
@@ -168,9 +168,9 @@
    "sentences": [
     {
      "text": "母曰：隨身一冊寶典，在之經驗所得，識字惟勤讀書，見性惟明心地。",
-     "speech": null,
+     "speech": "母曰：隨身一冊寶典，在之經驗所德，識字惟勤讀書，見性惟明心第。",
      "start": 96.094,
-     "end": 103.846
+     "end": 103.861
     }
    ]
   }
