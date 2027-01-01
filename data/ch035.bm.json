@@ -1,0 +1,577 @@
+{
+ "order": 31,
+ "id": 35,
+ "title": "一指禪機品第三十一",
+ "audio": "ch035.bm.mp3",
+ "duration": 365.92,
+ "engine": "bluemagpie-v2",
+ "voice": "嚴肅低沉",
+ "lang": "bm",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一指禪機品第三十一",
+     "speech": null,
+     "start": 0.0,
+     "end": 3.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時大眾明徹玄機，心燈明照，復由道長鶴生為上首，石喜雀、蘇鳴東、陳連貴，尤其祿等十有九眾，晉謁祖師於燕南圓妙叢林中，祖師升座，天龍八部，諸天神聖護壇。",
+     "speech": "時大眾明徹玄機，心燈明照，復由道掌鶴生為上首，石喜雀、蘇鳴東、陳連貴，尤其祿等十有九眾，晉謁祖師於燕南圓妙叢林中，祖師升座，天龍八部，諸天神聖護壇。",
+     "start": 4.0,
+     "end": 29.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：佛子覺也，不遠千里而來，為生死事大，喜雀入室，歷盡千辛，倦鳥歸巢，祖師印證，終得入室也。",
+     "speech": null,
+     "start": 30.26,
+     "end": 45.1
+    },
+    {
+     "text": "脊椎骨疾雖苦，不亦樂乎！",
+     "speech": null,
+     "start": 45.4,
+     "end": 48.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "來者諸子未審帶來何物？",
+     "speech": null,
+     "start": 49.56,
+     "end": 52.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：隨師一片誠心。",
+     "speech": null,
+     "start": 53.54,
+     "end": 57.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "貴曰：一物無帶耳！",
+     "speech": null,
+     "start": 57.94,
+     "end": 60.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：無有一物者誰聞誰答，心法無可印證耳！",
+     "speech": null,
+     "start": 61.02,
+     "end": 67.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：是人本心本性，西來之意。",
+     "speech": null,
+     "start": 68.02,
+     "end": 72.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：性能言語否？",
+     "speech": null,
+     "start": 73.5,
+     "end": 76.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：能。",
+     "speech": null,
+     "start": 76.82,
+     "end": 78.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：啞子有性，不能言語者何以故？",
+     "speech": null,
+     "start": 79.4,
+     "end": 83.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東：語塞。",
+     "speech": null,
+     "start": 84.62,
+     "end": 86.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：聞之與答者，莫非天地共流通之本然耳！",
+     "speech": null,
+     "start": 87.12,
+     "end": 93.74
+    },
+    {
+     "text": "非則師生道絕。",
+     "speech": null,
+     "start": 94.04,
+     "end": 96.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，天運道運如何？",
+     "speech": null,
+     "start": 97.38,
+     "end": 101.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：天運火風鼎，道運地天泰。",
+     "speech": "眾曰：天運火風鼎，道運第天泰。",
+     "start": 102.16,
+     "end": 107.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：火風鼎象何謂？",
+     "speech": null,
+     "start": 108.16,
+     "end": 111.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：以木巽火，烹飪也，聖人烹以享上帝，而大烹以養聖賢。",
+     "speech": null,
+     "start": 112.18,
+     "end": 121.9
+    },
+    {
+     "text": "象則木上有火，君子以正位凝命。",
+     "speech": null,
+     "start": 122.2,
+     "end": 127.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：非結實者不足烹也。",
+     "speech": null,
+     "start": 128.04,
+     "end": 131.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，六十鼎運，初運何謂？",
+     "speech": null,
+     "start": 132.36,
+     "end": 137.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：火天大有。",
+     "speech": null,
+     "start": 137.74,
+     "end": 140.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：大有者柔得尊位也。",
+     "speech": null,
+     "start": 141.38,
+     "end": 145.46
+    },
+    {
+     "text": "修子識透天時，罵不還口，打不還手，則柔可以制剛矣！",
+     "speech": null,
+     "start": 145.76,
+     "end": 153.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：柔發本然，非心機用柔，可以天地同德，故得尊位者不假造作耳！",
+     "speech": null,
+     "start": 154.0,
+     "end": 163.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：三盤弟子，一貫柔弱，讓其樂意，大有十年，過則風波自息。",
+     "speech": null,
+     "start": 164.66,
+     "end": 174.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，一指何義？",
+     "speech": null,
+     "start": 175.64,
+     "end": 178.98
+    },
+    {
+     "text": "當道師不可不明。",
+     "speech": null,
+     "start": 179.28,
+     "end": 181.44
+    },
+    {
+     "text": "不知義則不知命，不知命無以為君子，君子猶遠，聖賢更遠也。",
+     "speech": null,
+     "start": 181.74,
+     "end": 190.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾道來：",
+     "speech": null,
+     "start": 191.42,
+     "end": 193.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一、指其本然面目點。",
+     "speech": null,
+     "start": 194.02,
+     "end": 196.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二、指其虛空同體點。",
+     "speech": null,
+     "start": 197.42,
+     "end": 200.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三、指其虛空同用點。",
+     "speech": null,
+     "start": 201.32,
+     "end": 204.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "四、指其至尊至聖點。",
+     "speech": null,
+     "start": 205.32,
+     "end": 208.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五、指其本然良心點。",
+     "speech": null,
+     "start": 209.3,
+     "end": 212.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "六、指其妙相莊嚴點。",
+     "speech": null,
+     "start": 213.1,
+     "end": 216.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "七、指其萬彙造化點。",
+     "speech": null,
+     "start": 216.7,
+     "end": 219.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "八、指其萬善自然點。",
+     "speech": null,
+     "start": 220.5,
+     "end": 223.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "九、指其三天依止點。",
+     "speech": null,
+     "start": 224.42,
+     "end": 227.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "十、指其迴向有情點。",
+     "speech": null,
+     "start": 228.3,
+     "end": 231.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一指十點明者明乎陰陽，可以見性，陰陽之謂道，二五也。",
+     "speech": null,
+     "start": 232.28,
+     "end": 241.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地萬物出乎二五，陽五陰五，河洛象之，聖人則之。",
+     "speech": null,
+     "start": 242.24,
+     "end": 251.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "陽一三五七九，陰二四六八十，交錯萬物生焉。",
+     "speech": null,
+     "start": 251.88,
+     "end": 258.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "兩者天地也，萬物之母也，一而二，二而三，三則二，二則一耳！",
+     "speech": null,
+     "start": 259.24,
+     "end": 269.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明此一用此一者，名聖神仙佛。",
+     "speech": null,
+     "start": 270.06,
+     "end": 274.58
+    },
+    {
+     "text": "明此一則明二，明一二則明三，神仙也。",
+     "speech": null,
+     "start": 274.88,
+     "end": 280.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二五相交鉛汞相投，凝結一點玄關也。",
+     "speech": null,
+     "start": 281.38,
+     "end": 286.7
+    },
+    {
+     "text": "陽二十有五，陰三十，交錯生生不息，化育萬物，長養萬物，無有名言，聖人立名。",
+     "speech": null,
+     "start": 287.0,
+     "end": 299.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道師一指竅妙，玄關竅，神仙府，舍衛城，至善地，玉皇宮，紫峯閣。",
+     "speech": null,
+     "start": 299.72,
+     "end": 309.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二十有五之中一點真氣，氣之中一點真理是謂神，三十之中一點真氣，氣之中一點真理是謂鬼，鬼神之德，二五絪縕，性命之源，萬物之母。",
+     "speech": null,
+     "start": 310.6,
+     "end": 329.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天五地五，土立其中，四方皆全，陰陽所立，五行之神也。",
+     "speech": null,
+     "start": 330.5,
+     "end": 338.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "五行流乎身為五臟，一指竅妙，大者察乎天地，小者返觀自照，大道明矣！",
+     "speech": null,
+     "start": 339.54,
+     "end": 350.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明此一者莫執乎此一，迴向有情，同了此一，勿縛此一乎！",
+     "speech": "明此一者莫執乎此一，迴向有情，同了此一，勿扶此一乎！",
+     "start": 351.38,
+     "end": 359.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾明悟一指，皆大歡喜，作禮謝恩。",
+     "speech": null,
+     "start": 360.5,
+     "end": 365.22
+    }
+   ]
+  }
+ ]
+}

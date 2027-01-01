@@ -1,0 +1,461 @@
+{
+ "order": 34,
+ "id": 38,
+ "title": "觀音品第三十四",
+ "audio": "ch038.bm.mp3",
+ "duration": 344.4,
+ "engine": "bluemagpie-v2",
+ "voice": "嚴肅低沉",
+ "lang": "bm",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "觀音品第三十四",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是時師母升座，告眾曰：南海佛母千百億化身，大威神力，遊此娑婆世界，為眾生說法，以方便之力，觀其音聲，度其苦厄，故曰：觀世音菩薩摩訶薩，為眾生作歸依，故稱佛母。",
+     "speech": null,
+     "start": 3.56,
+     "end": 29.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三盤佛母，尋聲救苦，隨緣現身度眾，隨類化身度眾，每現方便之力，度脫苦厄。",
+     "speech": null,
+     "start": 29.9,
+     "end": 42.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "甚以天、龍、夜叉、乾闥婆、阿修羅、迦樓羅、緊那羅、摩睺羅伽、人、非人等身，亦現等身，為之說法度化，故謗之由生也。",
+     "speech": null,
+     "start": 42.72,
+     "end": 61.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "所以謗者，愈成所度對象，是故中一坤記，萬八叩首，願今生辦開天道，三盤不成，願肉身供佛，焚身以謝罪，母之願也。",
+     "speech": null,
+     "start": 61.94,
+     "end": 80.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天道性理真傳，祖師聖脈延續，錦囊戳記，早有天定，歷代師承道運，絲毫不謬。",
+     "speech": null,
+     "start": 80.8,
+     "end": 92.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "法會之前，蚊蟲惡襲，打也不忍，放之又癢，矛盾之心，以何作題，諸子如何？",
+     "speech": null,
+     "start": 93.54,
+     "end": 104.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾不會，恐懼心法隱藏，不得其門而入，眾答不一，心有所恐懼，故不得其正耳！",
+     "speech": null,
+     "start": 105.68,
+     "end": 115.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：以觀音作題矣！",
+     "speech": null,
+     "start": 116.4,
+     "end": 119.72
+    },
+    {
+     "text": "觀音者慈悲也，仁之性也，是仁者成佛之母，修子能復其性，則名自性觀音。",
+     "speech": null,
+     "start": 120.02,
+     "end": 131.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸眾，畜生仁否？",
+     "speech": null,
+     "start": 131.72,
+     "end": 135.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：唯人能踐仁以知天，畜生不能也。",
+     "speech": null,
+     "start": 135.82,
+     "end": 141.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：蚊蟲仁否？",
+     "speech": null,
+     "start": 142.48,
+     "end": 145.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：仁。",
+     "speech": null,
+     "start": 146.0,
+     "end": 148.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：仁也其用如何？",
+     "speech": null,
+     "start": 148.72,
+     "end": 152.62
+    },
+    {
+     "text": "鳴東！",
+     "speech": null,
+     "start": 152.92,
+     "end": 154.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東：吱唔其詞，眾也不一。",
+     "speech": null,
+     "start": 155.0,
+     "end": 158.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：其有生耳！",
+     "speech": null,
+     "start": 159.42,
+     "end": 162.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，虎狼仁乎？",
+     "speech": null,
+     "start": 162.96,
+     "end": 166.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：仁。",
+     "speech": null,
+     "start": 167.02,
+     "end": 169.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：仁何也？",
+     "speech": null,
+     "start": 169.78,
+     "end": 172.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾曰：虎狼有生，不食其子故仁。",
+     "speech": null,
+     "start": 172.84,
+     "end": 178.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：善哉！",
+     "speech": null,
+     "start": 178.88,
+     "end": 181.32
+    },
+    {
+     "text": "仁，萬類之性，虎狼蟒蛇不外，不得其教，不知傷人謂不仁， 若人不教，以為食肉之當然，是不現其仁耳。",
+     "speech": null,
+     "start": 181.62,
+     "end": 195.64
+    },
+    {
+     "text": "母子相親，仁之性也。",
+     "speech": null,
+     "start": 195.94,
+     "end": 199.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人之惡者，有甚於虎狼也，非人不仁，不得其教，不現仁性，若虎狼蟒蛇不教，不現其仁。",
+     "speech": null,
+     "start": 200.06,
+     "end": 212.42
+    },
+    {
+     "text": "蚊蟲傷人，非其不仁，不現其仁也；若人傷人，非人不仁，不現其仁耳！",
+     "speech": null,
+     "start": 212.72,
+     "end": 222.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸眾，關公仁乎？",
+     "speech": null,
+     "start": 223.54,
+     "end": 227.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：仁！",
+     "speech": null,
+     "start": 227.74,
+     "end": 229.76
+    },
+    {
+     "text": "除暴安良也。",
+     "speech": null,
+     "start": 230.06,
+     "end": 232.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：若東之於法庭，伸張正義耳！",
+     "speech": null,
+     "start": 232.72,
+     "end": 238.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：正義沙場，誅戮而無有敵心，故非不仁。",
+     "speech": null,
+     "start": 238.78,
+     "end": 245.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：若東之於法庭，雖判之罪而無敵心耳！",
+     "speech": null,
+     "start": 246.16,
+     "end": 252.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：為私而殺，為仁而誅，仁義殊別；聖人不仁，天地不仁，凡夫不仁，同殺不同道也。",
+     "speech": null,
+     "start": 253.66,
+     "end": 266.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天地不仁，聖人不仁，殺而成人；凡夫不仁，殺而害人，故同殺不同道。",
+     "speech": null,
+     "start": 267.3,
+     "end": 278.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：傷人害物之心，筆尖利而白刃不及，厲而核彈不及。",
+     "speech": null,
+     "start": 279.44,
+     "end": 288.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無有敵對之心，仁者無敵，無有親疏遠近，仁而不仁，名至仁。",
+     "speech": null,
+     "start": 288.72,
+     "end": 298.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：仁者無敵何謂？",
+     "speech": null,
+     "start": 298.8,
+     "end": 302.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "東曰：仁人心也，博施濟眾，反之敵人，則仁者無敵。",
+     "speech": null,
+     "start": 303.0,
+     "end": 310.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：為仁易，忘仁難，忘仁則仁不為，非不為，是以不立耳！",
+     "speech": null,
+     "start": 311.68,
+     "end": 321.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁立名於不仁，聖人強名。",
+     "speech": null,
+     "start": 321.74,
+     "end": 325.64
+    },
+    {
+     "text": "性之自然，非仁非不仁。",
+     "speech": null,
+     "start": 325.94,
+     "end": 329.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修子仁者無敵，辦道之謂行仁，既名行仁，則無有敵心。",
+     "speech": null,
+     "start": 330.02,
+     "end": 338.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾無不明悟，皆大歡喜，作禮謝恩。",
+     "speech": null,
+     "start": 339.04,
+     "end": 343.7
+    }
+   ]
+  }
+ ]
+}
