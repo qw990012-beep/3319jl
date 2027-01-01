@@ -3,7 +3,7 @@
  "id": 85,
  "title": "道賊品第八十一",
  "audio": "ch085.mp3",
- "duration": 314.543,
+ "duration": 314.548,
  "engine": "sapi",
  "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
  "blocks": [
@@ -401,9 +401,9 @@
    "sentences": [
     {
      "text": "坦蕩大道天堂路，夜臺一進失光明，為人所得天全，致用天行，不知是知也。",
-     "speech": null,
+     "speech": "坦蕩大道天堂路，夜臺一進失光明，為人所德天全，致用天行，不知是知也。",
      "start": 287.499,
-     "end": 295.965
+     "end": 295.97
     }
    ]
   },
@@ -413,20 +413,20 @@
     {
      "text": "文曰：顛沛順逆無有，道之志也。",
      "speech": null,
-     "start": 296.565,
-     "end": 300.57
+     "start": 296.57,
+     "end": 300.575
     },
     {
      "text": "明心合天，道之悟也。",
      "speech": null,
-     "start": 300.82,
-     "end": 303.774
+     "start": 300.825,
+     "end": 303.779
     },
     {
      "text": "佛聖痀僂，天之公道，樹木曲直，花卉隨色，一貫流行。",
      "speech": null,
-     "start": 304.024,
-     "end": 310.514
+     "start": 304.029,
+     "end": 310.519
     }
    ]
   },
@@ -436,8 +436,8 @@
     {
      "text": "眾皆法喜，作禮而退。",
      "speech": null,
-     "start": 311.114,
-     "end": 313.943
+     "start": 311.119,
+     "end": 313.948
     }
    ]
   }

@@ -1,0 +1,446 @@
+{
+ "order": 81,
+ "id": 85,
+ "title": "道賊品第八十一",
+ "audio": "ch085.bm.mp3",
+ "duration": 405.66,
+ "engine": "bluemagpie-v2",
+ "voice": "嚴肅低沉",
+ "lang": "bm",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道賊品第八十一",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "夫象外無言，眩惑習流如賊，翏翏舌耕若虎，鄉愿也。",
+     "speech": "夫象外無言，眩惑習流如賊，聊聊舌耕若虎，鄉愿也。",
+     "start": 3.22,
+     "end": 10.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坦坦大道，率行則是，遊冶不達，遇事生風，吹影法螺，若誘離鄉背井也。",
+     "speech": null,
+     "start": 11.42,
+     "end": 21.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "美之為美，吹竅定腦，海市蜃樓，味道遍地，陸地養魚，有違正命。",
+     "speech": null,
+     "start": 22.46,
+     "end": 32.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昔示大眾，在前之象便是道，障礙之事皆菩提。",
+     "speech": null,
+     "start": 32.92,
+     "end": 40.12
+    },
+    {
+     "text": "物臨天下，坦率流行，前後皆是，障礙亦是，明愚異之矣！",
+     "speech": null,
+     "start": 40.42,
+     "end": 49.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：師母巡視道務，印尼泗水行，護教行弒，謂其人拋道混濁，救之與！",
+     "speech": null,
+     "start": 49.78,
+     "end": 60.74
+    },
+    {
+     "text": "救之與！",
+     "speech": null,
+     "start": 61.04,
+     "end": 62.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今人形神不合，遊行不法於天，道之賊耳！",
+     "speech": null,
+     "start": 63.66,
+     "end": 70.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天之生物，常而不變之謂則，變而有常曰流行。",
+     "speech": null,
+     "start": 70.76,
+     "end": 77.3
+    },
+    {
+     "text": "異端於心謂邪心，動念於眼則邪見，於口謂妄言，於思則妄想，於身則邪行也。",
+     "speech": null,
+     "start": 77.6,
+     "end": 89.08
+    },
+    {
+     "text": "弒母者其心未之齊耳！",
+     "speech": null,
+     "start": 89.38,
+     "end": 92.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "未齊之心，利之於我曰慷慨浩然，不利我者曰席卷小人，故正命以齊之。",
+     "speech": null,
+     "start": 93.06,
+     "end": 103.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "印尼修子，心誠而未悟，開荒以齊之，蠻貊起步天之意。",
+     "speech": null,
+     "start": 104.5,
+     "end": 112.64
+    },
+    {
+     "text": "巴西雖遠，悟非者十萬億佛土，如慧拍胸為道，拯溺群生，死而後已，曲直隨性，聖教不敢欺。",
+     "speech": "巴西雖遠，悟非者十萬億佛度，如慧拍胸為道，拯溺群生，死而後已，曲直隨性，聖教不敢欺。",
+     "start": 112.94,
+     "end": 126.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "飯館饍訖，牙籤潔齒，易勤大笑，群眾隨笑，不笑不足以為道也。",
+     "speech": null,
+     "start": 127.12,
+     "end": 136.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "駿傑曰：當今之世道德廢有仁義，素口是非，齊之以道，授受者白衣蒼狗，云何？",
+     "speech": null,
+     "start": 137.64,
+     "end": 150.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修文曰：老圃黃花也。",
+     "speech": null,
+     "start": 150.7,
+     "end": 154.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：今者以景悅心，進退言財，汽車代步，皮囊幻相而致用古道者鮮矣！",
+     "speech": null,
+     "start": 154.94,
+     "end": 164.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傑曰：為學致用，為事致成，差別者有生而知之，學而知之，困而知之，云何？",
+     "speech": null,
+     "start": 165.56,
+     "end": 178.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：各植因果有異。",
+     "speech": null,
+     "start": 178.8,
+     "end": 181.9
+    },
+    {
+     "text": "時習為勤學性理，求知古道，朋友自遠方來，謂旁通佛道，溫故而知新。",
+     "speech": null,
+     "start": 182.2,
+     "end": 192.64
+    },
+    {
+     "text": "敏合性理，發而曰慧，其有生而知之，師訓而明者曰學而知之，遇境而明者曰困而知之，如是悟者其知一也。",
+     "speech": null,
+     "start": 192.94,
+     "end": 208.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "吾道西方十萬八千里，佛謂十萬億佛土，其遠以喻未悟也。",
+     "speech": "吾道西方十萬八千里，佛謂十萬億佛度，其遠以喻未悟也。",
+     "start": 209.5,
+     "end": 217.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師母晝寢起床，睜目己語，好睡呀！",
+     "speech": null,
+     "start": 218.46,
+     "end": 223.56
+    },
+    {
+     "text": "大臥三千載，沉睡若不足。",
+     "speech": null,
+     "start": 223.86,
+     "end": 227.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師聞之語，曰：觀蓮可代，其睡若不足耳！",
+     "speech": null,
+     "start": 228.34,
+     "end": 234.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：其性直也若瓜，大者若薯也。",
+     "speech": null,
+     "start": 235.32,
+     "end": 240.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：萬物隨性，無有造作耳！",
+     "speech": null,
+     "start": 241.68,
+     "end": 246.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "神不可見，瓜以直形之，薯以大形之，不測之神曰精，其精不見曰物，聖人明此。",
+     "speech": null,
+     "start": 246.86,
+     "end": 258.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "其物變常無盡而有其本，有想無象為一，一而二之謂炁，二而三謂象，三生萬物，循化有德，故聖人則之。",
+     "speech": null,
+     "start": 259.1,
+     "end": 274.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "愚婦點鈔，遍蓆皆是，累計不得，屢算屢紊；脫俗修道，心繫佛念，欲境愈熾。",
+     "speech": null,
+     "start": 275.52,
+     "end": 287.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文曰：佛聖氣涵萬有，冠蓋一切，眾生不及，故通達無礙，無所不知。",
+     "speech": null,
+     "start": 288.12,
+     "end": 297.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：蒼天法流，利益群生，有情難測法海，塞其有無，惟見端麗色相，無視真如法性。",
+     "speech": null,
+     "start": 298.34,
+     "end": 311.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地公道，聖佛不增，痀僂無減，清淨法身如是顯現，大地眾生皆佛。",
+     "speech": null,
+     "start": 312.06,
+     "end": 322.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛心心相傳，今有先得後修，先修後得兩義，若貨得於先，付款於後，亦有付款於先，得貨在後，是名佛印。",
+     "speech": null,
+     "start": 322.7,
+     "end": 338.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "西來意，一字無有，明者如如自性，佛經全假，故法筏也。",
+     "speech": null,
+     "start": 339.1,
+     "end": 347.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不悟如如實體名旁門，不行是混教，多端作惡謂道賊，攻乎異端，名邪教也。",
+     "speech": null,
+     "start": 348.4,
+     "end": 358.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天命佛聖，正教旁門，有名無實混教，道賊邪教，行是履非，惟人自擇。",
+     "speech": null,
+     "start": 359.06,
+     "end": 370.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "坦蕩大道天堂路，夜臺一進失光明，為人所得天全，致用天行，不知是知也。",
+     "speech": "坦蕩大道天堂路，夜臺一進失光明，為人所德天全，致用天行，不知是知也。",
+     "start": 371.18,
+     "end": 382.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文曰：顛沛順逆無有，道之志也。",
+     "speech": null,
+     "start": 382.76,
+     "end": 387.66
+    },
+    {
+     "text": "明心合天，道之悟也。",
+     "speech": null,
+     "start": 387.96,
+     "end": 391.66
+    },
+    {
+     "text": "佛聖痀僂，天之公道，樹木曲直，花卉隨色，一貫流行。",
+     "speech": null,
+     "start": 391.96,
+     "end": 400.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "眾皆法喜，作禮而退。",
+     "speech": null,
+     "start": 401.6,
+     "end": 404.96
+    }
+   ]
+  }
+ ]
+}

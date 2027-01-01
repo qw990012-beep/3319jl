@@ -1,0 +1,380 @@
+{
+ "order": 80,
+ "id": 84,
+ "title": "流行品第八十",
+ "audio": "ch084.bm.mp3",
+ "duration": 269.54,
+ "engine": "bluemagpie-v2",
+ "voice": "嚴肅低沉",
+ "lang": "bm",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "流行品第八十",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "行行重行行，躑躅股戰，才何可恃，祖師西來理氣象，問汝眸運，見者何人？",
+     "speech": null,
+     "start": 3.4,
+     "end": 14.32
+    },
+    {
+     "text": "祖師雙手拂拂，兩足蹠蹠，無言對蒼天。",
+     "speech": null,
+     "start": 14.62,
+     "end": 20.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "行腳僧人南北問，西來意如何？",
+     "speech": null,
+     "start": 21.14,
+     "end": 25.32
+    },
+    {
+     "text": "祖師聽也是，言亦不是，說啥？",
+     "speech": null,
+     "start": 25.62,
+     "end": 30.12
+    },
+    {
+     "text": "說啥？",
+     "speech": null,
+     "start": 30.42,
+     "end": 31.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "開荒度眾，開荒是誰？",
+     "speech": null,
+     "start": 32.56,
+     "end": 35.82
+    },
+    {
+     "text": "度眾是誰？",
+     "speech": null,
+     "start": 36.12,
+     "end": 37.92
+    },
+    {
+     "text": "印尼乎？",
+     "speech": null,
+     "start": 38.22,
+     "end": 39.66
+    },
+    {
+     "text": "人心乎？",
+     "speech": null,
+     "start": 39.96,
+     "end": 41.68
+    },
+    {
+     "text": "微礙我佛，見見若不見，西方十萬億佛土。",
+     "speech": "微礙我佛，見見若不見，西方十萬億佛度。",
+     "start": 41.98,
+     "end": 47.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "泯泯棼棼，以水然木，識心覓佛，若毒氣入口，無死亦害，欲求見性，不可能也。",
+     "speech": null,
+     "start": 48.16,
+     "end": 59.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "若有我相、人相、眾生相、壽者相，則以魔作真，能成佛道者無有是處。",
+     "speech": null,
+     "start": 60.1,
+     "end": 70.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時南北方微笑動土，洪駿傑、郭佳玲藍圖繪畫，駿傑長駐監工，陳銘顯東瀛入口機械挖土。",
+     "speech": null,
+     "start": 70.94,
+     "end": 83.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "淨蓮曰：甚深基礎，人臨失足危也。",
+     "speech": null,
+     "start": 84.6,
+     "end": 89.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：無妨，下淵而土在也。",
+     "speech": null,
+     "start": 90.56,
+     "end": 95.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "蓮曰：禪意否？",
+     "speech": null,
+     "start": 95.72,
+     "end": 98.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：老祖師土精子也。",
+     "speech": null,
+     "start": 99.0,
+     "end": 102.56
+    },
+    {
+     "text": "吾道一貫彌勒初祖，至今三祖，往後相續，無令斷絕。",
+     "speech": null,
+     "start": 102.86,
+     "end": 110.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傑曰：敢問祖師，往聖言道理一，羲聖則天明以作易，夫子五十以學易云何？",
+     "speech": null,
+     "start": 110.96,
+     "end": 121.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：犬吠火車，吳牛喘月，斷水以刀，今之未明以闡易，夫子不敢為，五十而知天命，無過學易耳！",
+     "speech": null,
+     "start": 122.6,
+     "end": 137.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "愚婦刨瓜，說是亦非，說非亦是，滅度一切眾生，便超塵界，悟則心地如然流行，迷時荒蕪心田，開荒則為盡眾生，歸類十種，則有無量無數眾生也。",
+     "speech": null,
+     "start": 137.92,
+     "end": 159.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "孕育之心，不棄積怨，卵生未度。",
+     "speech": null,
+     "start": 159.86,
+     "end": 164.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "攀坑之心，不棄爭端，胎生未度。",
+     "speech": null,
+     "start": 165.52,
+     "end": 170.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "流遷之心，不棄隨欲，濕生未度。",
+     "speech": null,
+     "start": 171.44,
+     "end": 176.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "幻境之心，不棄妄想，化生未度。",
+     "speech": null,
+     "start": 177.34,
+     "end": 182.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "色相之心，不棄有執，有色未度。",
+     "speech": null,
+     "start": 182.96,
+     "end": 187.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "離相之心，不棄空象，無色未度。",
+     "speech": null,
+     "start": 188.48,
+     "end": 193.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "功德之心，不棄動念，有想未度。",
+     "speech": null,
+     "start": 194.28,
+     "end": 199.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "空寂之心，不棄頑空，無想未度。",
+     "speech": null,
+     "start": 200.06,
+     "end": 204.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "滅法之心，不棄理法，非有想未度。",
+     "speech": null,
+     "start": 205.62,
+     "end": 211.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無無之心，不棄已棄，非無想未度。",
+     "speech": null,
+     "start": 211.8,
+     "end": 216.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "十種異生，修道不易棄，執小身大身不現，掃之滯之，旋旋轉轉，棄此滯彼，棄象滯氣，棄氣滯理，滯寂滯理，除粗惑細，除細惑微，去微滯玄，滌玄淨理，理淨於心而心不盡，祖師拂蹠看蒼天。",
+     "speech": null,
+     "start": 217.44,
+     "end": 246.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傑曰：道不可言，應無所住而生其心，隨順生心，名謂得道。",
+     "speech": null,
+     "start": 246.96,
+     "end": 256.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 256.92,
+     "end": 259.28
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 259.58,
+     "end": 261.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "傑曰：隨心理氣象，流行即是它。",
+     "speech": null,
+     "start": 261.7,
+     "end": 266.68
+    },
+    {
+     "text": "作禮而退。",
+     "speech": null,
+     "start": 266.98,
+     "end": 268.84
+    }
+   ]
+  }
+ ]
+}
