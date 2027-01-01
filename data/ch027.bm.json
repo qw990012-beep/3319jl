@@ -1,0 +1,1092 @@
+{
+ "order": 23,
+ "id": 27,
+ "title": "鼎泰法會品第二十三",
+ "audio": "ch027.bm.mp3",
+ "duration": 702.64,
+ "engine": "bluemagpie-v2",
+ "voice": "嚴肅低沉",
+ "lang": "bm",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎泰法會品第二十三",
+     "speech": null,
+     "start": 0.0,
+     "end": 3.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是時天運至鼎，道運至泰，歲次乙丑新正，道長鶴生、勝南、盈元、鼎強、德雄、福泰、振德等為上首，率眾晉謁三祖於廬撫樓林，伏受法旨，法會遂成。",
+     "speech": "是時天運至鼎，道運至泰，歲次乙丑新正，道掌鶴生、勝南、盈元、鼎強、德雄、福泰、振德等為上首，率眾晉謁三祖於廬撫樓林，伏受法旨，法會遂成。",
+     "start": 3.96,
+     "end": 27.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：",
+     "speech": null,
+     "start": 28.28,
+     "end": 29.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天時日日更　　鼎泰甲子明",
+     "speech": null,
+     "start": 30.36,
+     "end": 33.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "順天應時運　　九六入鼎烹",
+     "speech": null,
+     "start": 34.56,
+     "end": 38.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "隨吾同轉輪　　救劫化有情",
+     "speech": null,
+     "start": 39.4,
+     "end": 43.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "師徒隨機合　　攜手辦末程",
+     "speech": null,
+     "start": 44.04,
+     "end": 48.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "為證心法，欲諸子作答為師所問。",
+     "speech": null,
+     "start": 48.8,
+     "end": 53.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "何謂真修假修？",
+     "speech": null,
+     "start": 54.06,
+     "end": 56.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勝南曰：真則合天明命運行，假則順人情流轉，故有真假。",
+     "speech": null,
+     "start": 57.12,
+     "end": 66.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德雄曰：達則無有真假，故不必修。",
+     "speech": null,
+     "start": 67.18,
+     "end": 72.5
+    },
+    {
+     "text": "修則滌除妄想，現乎如如面目，故假則有為之執行也。",
+     "speech": null,
+     "start": 72.8,
+     "end": 79.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 80.54,
+     "end": 82.9
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 83.2,
+     "end": 84.62
+    },
+    {
+     "text": "天下修子為修而招乎仁義道德者眾，若以仁義道德易性耳，莫不繩於仁義道德之縛，將仁義道德死於仁義道德也。",
+     "speech": "天下修子為修而招乎仁義道德者眾，若以仁義道德易性耳，莫不繩於仁義道德之扶，將仁義道德死於仁義道德也。",
+     "start": 84.92,
+     "end": 99.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不絕仁義之心，無有超生之道。",
+     "speech": null,
+     "start": 100.66,
+     "end": 104.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不絕超生之心，不見自然天性。",
+     "speech": null,
+     "start": 105.58,
+     "end": 110.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不絕善性之心，不入涅槃之道。",
+     "speech": null,
+     "start": 110.84,
+     "end": 115.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "為仁義而說仁義，非仁義；為超生而說超生，非超生。",
+     "speech": null,
+     "start": 116.02,
+     "end": 123.32
+    },
+    {
+     "text": "故勿死於仁義，勿死於超生，無有仁義，更無有罪惡，無有超生，更無有下墜也。",
+     "speech": null,
+     "start": 123.62,
+     "end": 134.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 134.78,
+     "end": 136.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "率性直流暢　　動靜若不智",
+     "speech": null,
+     "start": 137.38,
+     "end": 141.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "沒有仁義在　　自然超生死",
+     "speech": null,
+     "start": 141.96,
+     "end": 145.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "驅心執諸行　　發心從有以",
+     "speech": null,
+     "start": 146.38,
+     "end": 151.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "行善功德建　　輪迴生死子",
+     "speech": null,
+     "start": 151.82,
+     "end": 156.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：諸子平心靜氣，如是返照本來若何？",
+     "speech": null,
+     "start": 156.8,
+     "end": 163.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "南曰：形無其形，故形不成；聲無其聲，故聲不明。",
+     "speech": null,
+     "start": 164.08,
+     "end": 170.38
+    },
+    {
+     "text": "語以圓陀光灼，說是似非，仰之彌高，鑽之彌堅，瞻之在前，忽焉在後，今之語也，似佛說佛，似性言性耳！",
+     "speech": null,
+     "start": 170.68,
+     "end": 187.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "盈元曰：仁義道德良心。",
+     "speech": null,
+     "start": 187.88,
+     "end": 192.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：師母所出，弟子所答則是。",
+     "speech": null,
+     "start": 192.78,
+     "end": 197.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "樹仁曰：母之所問，眾子所答，聽者言者，思者應者，返照者迴光者也。",
+     "speech": null,
+     "start": 198.56,
+     "end": 209.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：上乘者下乘者，悟者覺者，如是所出者也。",
+     "speech": null,
+     "start": 209.92,
+     "end": 218.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "性本自然，修子滯於仁義，則廢仁義，猶遠仁義也。",
+     "speech": null,
+     "start": 218.84,
+     "end": 226.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "倡乎仁義，率乎仁義，若陷蒼生淪於仁義之憯毒乎，故有輪迴。",
+     "speech": null,
+     "start": 226.86,
+     "end": 235.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "返樸天性之自然，若乎絕仁棄義；般若波羅密，若乎絕巧棄知。",
+     "speech": "返樸天性之自然，若乎絕仁棄義；鉢惹波羅密，若乎絕巧棄知。",
+     "start": 236.42,
+     "end": 246.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁義是托非仁義而立名，加乎仁義，若擊鼓以逮賊子者也，聲大賊子遠矣！",
+     "speech": null,
+     "start": 247.18,
+     "end": 257.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白人之白，非沐浴而白，黑人之黑，非染黔而黑，黑白自樸也，猶性自樸，非仁義可束縛耳！",
+     "speech": "白人之白，非沐浴而白，黑人之黑，非染黔而黑，黑白自樸也，猶性自樸，非仁義可束扶耳！",
+     "start": 257.92,
+     "end": 270.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖為凡夫而立名，佛為眾生而立名，托語以明聖佛，假托仁義以明自性乎！",
+     "speech": null,
+     "start": 271.38,
+     "end": 282.14
+    },
+    {
+     "text": "加乎仁義，即非自性仁義也。",
+     "speech": null,
+     "start": 282.44,
+     "end": 286.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，如何超生了死？",
+     "speech": "復問諸子，如何超生暸死？",
+     "start": 287.02,
+     "end": 291.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎勝曰：為人之超生了死，則自己超生了死。",
+     "speech": "鼎勝曰：為人之超生暸死，則自己超生暸死。",
+     "start": 291.76,
+     "end": 298.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：有為人之念，有為己之念，相去若何？",
+     "speech": null,
+     "start": 299.02,
+     "end": 305.36
+    },
+    {
+     "text": "仍不脫生死耳！",
+     "speech": null,
+     "start": 305.66,
+     "end": 307.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "南曰：不造生死業。",
+     "speech": null,
+     "start": 308.56,
+     "end": 311.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：不造生死業，猶有不造生死念耳！",
+     "speech": null,
+     "start": 312.52,
+     "end": 318.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎強曰：怕死非不死，怕生非不生，生死無干而不造生死業。",
+     "speech": null,
+     "start": 319.06,
+     "end": 328.22
+    },
+    {
+     "text": "佛之來去如是自然，若無有來去，是故生死無干。",
+     "speech": null,
+     "start": 328.52,
+     "end": 334.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：佛為眾生而生，為眾生而死，生若天地運行，動靜順時無心，不為福，不為禍，生死無干，若祖乎，若嬰兒乎。",
+     "speech": null,
+     "start": 335.64,
+     "end": 352.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，誰與汝親？",
+     "speech": null,
+     "start": 353.06,
+     "end": 356.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "南曰：父母與師尊師母。",
+     "speech": null,
+     "start": 356.96,
+     "end": 360.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是著我相、人相、眾生相、壽者相。",
+     "speech": "母曰：是啄我相、人相、眾生相、壽者相。",
+     "start": 361.48,
+     "end": 367.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鶴生曰：道親，兄弟，父母。",
+     "speech": null,
+     "start": 368.4,
+     "end": 373.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是著我相、人相、眾生相、壽者相。",
+     "speech": "母曰：是啄我相、人相、眾生相、壽者相。",
+     "start": 373.88,
+     "end": 380.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "強曰：自己良心最親。",
+     "speech": null,
+     "start": 380.8,
+     "end": 384.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是著我相、人相、眾生相、壽者相。",
+     "speech": "母曰：是啄我相、人相、眾生相、壽者相。",
+     "start": 384.9,
+     "end": 391.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "振德曰：自己是親。",
+     "speech": null,
+     "start": 391.82,
+     "end": 394.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是著我相、人相、眾生相、壽者相。",
+     "speech": "母曰：是啄我相、人相、眾生相、壽者相。",
+     "start": 395.54,
+     "end": 401.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "福泰曰：自性。",
+     "speech": null,
+     "start": 402.46,
+     "end": 405.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是著我相、人相、眾生相、壽者相。",
+     "speech": "母曰：是啄我相、人相、眾生相、壽者相。",
+     "start": 405.8,
+     "end": 412.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "學恆曰：天地君親師。",
+     "speech": null,
+     "start": 412.72,
+     "end": 416.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是著我相、人相、眾生相、壽者相。",
+     "speech": "母曰：是啄我相、人相、眾生相、壽者相。",
+     "start": 417.0,
+     "end": 423.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "博文曰：天地萬物。",
+     "speech": null,
+     "start": 423.92,
+     "end": 427.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是著我相、人相、眾生相、壽者相。",
+     "speech": "母曰：是啄我相、人相、眾生相、壽者相。",
+     "start": 427.94,
+     "end": 434.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖德曰：老[[IMG:20191013180345_85800.gif]]娘。",
+     "speech": "聖德曰：老母娘。",
+     "start": 434.86,
+     "end": 437.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是著我相、人相、眾生相、壽者相。",
+     "speech": "母曰：是啄我相、人相、眾生相、壽者相。",
+     "start": 438.46,
+     "end": 444.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "賜昌曰：吾人本性。",
+     "speech": null,
+     "start": 445.38,
+     "end": 448.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是著我相、人相、眾生相、壽者相。",
+     "speech": "母曰：是啄我相、人相、眾生相、壽者相。",
+     "start": 449.26,
+     "end": 455.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勝曰：天地虛空。",
+     "speech": null,
+     "start": 456.18,
+     "end": 459.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：法會之成，非燈謎大會，莫執四相，莫執頑空。",
+     "speech": null,
+     "start": 460.02,
+     "end": 467.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "仁曰：犧牲己親，和光眾生為親。",
+     "speech": null,
+     "start": 468.48,
+     "end": 473.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：是著我相、人相、眾生相、壽者相。",
+     "speech": "母曰：是啄我相、人相、眾生相、壽者相。",
+     "start": 474.1,
+     "end": 480.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：道無親疏，聖人如是無有親疏，聖人無親為百姓之親，凡夫有親為父母子女之親。",
+     "speech": null,
+     "start": 481.02,
+     "end": 493.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：至仁無親，親非至仁，親則情之流動耳！",
+     "speech": null,
+     "start": 494.4,
+     "end": 500.94
+    },
+    {
+     "text": "非無親也，不獨親其親，不獨子其子也。",
+     "speech": null,
+     "start": 501.24,
+     "end": 506.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，何以修成天道？",
+     "speech": null,
+     "start": 507.06,
+     "end": 510.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明性曰：率性直流通。",
+     "speech": null,
+     "start": 511.58,
+     "end": 514.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鶴生曰：去却本來所無。",
+     "speech": null,
+     "start": 515.66,
+     "end": 519.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "博文曰：無為。",
+     "speech": "博文曰：無惟。",
+     "start": 519.98,
+     "end": 522.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "恆曰：不失自性光輝，則同天道。",
+     "speech": null,
+     "start": 523.44,
+     "end": 528.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖德曰：除去本來無，復其本來有。",
+     "speech": null,
+     "start": 529.58,
+     "end": 534.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "強曰：天道自然不必修，說修則不中，因有妄想心故有修，修則去却妄想心。",
+     "speech": null,
+     "start": 535.54,
+     "end": 546.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：人皆可為天，說修則不中用，不存其心，不養其性，動不塞其所由，則天道可以運行。",
+     "speech": null,
+     "start": 547.16,
+     "end": 560.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，何以治天下？",
+     "speech": null,
+     "start": 561.38,
+     "end": 564.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "南曰：動靜無邪則天下治，各自如是天下大治。",
+     "speech": null,
+     "start": 565.36,
+     "end": 572.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：人皆如是而不治天下，則天下治矣。",
+     "speech": null,
+     "start": 572.86,
+     "end": 579.26
+    },
+    {
+     "text": "人皆不治而天下大同矣。",
+     "speech": null,
+     "start": 579.56,
+     "end": 583.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，師尊師母誰大？",
+     "speech": null,
+     "start": 583.78,
+     "end": 587.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "元曰：同偉大。",
+     "speech": null,
+     "start": 588.46,
+     "end": 591.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "泰曰：師在前為天為大。",
+     "speech": null,
+     "start": 591.8,
+     "end": 595.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "性曰：日月並光，天地並育，因有眾生心故有大小。",
+     "speech": null,
+     "start": 596.34,
+     "end": 604.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "重剛曰：日月常明同為大。",
+     "speech": null,
+     "start": 604.78,
+     "end": 608.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：是法平等無有高下，察乎天地自有前後。",
+     "speech": null,
+     "start": 609.56,
+     "end": 616.76
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：如是！",
+     "speech": null,
+     "start": 617.46,
+     "end": 619.68
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 619.98,
+     "end": 621.4
+    },
+    {
+     "text": "性則平等無有高下，無有大小分別，職則有前後。",
+     "speech": null,
+     "start": 621.7,
+     "end": 629.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "復問諸子，享之於師者何？",
+     "speech": null,
+     "start": 629.76,
+     "end": 633.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雄曰：每見修子日有長大，明心見性。",
+     "speech": null,
+     "start": 634.26,
+     "end": 639.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：如是！",
+     "speech": null,
+     "start": 640.4,
+     "end": 642.62
+    },
+    {
+     "text": "如是！",
+     "speech": null,
+     "start": 642.92,
+     "end": 644.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：法會印證，非學之識，見性自可明心，明心自可見性。",
+     "speech": null,
+     "start": 645.04,
+     "end": 654.34
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "星洲諸子聞於何老，孫祖讚何老後來居上，一枝獨秀，此義明顯金線繼承。",
+     "speech": null,
+     "start": 655.04,
+     "end": 665.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "三盤祖師圓普出自何老後秀，故讚之何老後來居上。",
+     "speech": null,
+     "start": 665.92,
+     "end": 673.48
+    },
+    {
+     "text": "後秀繼祖位，承一指禪機，他組獨無，是謂一枝獨秀。",
+     "speech": null,
+     "start": 673.78,
+     "end": 681.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一天法會，神人合一，同沐天恩，大眾啟悟，還得本心，涕淚歡泣，不虛此生，有緣遇佛出世，群生之幸也。",
+     "speech": null,
+     "start": 682.24,
+     "end": 698.24
+    },
+    {
+     "text": "法會告成，百叩辭行。",
+     "speech": null,
+     "start": 698.54,
+     "end": 701.94
+    }
+   ]
+  }
+ ]
+}
