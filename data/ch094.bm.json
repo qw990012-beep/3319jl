@@ -1,0 +1,594 @@
+{
+ "order": 90,
+ "id": 94,
+ "title": "踹驚踹着品第九十",
+ "audio": "ch094.bm.mp3",
+ "duration": 445.52,
+ "engine": "bluemagpie-v2",
+ "voice": "嚴肅低沉",
+ "lang": "bm",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "踹驚踹着品第九十",
+     "speech": null,
+     "start": 0.0,
+     "end": 3.02
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是時萬彙見白，祖師率眾健身如常，由祖師堂上山，經休休亭，遶功德塔至文揚心齋。",
+     "speech": null,
+     "start": 3.72,
+     "end": 15.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "登高泛觀，山雲伴曦，青巒無間，遠近皆然。",
+     "speech": null,
+     "start": 16.5,
+     "end": 23.0
+    },
+    {
+     "text": "綠葉啣珠，遍地草露，天然營養液，造化神機也。",
+     "speech": null,
+     "start": 23.3,
+     "end": 30.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：心齋勝地非邪非正何須覓佛，茶道禪機誰假誰真如是圓融。",
+     "speech": null,
+     "start": 31.14,
+     "end": 40.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "行雲流水昆鳴茗味會心則已，蝶舞卉搖雁過長空觸目皆它。",
+     "speech": null,
+     "start": 41.52,
+     "end": 49.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：希有聖者，響矣！",
+     "speech": null,
+     "start": 50.42,
+     "end": 54.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：暖炎肅冽無息轉旋，生生隨性無盡。",
+     "speech": null,
+     "start": 55.06,
+     "end": 61.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人秉天全，至靈陰陽，若機心竊道，縱形橫做佛法，磨刀取利成禍，因因劫劫輪輪不滯，故心無所心，形質俱化，以復本然。",
+     "speech": null,
+     "start": 62.02,
+     "end": 80.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：不起妄想，不任欲念，何礙之有！",
+     "speech": null,
+     "start": 81.32,
+     "end": 86.4
+    },
+    {
+     "text": "如是心路不必要。",
+     "speech": null,
+     "start": 86.7,
+     "end": 89.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：環山晨運，護衛落後，疾所礙否？",
+     "speech": null,
+     "start": 90.08,
+     "end": 95.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "衛曰：是疾未癒。",
+     "speech": null,
+     "start": 96.16,
+     "end": 98.8
+    },
+    {
+     "text": "祖師堂前候師，不曉祖跡。",
+     "speech": null,
+     "start": 99.1,
+     "end": 103.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：來無影去無蹤乎！",
+     "speech": null,
+     "start": 103.88,
+     "end": 107.4
+    },
+    {
+     "text": "菩薩畏因，心智有漏，惟佛性自然，非不因果，順應而已。",
+     "speech": null,
+     "start": 107.7,
+     "end": 116.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雞卵密密有縫，若身怕疾，若事恐壞，若物將失，防不勝防，驚啥着啥！",
+     "speech": null,
+     "start": 116.86,
+     "end": 127.64
+    },
+    {
+     "text": "惠慈懼賬管，如何？",
+     "speech": null,
+     "start": 127.94,
+     "end": 130.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "慈曰：踹驚踹着。",
+     "speech": null,
+     "start": 131.64,
+     "end": 134.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 135.18,
+     "end": 137.54
+    },
+    {
+     "text": "踹驚踹着。",
+     "speech": null,
+     "start": 137.84,
+     "end": 139.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昔三國孔明祭燈，只怕魏延而已；護衛護師，只怕怠隙，今為疾隨師不着；驚食中葯，今為疾不吃不癒。",
+     "speech": null,
+     "start": 140.54,
+     "end": 154.9
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白雲曰：有驚有漏乎？",
+     "speech": null,
+     "start": 155.6,
+     "end": 158.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：煉佛中心，驚啥漏啥!愈是驚愈是遇着，無驚無着以至無漏也。",
+     "speech": null,
+     "start": 159.44,
+     "end": 169.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛身皆眼也，白雪！",
+     "speech": null,
+     "start": 170.02,
+     "end": 172.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪曰：",
+     "speech": null,
+     "start": 173.64,
+     "end": 175.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "老[[IMG:20191017153458_79706.gif]]娘      無處不在。",
+     "speech": "老母娘      無處不在。",
+     "start": 176.0,
+     "end": 178.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：欲無真善美，學無志不達，心不清莫非凍神，性遷離道，不見他，走出迷信，復見他。",
+     "speech": null,
+     "start": 179.44,
+     "end": 192.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天地真理，圓融者至聖；知而誠者聖，不及而誠者賢，不知而愚誠者君子，知真理而不誠者小人，知真理犯真理者魔鬼也。",
+     "speech": null,
+     "start": 193.08,
+     "end": 213.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "正德曰：常見鳥雀受農藥害命，未知生態遭失平衡否？",
+     "speech": null,
+     "start": 214.5,
+     "end": 222.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：大陸初期，為避荒飢鬧弄民生，力護農耕，故殲滅雀鳥絕患，絕患之患，蝗禍無天敵，四年顆粒無收；今文明慢性殺業，危乎！",
+     "speech": null,
+     "start": 222.88,
+     "end": 242.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：因果有報確真，輪迴不假，眾生弗信褻玩，自取滅亡。",
+     "speech": null,
+     "start": 242.82,
+     "end": 252.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "公道先求於己，勿求於人，業力無形隨身，心動於人，心欲更甚行為之惡，修者戒戒慎念，臨終不[[IMG:20191017153623_34635.jpg]]矣！",
+     "speech": "公道先求於己，勿求於人，業力無形隨身，心動於人，心欲更甚行為之惡，修者戒戒慎念，臨終不亂矣！",
+     "start": 252.8,
+     "end": 267.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "清泉為瓜搭棚曰：瓜棚固，上去摘瓜安全也。",
+     "speech": null,
+     "start": 268.28,
+     "end": 274.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：鴨母裝金，扁嘴看現現。",
+     "speech": null,
+     "start": 275.66,
+     "end": 280.62
+    },
+    {
+     "text": "棚下摘瓜，觀可知也，棚上摘瓜，顛倒天生矣！",
+     "speech": null,
+     "start": 280.92,
+     "end": 287.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪曰：吾表妹以為西瓜結於樹上，豈知生於地面。",
+     "speech": null,
+     "start": 288.24,
+     "end": 295.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：醫生諾平當維他命，差之遠矣！",
+     "speech": null,
+     "start": 295.94,
+     "end": 301.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：昔有一出家眾，責責於俗曰：吾等十數出家人，飲水此井，汝怎放魚以致失齋？",
+     "speech": null,
+     "start": 302.08,
+     "end": 314.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聰榮曰：是出家眾無明否！",
+     "speech": null,
+     "start": 315.36,
+     "end": 319.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "淨蓮曰：現有比丘尼云：禮佛唸經不惡口，罵人四字，阿彌陀佛。",
+     "speech": null,
+     "start": 319.82,
+     "end": 329.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "德曰：阿彌陀佛，冤枉乎！",
+     "speech": null,
+     "start": 330.3,
+     "end": 333.98
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：出家人口業，惡迷毒佛！",
+     "speech": null,
+     "start": 334.68,
+     "end": 339.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：開悟自然破除此障，己不墜，始可化眾。",
+     "speech": null,
+     "start": 339.94,
+     "end": 346.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：狗舍旁打噴嚏，大口吸入，其味不能禁，狗屎之味，好似有道。",
+     "speech": null,
+     "start": 346.98,
+     "end": 356.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪曰：白鴿翔空，止於古宮；緡蠻黃鳥，止於丘隅。",
+     "speech": null,
+     "start": 356.98,
+     "end": 364.76
+    },
+    {
+     "text": "如之何？",
+     "speech": null,
+     "start": 365.06,
+     "end": 367.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：其意云何？",
+     "speech": null,
+     "start": 367.82,
+     "end": 370.66
+    },
+    {
+     "text": "護衛！",
+     "speech": null,
+     "start": 370.96,
+     "end": 372.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "衛曰：京都為富有官賈所居，丘隅避之風雨，人而不知止於至善。",
+     "speech": null,
+     "start": 373.02,
+     "end": 382.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪曰：三嗅而作，別有所義否？",
+     "speech": null,
+     "start": 383.36,
+     "end": 388.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：止於丘隅，不離一指玄關；三嗅而作，莫非欲人尋回失道。",
+     "speech": null,
+     "start": 388.76,
+     "end": 397.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：斯時左道旁門，不中核心，雜貨雜陳，怕入輪迴，卻入輪迴。",
+     "speech": null,
+     "start": 398.58,
+     "end": 408.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修道勿寵聰明，真懺悔以至於無，放聲大哭是釋濁氣，含怨痛哭乃積濁氣也。",
+     "speech": null,
+     "start": 409.22,
+     "end": 420.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "菩薩眾生，所願所行，所驚所着各有不同。",
+     "speech": null,
+     "start": 421.54,
+     "end": 427.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：古聖人非道不傳，天下人好道，正道，謗道，聖人之道如是傳之。",
+     "speech": null,
+     "start": 428.42,
+     "end": 438.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾有悟，隨祖師入室，作禮還回本處。",
+     "speech": null,
+     "start": 439.3,
+     "end": 444.82
+    }
+   ]
+  }
+ ]
+}
