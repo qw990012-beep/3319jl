@@ -1,0 +1,526 @@
+{
+ "order": 72,
+ "id": 76,
+ "title": "鼎趾法會品第七十二",
+ "audio": "ch076.bm.mp3",
+ "duration": 413.2,
+ "engine": "bluemagpie-v2",
+ "voice": "嚴肅低沉",
+ "lang": "bm",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎趾法會品第七十二",
+     "speech": null,
+     "start": 0.0,
+     "end": 3.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時歲下元，六成己巳鼎趾，桂風知秋，是日也天清月盈，月圓人圓，三明四暗聖職人員大集合，盛況空前得未曾有，神人共聚通玄聖道院，祖師升座，法會遂成。",
+     "speech": null,
+     "start": 3.9,
+     "end": 27.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "梁麗玲、曾新彰首講學道心得，曰：人心若喻池水明月，無風則水映成影，去雲則皎潔當空。",
+     "speech": null,
+     "start": 28.26,
+     "end": 41.96
+    },
+    {
+     "text": "惜哉！",
+     "speech": null,
+     "start": 42.26,
+     "end": 43.78
+    },
+    {
+     "text": "人多不能率性，致浮雲蔽月，指亦不見明月。",
+     "speech": null,
+     "start": 44.08,
+     "end": 49.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：鼎趾法會，鼎運六十，屆動顛趾運數，七聖顛趾之證，師憂悅參半也。",
+     "speech": null,
+     "start": 50.66,
+     "end": 61.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "悅有七聖證果，憂有七聖考。",
+     "speech": null,
+     "start": 62.42,
+     "end": 66.76
+    },
+    {
+     "text": "七聖考智慧考，六至考，成道者菩薩，考道者菩薩，鼎趾顛，修子顛倒顛。",
+     "speech": null,
+     "start": 67.06,
+     "end": 77.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：萬教修子十字路口徘徊，吾子證果無漏有漏，成者汰者，是吾憂也。",
+     "speech": null,
+     "start": 78.44,
+     "end": 89.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天象乎！",
+     "speech": null,
+     "start": 89.96,
+     "end": 92.36
+    },
+    {
+     "text": "伯臨圍牆拆除，萬教修子人情圍牆可破，願下次法會更盛。",
+     "speech": null,
+     "start": 92.66,
+     "end": 101.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "莊子：天地運行，自然而得長久，生滅循環，五氣所推，農夫耕耘，豐穫與否，惟在有方，敗絮枝葉，礙幹生長，剪之去之，方有碩果。",
+     "speech": null,
+     "start": 101.78,
+     "end": 121.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "道之妙也不可言，不可說佛說，黃花翠竹，行雲流水，顯現是啥！",
+     "speech": null,
+     "start": 122.02,
+     "end": 131.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "敗絮枝葉，礙幹生長，如之何乎？",
+     "speech": null,
+     "start": 132.58,
+     "end": 136.92
+    },
+    {
+     "text": "張通金！",
+     "speech": null,
+     "start": 137.22,
+     "end": 138.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "金曰：昔弟子機器傷手，潰敗而去之，貴為身體髮膚如是去之，敗絮枝葉，既礙生長，亦當如是。",
+     "speech": null,
+     "start": 139.48,
+     "end": 153.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：鍾茂基，曾疾否？",
+     "speech": null,
+     "start": 154.36,
+     "end": 157.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "基曰：曾經感冒，而今已癒。",
+     "speech": null,
+     "start": 158.56,
+     "end": 162.78
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如何應化？",
+     "speech": null,
+     "start": 163.48,
+     "end": 165.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "基曰：服傷風克。",
+     "speech": null,
+     "start": 166.58,
+     "end": 169.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：何不放任自然？",
+     "speech": null,
+     "start": 170.2,
+     "end": 173.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "基曰：放任病菌傷身，若眾生不教社會危殆，服藥以借外力之緣滅菌，疾之應化，良相治民有方，聖人化人有道，國無不治，若良醫應化得當。",
+     "speech": null,
+     "start": 173.78,
+     "end": 193.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：如是！",
+     "speech": null,
+     "start": 194.58,
+     "end": 196.94
+    },
+    {
+     "text": "七聖果則七聖考。",
+     "speech": null,
+     "start": 197.24,
+     "end": 200.14
+    },
+    {
+     "text": "智慧考，六至考，滅菌之道也。",
+     "speech": null,
+     "start": 200.44,
+     "end": 205.32
+    },
+    {
+     "text": "成者成之，醫則醫之，不能者棄之，若敗絮枝葉也。",
+     "speech": null,
+     "start": 205.62,
+     "end": 212.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "文揚菩薩！",
+     "speech": null,
+     "start": 213.26,
+     "end": 215.06
+    },
+    {
+     "text": "所司何事？",
+     "speech": null,
+     "start": 215.36,
+     "end": 217.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "揚曰：罪犯審判工作。",
+     "speech": null,
+     "start": 217.96,
+     "end": 221.48
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：刑法之道莫非使民以善，惡者不敢為，王道者刑法之嚴是仁，是非分明，彰善癉惡也。",
+     "speech": null,
+     "start": 222.18,
+     "end": 234.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "寬恕惡人，對善殘忍，極刑之道在之不得已，若去敗絮枝葉耳！",
+     "speech": null,
+     "start": 235.34,
+     "end": 243.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地自然，萬彙生生，眾生悟之法之則名菩薩，菩薩若迷則是眾生，害之者魔鬼也。",
+     "speech": null,
+     "start": 244.34,
+     "end": 257.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天道於人本為主，而人反為客，於人於物不遺；曾新彰泡茶亦有道乎？",
+     "speech": null,
+     "start": 258.28,
+     "end": 268.8
+    },
+    {
+     "text": "若云茶道，春夏秋冬，因地種植，因時採收，沖泡得宜，莫不有道。",
+     "speech": null,
+     "start": 269.1,
+     "end": 279.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天之生物，同出於冥，至誠盈盈，各異於昭，鳥飛魚游，若知其神，則茶不外。",
+     "speech": null,
+     "start": 279.78,
+     "end": 291.04
+    },
+    {
+     "text": "修子若悟茶道，修辦亦若是。",
+     "speech": null,
+     "start": 291.34,
+     "end": 295.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鹿谷曾新彰！",
+     "speech": null,
+     "start": 296.12,
+     "end": 298.36
+    },
+    {
+     "text": "泡茶乎！",
+     "speech": null,
+     "start": 298.66,
+     "end": 300.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "新彰：反手撫摩茶壺。",
+     "speech": null,
+     "start": 300.84,
+     "end": 304.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：新彰！",
+     "speech": null,
+     "start": 305.14,
+     "end": 307.5
+    },
+    {
+     "text": "其意云何？",
+     "speech": null,
+     "start": 307.8,
+     "end": 309.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "彰曰：試水溫度。",
+     "speech": null,
+     "start": 310.62,
+     "end": 313.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：鳥飛魚游，悟者知之冥冥，反手撫摩，知水溫度，試者是啥！",
+     "speech": null,
+     "start": 313.98,
+     "end": 323.24
+    },
+    {
+     "text": "知者是啥！",
+     "speech": null,
+     "start": 323.54,
+     "end": 325.34
+    },
+    {
+     "text": "黃花翠竹，會心則道，行雲流水，觸目皆禪，如是乎！",
+     "speech": null,
+     "start": 325.64,
+     "end": 333.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "細察茶道，修道辦道亦若是，順時逆時，火候不同，上品下品有異，新彰！",
+     "speech": null,
+     "start": 333.84,
+     "end": 344.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "彰曰：採青二葉一心為上品，殺青醱酵，炒焙烘乾，乃是上乘工夫。",
+     "speech": null,
+     "start": 345.4,
+     "end": 355.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：若地天然，若大地眾生天真，度人求道如同採青，烘焙炒鼎為成全。",
+     "speech": "祖曰：若第天然，若大地眾生天真，度人求道如同採青，烘焙炒鼎為成全。",
+     "start": 356.62,
+     "end": 367.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "殺青去除青味，其意云何？",
+     "speech": null,
+     "start": 368.42,
+     "end": 372.5
+    },
+    {
+     "text": "文揚菩薩！",
+     "speech": null,
+     "start": 372.8,
+     "end": 374.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "揚曰：謂去雜念、妄想、不良習性也。",
+     "speech": null,
+     "start": 375.3,
+     "end": 380.68
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：醱酵以至擰實，若鼎烹修子，以養聖賢。",
+     "speech": null,
+     "start": 381.38,
+     "end": 388.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "春夏秋冬運行不息，天地之無心，順逆不悖，故不殆，動靜不勉，成道有餘。",
+     "speech": null,
+     "start": 389.0,
+     "end": 400.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "茶味不可說，非無味，天道不可說，非無道，知者自知，凡夫不可言，聖人不敢言。",
+     "speech": null,
+     "start": 401.0,
+     "end": 412.5
+    }
+   ]
+  }
+ ]
+}
