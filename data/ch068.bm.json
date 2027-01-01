@@ -1,0 +1,351 @@
+{
+ "order": 64,
+ "id": 68,
+ "title": "直道品第六十四",
+ "audio": "ch068.bm.mp3",
+ "duration": 305.74,
+ "engine": "bluemagpie-v2",
+ "voice": "嚴肅低沉",
+ "lang": "bm",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "直道品第六十四",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時鼎蓮長老院堯德宗美國道務區道師李本勇、邢小雪，請益道之沖氣以為和，儒之攘羊直道。",
+     "speech": "時鼎蓮掌老院堯德宗美國道務區道師李本勇、邢小雪，請益道之沖氣以為和，儒之攘羊直道。",
+     "start": 3.24,
+     "end": 15.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "勇曰：道生一，一生二，二生三，三生萬物，沖氣以為和。",
+     "speech": null,
+     "start": 16.52,
+     "end": 25.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "葉公語孔子曰：吾黨有直躬者，其父攘羊，而子證之。",
+     "speech": null,
+     "start": 26.0,
+     "end": 33.64
+    },
+    {
+     "text": "孔子曰：吾黨之直者異於是，父為子隱，子為父隱，直在其中矣！",
+     "speech": null,
+     "start": 33.94,
+     "end": 41.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "既異於是，何以言直，若以證之為直，其隱者何以為直！",
+     "speech": null,
+     "start": 42.66,
+     "end": 49.54
+    },
+    {
+     "text": "有違大義滅親乎？",
+     "speech": null,
+     "start": 49.84,
+     "end": 52.24
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道之生者，能，用以沖氣也。",
+     "speech": null,
+     "start": 52.94,
+     "end": 57.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "萬彙之本道之為道，萬象之元道之為一，萬物之母道之為二，鬼神之德也。",
+     "speech": null,
+     "start": 58.52,
+     "end": 69.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聽吾偈曰：",
+     "speech": null,
+     "start": 69.82,
+     "end": 71.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "一理統二氣       二氣貫五行",
+     "speech": null,
+     "start": 72.42,
+     "end": 76.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "沖氣鬼神動       氤氳萬物成",
+     "speech": null,
+     "start": 76.86,
+     "end": 80.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "萬物之熟，能，熟之沖氣，鬼神和之，萬物生之，以七沖氣，所以生化，異化，繁衍之道，生生不息以此。",
+     "speech": null,
+     "start": 81.3,
+     "end": 98.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "動物如是，沖氣動情，和之生生，天地之道如是乃成，夫婦之愚知也。",
+     "speech": null,
+     "start": 99.52,
+     "end": 111.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "葉公黨直，夫子黨直異於是，吾徒之直，亦異於是也。",
+     "speech": null,
+     "start": 111.74,
+     "end": 118.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "賢徒以為葉公之黨直為大義者，無有是處，大義取之不得已時也，故證之不可以為大義。",
+     "speech": null,
+     "start": 119.58,
+     "end": 130.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "證隱之直，實不可解為直道，如是者猶楚人刻舟求劍乎！",
+     "speech": null,
+     "start": 131.28,
+     "end": 138.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "涉江者其劍自舟中墜於水，遽契其舟曰：是吾劍之所從墜，舟止，從其所契者入水求之，舟已行矣，而劍不行，求劍若此，不亦惑乎！",
+     "speech": null,
+     "start": 139.28,
+     "end": 158.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二者之直，不亦惑乎！",
+     "speech": null,
+     "start": 159.16,
+     "end": 162.06
+    },
+    {
+     "text": "故二者之直不智，賢徒之直，文之境轉也。",
+     "speech": null,
+     "start": 162.36,
+     "end": 168.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "其父攘羊，而子證之，若宣揚親長之過，子為父隱，若掩抑親長之罪乎！",
+     "speech": null,
+     "start": 169.08,
+     "end": 178.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "二者可以言直，不智之直，不足以言直道，故當不義。",
+     "speech": null,
+     "start": 179.24,
+     "end": 186.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "安親之道，養子之道，非以證隱，貪婪為禍害之源，故子不可以不諍於父，父不可以不教於子，攘還其所攘，不亦已矣！",
+     "speech": null,
+     "start": 187.08,
+     "end": 202.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天地自然，無有直道，有曲故。",
+     "speech": null,
+     "start": 203.16,
+     "end": 207.8
+    },
+    {
+     "text": "直從曲出，是從非現，正從邪辨，智從愚見，聖人出，有大偽故也。",
+     "speech": null,
+     "start": 208.1,
+     "end": 219.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "今之修者落於曲直正邪之中，落於智愚聖凡之輪盤，為前所養，以所養害所養，所以不見天心，直也。",
+     "speech": null,
+     "start": 220.3,
+     "end": 234.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "執著前人為是，逃避自然，以滅真實，欲求成真，若楚人之刻舟求劍，不亦惑乎！",
+     "speech": null,
+     "start": 235.66,
+     "end": 246.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "昨日之紅花而今何在！",
+     "speech": null,
+     "start": 247.58,
+     "end": 251.02
+    },
+    {
+     "text": "今日之前昨天，今日之後明天，明日之後後天，前為今鏡，今則後鏡，何可不變！",
+     "speech": null,
+     "start": 251.32,
+     "end": 261.54
+    },
+    {
+     "text": "孫祖曰：變變變，不變怎麼辦！",
+     "speech": null,
+     "start": 261.84,
+     "end": 265.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "不可以所養害所養也。",
+     "speech": null,
+     "start": 266.66,
+     "end": 269.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人遺天道，非天道遺人，以惑解惑，滯於形迹。",
+     "speech": null,
+     "start": 270.12,
+     "end": 277.08
+    },
+    {
+     "text": "惟見古月照今人，未悟今人會古月，古道照我，我會古道，前人大德可懷，洞明借鏡可法，法古通今，即見爾我他古人。",
+     "speech": null,
+     "start": 277.38,
+     "end": 293.42
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "植物沖氣花開，和之結實，道盤延革若是，萬物無違，悠久之道。",
+     "speech": null,
+     "start": 294.12,
+     "end": 305.04
+    }
+   ]
+  }
+ ]
+}
