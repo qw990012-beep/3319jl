@@ -1,0 +1,725 @@
+{
+ "order": 88,
+ "id": 92,
+ "title": "羅鍋品第八十八",
+ "audio": "ch092.bm.mp3",
+ "duration": 604.8,
+ "engine": "bluemagpie-v2",
+ "voice": "嚴肅低沉",
+ "lang": "bm",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "羅鍋品第八十八",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "夫真性自美不為美，臧德不曰善，順性命常情，高下曲直不中尺規無違，自然流動，非理非律，以天之形，至真至善至美無所用，臨之無不用，不知是用也。",
+     "speech": null,
+     "start": 3.5,
+     "end": 25.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "時秋高清冷，萬物肅肅，木竹披金，大眾隨師晨運，由文揚心齋下文揚崎，果植花草列道，枯榮凝姿，怡怡然皆覆天露灑灑。",
+     "speech": null,
+     "start": 25.8,
+     "end": 44.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師佇階欣觀天品，曰：園丁不休息，其誰焉？",
+     "speech": null,
+     "start": 45.2,
+     "end": 52.12
+    },
+    {
+     "text": "宣化！",
+     "speech": null,
+     "start": 52.42,
+     "end": 53.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "化曰：天公流德乎！",
+     "speech": null,
+     "start": 54.52,
+     "end": 57.58
+    },
+    {
+     "text": "一枝草一點露，蝹痀食雙點露。",
+     "speech": null,
+     "start": 57.88,
+     "end": 62.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：其意云何？",
+     "speech": null,
+     "start": 62.96,
+     "end": 65.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "化曰：自然天保也。",
+     "speech": null,
+     "start": 66.5,
+     "end": 69.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "般若無心，處處如是心，覆載生機，形種隨演，無平等，不二仁乎！",
+     "speech": "鉢惹無心，處處如是心，覆載生機，形種隨演，無平等，不二仁乎！",
+     "start": 70.24,
+     "end": 80.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：萬物芸瓞，天地異育，大愛無私也，不棄弱，不貴強，微昆擬態，雪兔色白，如是天保也。",
+     "speech": null,
+     "start": 80.82,
+     "end": 94.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "過溝菜空心菜蕃蔓若賤，貧者粗糗藷蕹，不寒不燥足養，作動矻矻，長壽全生。",
+     "speech": null,
+     "start": 94.98,
+     "end": 106.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "化曰：天生人理治寰寓，有用無用分別，有平等乎！",
+     "speech": null,
+     "start": 107.16,
+     "end": 113.74
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：治世天子，參贊天地之仁者也。",
+     "speech": null,
+     "start": 114.44,
+     "end": 120.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "堯舜民主禪讓，懿風流然，蒸民秉彝不知有治，有道明君無道可施。",
+     "speech": null,
+     "start": 120.9,
+     "end": 130.5
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "化曰：歷史觀鑑，誠眾得眾，欲眾失眾，順天昌，逆天亡，王道霸道，失道之所由生乎！",
+     "speech": null,
+     "start": 131.2,
+     "end": 143.84
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：天地之間有桿秤也。",
+     "speech": null,
+     "start": 144.54,
+     "end": 148.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白雲曰：祖師堂觀劇宰相劉羅鍋，讌語：歷史不是歷史耶！",
+     "speech": null,
+     "start": 149.3,
+     "end": 157.58
+    },
+    {
+     "text": "半個昏君，忠奸如角力，人心善惡現公道乎？",
+     "speech": null,
+     "start": 157.88,
+     "end": 164.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "化曰：羅鍋者蝹痀也，背彎人不彎，入官正義才情，顯達一品無權耀，落貶抱關擊柝不折腰，富貴貧賤無干貞志，乾坤在背，天道好還乎！",
+     "speech": null,
+     "start": 164.86,
+     "end": 183.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：同道不同德，佛與眾生攸分，羅鍋之行，眾生當法式之。",
+     "speech": null,
+     "start": 184.36,
+     "end": 193.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：天下有羅鍋，大千有菩薩，幸耶？",
+     "speech": null,
+     "start": 194.4,
+     "end": 201.12
+    },
+    {
+     "text": "不幸耶？",
+     "speech": null,
+     "start": 201.42,
+     "end": 203.06
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "社鼠城狐慁世，害偏聽亂視，羅鍋殫智，愬愬履虎尾，諍諫全君德，忠君也。",
+     "speech": null,
+     "start": 203.76,
+     "end": 215.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "態臣憝骨鯁肉刺，白白布強染黑，讒君詔囹圄飲刃，隔夕首霜耳霿，愾所殺忠臣啊！",
+     "speech": null,
+     "start": 216.32,
+     "end": 227.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "公道結論，耳目評之不足乎？",
+     "speech": null,
+     "start": 228.36,
+     "end": 232.54
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：作戲悾看戲憨，看者誰？",
+     "speech": null,
+     "start": 233.24,
+     "end": 237.98
+    },
+    {
+     "text": "愾者誰？",
+     "speech": null,
+     "start": 238.28,
+     "end": 240.08
+    },
+    {
+     "text": "公道者誰？",
+     "speech": null,
+     "start": 240.38,
+     "end": 242.26
+    },
+    {
+     "text": "忠良見殺，身後不危也，惟所愾忠臣，莫非不放忠臣乎！",
+     "speech": null,
+     "start": 242.56,
+     "end": 251.0
+    },
+    {
+     "text": "無語問蒼天，問啥？",
+     "speech": null,
+     "start": 251.3,
+     "end": 254.26
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖人死生無憂，窮通為常，當利害不計，無己無功無名，毀陷無傷，寓冤於何！",
+     "speech": null,
+     "start": 254.96,
+     "end": 266.36
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "相界有甚難，大道無絕境。",
+     "speech": null,
+     "start": 267.06,
+     "end": 270.94
+    },
+    {
+     "text": "菩薩混世傳道，若爬須彌山，艱巨沾心故有漏，縱達山頂猶凡夫。",
+     "speech": null,
+     "start": 271.24,
+     "end": 280.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "化曰：象界陰陽對比生價值，忠奸善惡顯道德，順逆循環培人格。",
+     "speech": null,
+     "start": 281.66,
+     "end": 291.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "是道無邪，順逆不順逆也，精德後世遺方。",
+     "speech": null,
+     "start": 292.34,
+     "end": 298.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "非道用邪，慝玩蜂蠆，會算[[IMG:20240508222824_77143.png]]除，貪剽聚權財傾國，餘棺槨化之烏有，遺惡萬代掩鼻乎！",
+     "speech": "非道用邪，慝玩蜂蠆，會算廢除，貪剽聚權財傾國，餘棺槨化之烏有，遺惡萬代掩鼻乎！",
+     "start": 298.98,
+     "end": 311.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：弄權者若昔前人白膏說黑，後亦不違，上下相欺，鋤頭管畚箕。",
+     "speech": null,
+     "start": 311.98,
+     "end": 322.14
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "辦道不因天理，毛筆無毛，名實俱泯。",
+     "speech": null,
+     "start": 322.84,
+     "end": 328.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "正氣曰：大人有話，囝仔無話，愚忠乎？",
+     "speech": null,
+     "start": 329.08,
+     "end": 334.8
+    },
+    {
+     "text": "諫諒不得，失道矣！",
+     "speech": null,
+     "start": 335.1,
+     "end": 338.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "詳誠忠言非訐私，真心直達，正義不為正義行。",
+     "speech": null,
+     "start": 339.28,
+     "end": 346.16
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "白雪曰：憶昔祖示：事天至誠，事師至忠，事親至孝，事上至真，啟下至善，律己至嚴。",
+     "speech": null,
+     "start": 346.86,
+     "end": 360.56
+    },
+    {
+     "text": "如是人道通達乎？",
+     "speech": null,
+     "start": 360.86,
+     "end": 363.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：至者無可復加，是道非道，得道失道也。",
+     "speech": null,
+     "start": 364.32,
+     "end": 370.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪曰：在美晤史前人，其九七移民，謂濟佛耳語，離港道場，置產美方，自詡明心見性天耳通，若三盤真天命，佛必聲息，無聞是假，黃毛小兒，懂啥修道！",
+     "speech": null,
+     "start": 371.52,
+     "end": 394.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "正德噗哧曰：廣成子七歲，黃帝之師。",
+     "speech": null,
+     "start": 395.28,
+     "end": 400.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "化曰：菜頭擔去蕃薯市，似也！",
+     "speech": null,
+     "start": 401.58,
+     "end": 406.32
+    },
+    {
+     "text": "非矣。",
+     "speech": null,
+     "start": 406.62,
+     "end": 407.86
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：虛靈至寂，無文字語言，非高低長短波。",
+     "speech": null,
+     "start": 408.56,
+     "end": 415.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "佛耶？",
+     "speech": null,
+     "start": 416.26,
+     "end": 417.48
+    },
+    {
+     "text": "鬼耶？",
+     "speech": null,
+     "start": 417.78,
+     "end": 419.1
+    },
+    {
+     "text": "神耶？",
+     "speech": null,
+     "start": 419.4,
+     "end": 420.8
+    },
+    {
+     "text": "妄想耶？",
+     "speech": null,
+     "start": 421.1,
+     "end": 422.68
+    },
+    {
+     "text": "自心頻道感應之，毋執之修。",
+     "speech": null,
+     "start": 422.98,
+     "end": 427.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪曰：孔子謂敬鬼神而遠之，其無神論乎？",
+     "speech": null,
+     "start": 428.16,
+     "end": 434.0
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：非也，敬拜其德不迷信耳！",
+     "speech": null,
+     "start": 434.7,
+     "end": 439.64
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "憑佛造福，雕金立座，以佛媚佛者，圬墁身外道場，遺己心道場，若愚猴搬石頭，所務無功，累坐主人翁。",
+     "speech": null,
+     "start": 440.34,
+     "end": 454.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "故修道毋以天機，異端，顯化作成全。",
+     "speech": null,
+     "start": 455.3,
+     "end": 460.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "夫子六十耳順，粗細遠近聞言得旨，真理不奪，是非好惡不亂，莫非天耳通！",
+     "speech": null,
+     "start": 461.36,
+     "end": 472.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：大道絕聲色，修者遇境約心，德者行事無違，修辦圓性了命而已。",
+     "speech": null,
+     "start": 473.02,
+     "end": 483.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "達者惟乾乾行健，融彼天和，無話可說。",
+     "speech": null,
+     "start": 483.88,
+     "end": 489.22
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雪曰：昔一隱者穴居，修客若鳩來，其屢屢鵲讓不忤，沐雨披風再鑿，一日硍硍硜硜，豁然開悟，諸相解脫乎？",
+     "speech": null,
+     "start": 489.92,
+     "end": 505.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：若宣化菩薩可比！",
+     "speech": null,
+     "start": 506.4,
+     "end": 510.14
+    },
+    {
+     "text": "醬油借人搵，連碟被捧走。",
+     "speech": null,
+     "start": 510.44,
+     "end": 514.34
+    },
+    {
+     "text": "道場誰有誰不有，大事因緣共辦，本無道場，三天循律自軌也。",
+     "speech": null,
+     "start": 514.64,
+     "end": 523.62
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "雲曰：菩薩無所有，宣化為父，無眷嗣，無戚族，無親全是親，錙銖大若聖母峰，道費信信無再思，隨師轉輪若此，天下譏傻也。",
+     "speech": null,
+     "start": 524.32,
+     "end": 543.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "化曰：吾師傻瓜公會會長也。",
+     "speech": null,
+     "start": 543.88,
+     "end": 547.92
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "善傻者不忒，大智者若愚，天公疼愚人乎！",
+     "speech": null,
+     "start": 548.62,
+     "end": 555.04
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：生死事大事小，入世流使命承擔，遠見，果斷，握機，認真，持恆，成功五大，力徹群生之超生了死，非有為之聖，非無為之跡，性命無違，道德自如也。",
+     "speech": "祖曰：生死事大事小，入世流使命承擔，遠見，果斷，握機，認真，持恆，成功五大，力徹群生之超生暸死，非有為之聖，非無惟之跡，性命無違，道德自如也。",
+     "start": 555.74,
+     "end": 578.56
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "上天公道，不夸公道，誠者莫住公道。",
+     "speech": null,
+     "start": 579.26,
+     "end": 585.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無諸識心，也無諸真心，因果三世參織全自動，輸贏何必問！",
+     "speech": null,
+     "start": 585.9,
+     "end": 594.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "大眾聞法有悟，如是乞，如是施，各歸本位，作禮而退。",
+     "speech": null,
+     "start": 595.4,
+     "end": 604.1
+    }
+   ]
+  }
+ ]
+}
