@@ -1,5 +1,5 @@
 {
- "version": "2026-12-31T22:22:09",
+ "version": "2027-01-01T17:55:46",
  "chapters": [
   {
    "order": 1,
@@ -16,6 +16,13 @@
     "duration": 480.0,
     "size": 2895345,
     "rev": "65ff5160324d"
+   },
+   "bm": {
+    "manifest": "ch003.bm.json",
+    "audio": "ch003.bm.mp3",
+    "duration": 468.94,
+    "size": 2828627,
+    "rev": "208bf1fe0ff8"
    }
   },
   {
@@ -24,15 +31,22 @@
    "title": "待時品第二",
    "audio": "ch006.mp3",
    "manifest": "ch006.json",
-   "duration": 119.247,
-   "size": 630892,
-   "rev": "84d24846f263",
+   "duration": 119.241,
+   "size": 719519,
+   "rev": "c61859d2d950",
    "tw": {
     "manifest": "ch006.tw.json",
     "audio": "ch006.tw.mp3",
     "duration": 165.82,
     "size": 998943,
     "rev": "02415d43b899"
+   },
+   "bm": {
+    "manifest": "ch006.bm.json",
+    "audio": "ch006.bm.mp3",
+    "duration": 158.36,
+    "size": 954332,
+    "rev": "384a79ac70e4"
    }
   },
   {
@@ -41,15 +55,22 @@
    "title": "開緣品第三",
    "audio": "ch007.mp3",
    "manifest": "ch007.json",
-   "duration": 140.354,
-   "size": 703177,
-   "rev": "f913c5aabb5b",
+   "duration": 140.218,
+   "size": 847474,
+   "rev": "3e7bb797afbe",
    "tw": {
     "manifest": "ch007.tw.json",
     "audio": "ch007.tw.mp3",
     "duration": 187.66,
     "size": 1131604,
     "rev": "6602280ac62b"
+   },
+   "bm": {
+    "manifest": "ch007.bm.json",
+    "audio": "ch007.bm.mp3",
+    "duration": 177.42,
+    "size": 1070892,
+    "rev": "08fc9d9dd58e"
    }
   },
   {
@@ -58,15 +79,22 @@
    "title": "道統品第四",
    "audio": "ch008.mp3",
    "manifest": "ch008.json",
-   "duration": 784.478,
-   "size": 3897185,
-   "rev": "b254452a9cf3",
+   "duration": 784.652,
+   "size": 4734713,
+   "rev": "c95a0d22f0ed",
    "tw": {
     "manifest": "ch008.tw.json",
     "audio": "ch008.tw.mp3",
     "duration": 1036.7,
     "size": 6246791,
     "rev": "fbd5e4a0e1bd"
+   },
+   "bm": {
+    "manifest": "ch008.bm.json",
+    "audio": "ch008.bm.mp3",
+    "duration": 974.64,
+    "size": 5874600,
+    "rev": "ccbb0df04bb3"
    }
   },
   {
@@ -75,15 +103,22 @@
    "title": "三寶品第五",
    "audio": "ch009.mp3",
    "manifest": "ch009.json",
-   "duration": 225.774,
-   "size": 1181154,
-   "rev": "19c96d186cbb",
+   "duration": 225.915,
+   "size": 1363738,
+   "rev": "7e8c00bb68c7",
    "tw": {
     "manifest": "ch009.tw.json",
     "audio": "ch009.tw.mp3",
     "duration": 308.02,
     "size": 1856284,
     "rev": "57b416df8cce"
+   },
+   "bm": {
+    "manifest": "ch009.bm.json",
+    "audio": "ch009.bm.mp3",
+    "duration": 291.38,
+    "size": 1756528,
+    "rev": "9dd47f6c3423"
    }
   },
   {
@@ -92,15 +127,22 @@
    "title": "三期品第六",
    "audio": "ch010.mp3",
    "manifest": "ch010.json",
-   "duration": 242.318,
-   "size": 1204319,
-   "rev": "e9068c5cb7a4",
+   "duration": 242.403,
+   "size": 1463962,
+   "rev": "7aab16d6d237",
    "tw": {
     "manifest": "ch010.tw.json",
     "audio": "ch010.tw.mp3",
     "duration": 322.84,
     "size": 1946346,
     "rev": "9f43b334dad3"
+   },
+   "bm": {
+    "manifest": "ch010.bm.json",
+    "audio": "ch010.bm.mp3",
+    "duration": 307.78,
+    "size": 1856334,
+    "rev": "c936d5d9a9ea"
    }
   },
   {
@@ -109,15 +151,22 @@
    "title": "生死品第七",
    "audio": "ch011.mp3",
    "manifest": "ch011.json",
-   "duration": 271.583,
-   "size": 1640008,
-   "rev": "161dd65ad930",
+   "duration": 272.086,
+   "size": 1642782,
+   "rev": "53eb5d8766ee",
    "tw": {
     "manifest": "ch011.tw.json",
     "audio": "ch011.tw.mp3",
     "duration": 373.7,
     "size": 2251721,
     "rev": "d27c050257ca"
+   },
+   "bm": {
+    "manifest": "ch011.bm.json",
+    "audio": "ch011.bm.mp3",
+    "duration": 357.54,
+    "size": 2155728,
+    "rev": "b7c4027fe072"
    }
   },
   {
@@ -126,15 +175,22 @@
    "title": "談心品第八",
    "audio": "ch012.mp3",
    "manifest": "ch012.json",
-   "duration": 206.821,
-   "size": 970704,
-   "rev": "74194bc6b43f",
+   "duration": 206.987,
+   "size": 1251158,
+   "rev": "7fc50ba59062",
    "tw": {
     "manifest": "ch012.tw.json",
     "audio": "ch012.tw.mp3",
     "duration": 256.74,
     "size": 1549704,
     "rev": "c0bdff1acd3b"
+   },
+   "bm": {
+    "manifest": "ch012.bm.json",
+    "audio": "ch012.bm.mp3",
+    "duration": 254.36,
+    "size": 1535502,
+    "rev": "24074ffc3925"
    }
   },
   {
@@ -143,15 +199,22 @@
    "title": "三心品第九",
    "audio": "ch013.mp3",
    "manifest": "ch013.json",
-   "duration": 222.468,
-   "size": 1139605,
-   "rev": "3d6c6d6bcaa9",
+   "duration": 222.449,
+   "size": 1342749,
+   "rev": "c12e634a04eb",
    "tw": {
     "manifest": "ch013.tw.json",
     "audio": "ch013.tw.mp3",
     "duration": 298.14,
     "size": 1796939,
     "rev": "3a7063e28ae6"
+   },
+   "bm": {
+    "manifest": "ch013.bm.json",
+    "audio": "ch013.bm.mp3",
+    "duration": 279.62,
+    "size": 1685959,
+    "rev": "75fcac5bf177"
    }
   },
   {
@@ -160,15 +223,22 @@
    "title": "三覺品第十",
    "audio": "ch014.mp3",
    "manifest": "ch014.json",
-   "duration": 146.863,
-   "size": 743623,
-   "rev": "225464093ea1",
+   "duration": 146.868,
+   "size": 886960,
+   "rev": "8490815de895",
    "tw": {
     "manifest": "ch014.tw.json",
     "audio": "ch014.tw.mp3",
     "duration": 190.46,
     "size": 1148514,
     "rev": "7aab33a36223"
+   },
+   "bm": {
+    "manifest": "ch014.bm.json",
+    "audio": "ch014.bm.mp3",
+    "duration": 190.02,
+    "size": 1146012,
+    "rev": "601864a74b5d"
    }
   },
   {
@@ -177,15 +247,22 @@
    "title": "天時品第十一",
    "audio": "ch015.mp3",
    "manifest": "ch015.json",
-   "duration": 505.972,
-   "size": 2542962,
-   "rev": "f569e9854609",
+   "duration": 506.067,
+   "size": 3055222,
+   "rev": "4dc6d4c8799e",
    "tw": {
     "manifest": "ch015.tw.json",
     "audio": "ch015.tw.mp3",
     "duration": 668.3,
     "size": 4027618,
     "rev": "029c218c3fa9"
+   },
+   "bm": {
+    "manifest": "ch015.bm.json",
+    "audio": "ch015.bm.mp3",
+    "duration": 660.98,
+    "size": 3984768,
+    "rev": "c1195af52ccd"
    }
   },
   {
@@ -194,15 +271,22 @@
    "title": "大衍品第十二",
    "audio": "ch016.mp3",
    "manifest": "ch016.json",
-   "duration": 575.548,
-   "size": 2884606,
-   "rev": "f5852b8f588f",
+   "duration": 575.522,
+   "size": 3475098,
+   "rev": "de54e17bca8f",
    "tw": {
     "manifest": "ch016.tw.json",
     "audio": "ch016.tw.mp3",
     "duration": 757.32,
     "size": 4565426,
     "rev": "88aaa4002e97"
+   },
+   "bm": {
+    "manifest": "ch016.bm.json",
+    "audio": "ch016.bm.mp3",
+    "duration": 750.72,
+    "size": 4526354,
+    "rev": "61af33e1ddf0"
    }
   },
   {
@@ -211,15 +295,22 @@
    "title": "出世品第十三",
    "audio": "ch017.mp3",
    "manifest": "ch017.json",
-   "duration": 523.728,
-   "size": 2635332,
-   "rev": "331b031bceb8",
+   "duration": 523.861,
+   "size": 3163483,
+   "rev": "f8dff6b77c23",
    "tw": {
     "manifest": "ch017.tw.json",
     "audio": "ch017.tw.mp3",
     "duration": 692.7,
     "size": 4176999,
     "rev": "990e79fa10f0"
+   },
+   "bm": {
+    "manifest": "ch017.bm.json",
+    "audio": "ch017.bm.mp3",
+    "duration": 671.4,
+    "size": 4048716,
+    "rev": "1f7d6048fc61"
    }
   },
   {
@@ -228,15 +319,22 @@
    "title": "禪語品第十四",
    "audio": "ch018.mp3",
    "manifest": "ch018.json",
-   "duration": 409.586,
-   "size": 2011279,
-   "rev": "2c6c59e86cf3",
+   "duration": 409.651,
+   "size": 2474669,
+   "rev": "1802f54f1446",
    "tw": {
     "manifest": "ch018.tw.json",
     "audio": "ch018.tw.mp3",
     "duration": 542.14,
     "size": 3269953,
     "rev": "5c2404a3006b"
+   },
+   "bm": {
+    "manifest": "ch018.bm.json",
+    "audio": "ch018.bm.mp3",
+    "duration": 519.68,
+    "size": 3134950,
+    "rev": "f0c15a72b5b7"
    }
   },
   {
@@ -246,14 +344,21 @@
    "audio": "ch019.mp3",
    "manifest": "ch019.json",
    "duration": 282.282,
-   "size": 1439512,
-   "rev": "5a1433071220",
+   "size": 1703894,
+   "rev": "afb53868120f",
    "tw": {
     "manifest": "ch019.tw.json",
     "audio": "ch019.tw.mp3",
     "duration": 376.6,
     "size": 2269749,
     "rev": "1eaf26aacf7e"
+   },
+   "bm": {
+    "manifest": "ch019.bm.json",
+    "audio": "ch019.bm.mp3",
+    "duration": 370.66,
+    "size": 2234286,
+    "rev": "9ff1dab1621c"
    }
   },
   {
@@ -262,15 +367,22 @@
    "title": "悟禪品第十六",
    "audio": "ch020.mp3",
    "manifest": "ch020.json",
-   "duration": 481.552,
-   "size": 2490990,
-   "rev": "c34f78190f73",
+   "duration": 481.643,
+   "size": 2906705,
+   "rev": "f77e73b49d31",
    "tw": {
     "manifest": "ch020.tw.json",
     "audio": "ch020.tw.mp3",
     "duration": 656.44,
     "size": 3954905,
     "rev": "b752bb08d43a"
+   },
+   "bm": {
+    "manifest": "ch020.bm.json",
+    "audio": "ch020.bm.mp3",
+    "duration": 624.7,
+    "size": 3765092,
+    "rev": "d04a148eb0f5"
    }
   },
   {
@@ -279,15 +391,22 @@
    "title": "性命品第十七",
    "audio": "ch021.mp3",
    "manifest": "ch021.json",
-   "duration": 350.346,
-   "size": 1746729,
-   "rev": "e945e1c14321",
+   "duration": 350.308,
+   "size": 2115009,
+   "rev": "027ee4327a2e",
    "tw": {
     "manifest": "ch021.tw.json",
     "audio": "ch021.tw.mp3",
     "duration": 470.02,
     "size": 2832582,
     "rev": "e42b0a5ddd9d"
+   },
+   "bm": {
+    "manifest": "ch021.bm.json",
+    "audio": "ch021.bm.mp3",
+    "duration": 453.16,
+    "size": 2732077,
+    "rev": "586a25c56c6e"
    }
   },
   {
@@ -296,15 +415,22 @@
    "title": "知五品第十八",
    "audio": "ch022.mp3",
    "manifest": "ch022.json",
-   "duration": 219.413,
-   "size": 1113318,
-   "rev": "867cf79114ba",
+   "duration": 219.459,
+   "size": 1324415,
+   "rev": "7f1c77475e8f",
    "tw": {
     "manifest": "ch022.tw.json",
     "audio": "ch022.tw.mp3",
     "duration": 305.28,
     "size": 1839198,
     "rev": "f0558bda486f"
+   },
+   "bm": {
+    "manifest": "ch022.bm.json",
+    "audio": "ch022.bm.mp3",
+    "duration": 287.42,
+    "size": 1732177,
+    "rev": "6744dd174f47"
    }
   },
   {
@@ -313,15 +439,22 @@
    "title": "返照品第十九",
    "audio": "ch023.mp3",
    "manifest": "ch023.json",
-   "duration": 469.435,
-   "size": 2196483,
-   "rev": "37519775d727",
+   "duration": 469.573,
+   "size": 2837111,
+   "rev": "29e74938c876",
    "tw": {
     "manifest": "ch023.tw.json",
     "audio": "ch023.tw.mp3",
     "duration": 579.68,
     "size": 3497036,
     "rev": "37d9a07e6720"
+   },
+   "bm": {
+    "manifest": "ch023.bm.json",
+    "audio": "ch023.bm.mp3",
+    "duration": 573.82,
+    "size": 3462628,
+    "rev": "45e5676a42a5"
    }
   },
   {
@@ -330,15 +463,22 @@
    "title": "知命品第二十",
    "audio": "ch024.mp3",
    "manifest": "ch024.json",
-   "duration": 356.661,
-   "size": 1737487,
-   "rev": "20dafc55b9a5",
+   "duration": 356.618,
+   "size": 2153854,
+   "rev": "501297e5a158",
    "tw": {
     "manifest": "ch024.tw.json",
     "audio": "ch024.tw.mp3",
     "duration": 459.74,
     "size": 2772083,
     "rev": "ac0ee5d3dd13"
+   },
+   "bm": {
+    "manifest": "ch024.bm.json",
+    "audio": "ch024.bm.mp3",
+    "duration": 454.3,
+    "size": 2740033,
+    "rev": "2b9c339b2ced"
    }
   },
   {
@@ -347,15 +487,22 @@
    "title": "心道品第二十一",
    "audio": "ch025.mp3",
    "manifest": "ch025.json",
-   "duration": 350.861,
-   "size": 1703188,
-   "rev": "d9662eef79c1",
+   "duration": 350.873,
+   "size": 2118816,
+   "rev": "60db5d3e5532",
    "tw": {
     "manifest": "ch025.tw.json",
     "audio": "ch025.tw.mp3",
     "duration": 441.0,
     "size": 2659448,
     "rev": "9d755c68ce31"
+   },
+   "bm": {
+    "manifest": "ch025.bm.json",
+    "audio": "ch025.bm.mp3",
+    "duration": 434.02,
+    "size": 2617872,
+    "rev": "23cb7e7b0bcc"
    }
   },
   {
@@ -364,15 +511,22 @@
    "title": "山風品第二十二",
    "audio": "ch026.mp3",
    "manifest": "ch026.json",
-   "duration": 394.064,
-   "size": 2008552,
-   "rev": "dab5fbb6cfa3",
+   "duration": 394.177,
+   "size": 2378048,
+   "rev": "f4ee2304c3eb",
    "tw": {
     "manifest": "ch026.tw.json",
     "audio": "ch026.tw.mp3",
     "duration": 521.98,
     "size": 3144504,
     "rev": "62076b88f6a9"
+   },
+   "bm": {
+    "manifest": "ch026.bm.json",
+    "audio": "ch026.bm.mp3",
+    "duration": 515.54,
+    "size": 3106292,
+    "rev": "e7dd76c21ce1"
    }
   },
   {
@@ -381,15 +535,22 @@
    "title": "鼎泰法會品第二十三",
    "audio": "ch027.mp3",
    "manifest": "ch027.json",
-   "duration": 563.988,
-   "size": 2688937,
-   "rev": "cbfb7aac3ed4",
+   "duration": 564.001,
+   "size": 3407244,
+   "rev": "7cbec145a1ad",
    "tw": {
     "manifest": "ch027.tw.json",
     "audio": "ch027.tw.mp3",
     "duration": 721.58,
     "size": 4352734,
     "rev": "66f0e579a736"
+   },
+   "bm": {
+    "manifest": "ch027.bm.json",
+    "audio": "ch027.bm.mp3",
+    "duration": 702.64,
+    "size": 4239008,
+    "rev": "47d34a6c79bf"
    }
   },
   {
@@ -399,14 +560,21 @@
    "audio": "ch028.mp3",
    "manifest": "ch028.json",
    "duration": 766.995,
-   "size": 3960906,
-   "rev": "932a0d6178de",
+   "size": 4625162,
+   "rev": "019921dfb244",
    "tw": {
     "manifest": "ch028.tw.json",
     "audio": "ch028.tw.mp3",
     "duration": 1047.06,
     "size": 6305254,
     "rev": "bfa27fa7f48b"
+   },
+   "bm": {
+    "manifest": "ch028.bm.json",
+    "audio": "ch028.bm.mp3",
+    "duration": 999.56,
+    "size": 6020531,
+    "rev": "5430f9509416"
    }
   },
   {
@@ -415,15 +583,22 @@
    "title": "二五相交品第二十五",
    "audio": "ch029.mp3",
    "manifest": "ch029.json",
-   "duration": 209.792,
-   "size": 1062869,
-   "rev": "cd16d1d492c0",
+   "duration": 209.84,
+   "size": 1266328,
+   "rev": "f31c5946ba2c",
    "tw": {
     "manifest": "ch029.tw.json",
     "audio": "ch029.tw.mp3",
     "duration": 279.14,
     "size": 1682161,
     "rev": "6936df378d28"
+   },
+   "bm": {
+    "manifest": "ch029.bm.json",
+    "audio": "ch029.bm.mp3",
+    "duration": 270.48,
+    "size": 1630406,
+    "rev": "f70558053054"
    }
   },
   {
@@ -433,14 +608,21 @@
    "audio": "ch030.mp3",
    "manifest": "ch030.json",
    "duration": 174.797,
-   "size": 875826,
-   "rev": "e440724c2846",
+   "size": 1055255,
+   "rev": "3d9384906384",
    "tw": {
     "manifest": "ch030.tw.json",
     "audio": "ch030.tw.mp3",
     "duration": 227.38,
     "size": 1370968,
     "rev": "798ad5f48bbc"
+   },
+   "bm": {
+    "manifest": "ch030.bm.json",
+    "audio": "ch030.bm.mp3",
+    "duration": 217.46,
+    "size": 1311340,
+    "rev": "2b5495dc5c02"
    }
   },
   {
@@ -449,15 +631,22 @@
    "title": "人道品第二十七",
    "audio": "ch031.mp3",
    "manifest": "ch031.json",
-   "duration": 257.785,
-   "size": 1271694,
-   "rev": "34f1f4f3777e",
+   "duration": 257.795,
+   "size": 1556336,
+   "rev": "7b2fce48d248",
    "tw": {
     "manifest": "ch031.tw.json",
     "audio": "ch031.tw.mp3",
     "duration": 332.76,
     "size": 2005850,
     "rev": "4a1b603e0c09"
+   },
+   "bm": {
+    "manifest": "ch031.bm.json",
+    "audio": "ch031.bm.mp3",
+    "duration": 325.16,
+    "size": 1960696,
+    "rev": "4c3d86347a45"
    }
   },
   {
@@ -466,15 +655,22 @@
    "title": "疑問品第二十八",
    "audio": "ch032.mp3",
    "manifest": "ch032.json",
-   "duration": 209.114,
-   "size": 1078346,
-   "rev": "9f3e2366303c",
+   "duration": 209.084,
+   "size": 1261763,
+   "rev": "998159b95f64",
    "tw": {
     "manifest": "ch032.tw.json",
     "audio": "ch032.tw.mp3",
     "duration": 276.9,
     "size": 1668745,
     "rev": "0393676a00a9"
+   },
+   "bm": {
+    "manifest": "ch032.bm.json",
+    "audio": "ch032.bm.mp3",
+    "duration": 264.08,
+    "size": 1591923,
+    "rev": "fda86058702f"
    }
   },
   {
@@ -483,15 +679,22 @@
    "title": "坐禪品第二十九",
    "audio": "ch033.mp3",
    "manifest": "ch033.json",
-   "duration": 1015.333,
-   "size": 5289339,
-   "rev": "c3b5453daccc",
+   "duration": 1015.338,
+   "size": 6121803,
+   "rev": "add13d975bea",
    "tw": {
     "manifest": "ch033.tw.json",
     "audio": "ch033.tw.mp3",
     "duration": 1398.4,
     "size": 8419661,
     "rev": "a334659fe1e5"
+   },
+   "bm": {
+    "manifest": "ch033.bm.json",
+    "audio": "ch033.bm.mp3",
+    "duration": 1321.5,
+    "size": 7958794,
+    "rev": "9270bc3c156c"
    }
   },
   {
@@ -501,14 +704,21 @@
    "audio": "ch034.mp3",
    "manifest": "ch034.json",
    "duration": 544.25,
-   "size": 2890342,
-   "rev": "075a0d21a8cc",
+   "size": 3281567,
+   "rev": "99ec193257ec",
    "tw": {
     "manifest": "ch034.tw.json",
     "audio": "ch034.tw.mp3",
     "duration": 756.14,
     "size": 4552545,
     "rev": "06c3529304b4"
+   },
+   "bm": {
+    "manifest": "ch034.bm.json",
+    "audio": "ch034.bm.mp3",
+    "duration": 716.5,
+    "size": 4315070,
+    "rev": "cf1a0f1e22db"
    }
   },
   {
@@ -518,14 +728,21 @@
    "audio": "ch035.mp3",
    "manifest": "ch035.json",
    "duration": 294.432,
-   "size": 1393877,
-   "rev": "c45d4e1e6a5a",
+   "size": 1778894,
+   "rev": "0da358e5a74a",
    "tw": {
     "manifest": "ch035.tw.json",
     "audio": "ch035.tw.mp3",
     "duration": 373.54,
     "size": 2253557,
     "rev": "f3bfd34ebd08"
+   },
+   "bm": {
+    "manifest": "ch035.bm.json",
+    "audio": "ch035.bm.mp3",
+    "duration": 365.92,
+    "size": 2207847,
+    "rev": "9a64efab6306"
    }
   },
   {
@@ -534,15 +751,22 @@
    "title": "見地品第三十二",
    "audio": "ch036.mp3",
    "manifest": "ch036.json",
-   "duration": 154.606,
-   "size": 726139,
-   "rev": "891627d69a32",
+   "duration": 154.611,
+   "size": 934771,
+   "rev": "776db5403df3",
    "tw": {
     "manifest": "ch036.tw.json",
     "audio": "ch036.tw.mp3",
     "duration": 193.64,
     "size": 1168606,
     "rev": "6ba84e4dbe5d"
+   },
+   "bm": {
+    "manifest": "ch036.bm.json",
+    "audio": "ch036.bm.mp3",
+    "duration": 194.04,
+    "size": 1171386,
+    "rev": "eefeb64ba316"
    }
   },
   {
@@ -551,15 +775,22 @@
    "title": "定律品第三十三",
    "audio": "ch037.mp3",
    "manifest": "ch037.json",
-   "duration": 114.652,
-   "size": 543302,
-   "rev": "f7654b9b483e",
+   "duration": 114.693,
+   "size": 693326,
+   "rev": "72af8b5bf584",
    "tw": {
     "manifest": "ch037.tw.json",
     "audio": "ch037.tw.mp3",
     "duration": 144.62,
     "size": 872867,
     "rev": "29369e78046e"
+   },
+   "bm": {
+    "manifest": "ch037.bm.json",
+    "audio": "ch037.bm.mp3",
+    "duration": 145.02,
+    "size": 875465,
+    "rev": "edd58e3a96f6"
    }
   },
   {
@@ -569,14 +800,21 @@
    "audio": "ch038.mp3",
    "manifest": "ch038.json",
    "duration": 269.731,
-   "size": 1291695,
-   "rev": "3a95df6a94de",
+   "size": 1628494,
+   "rev": "e1aca346e60f",
    "tw": {
     "manifest": "ch038.tw.json",
     "audio": "ch038.tw.mp3",
     "duration": 350.0,
     "size": 2110280,
     "rev": "d12be30e8f37"
+   },
+   "bm": {
+    "manifest": "ch038.bm.json",
+    "audio": "ch038.bm.mp3",
+    "duration": 344.4,
+    "size": 2076576,
+    "rev": "dd502db37fb5"
    }
   },
   {
@@ -585,15 +823,22 @@
    "title": "三順四願品第三十五",
    "audio": "ch039.mp3",
    "manifest": "ch039.json",
-   "duration": 263.735,
-   "size": 1278706,
-   "rev": "62bbb297910a",
+   "duration": 263.742,
+   "size": 1592616,
+   "rev": "11cb930534e8",
    "tw": {
     "manifest": "ch039.tw.json",
     "audio": "ch039.tw.mp3",
     "duration": 347.74,
     "size": 2096638,
     "rev": "dac501ee4222"
+   },
+   "bm": {
+    "manifest": "ch039.bm.json",
+    "audio": "ch039.bm.mp3",
+    "duration": 336.04,
+    "size": 2026475,
+    "rev": "cbd0730a3e3c"
    }
   },
   {
@@ -603,14 +848,21 @@
    "audio": "ch040.mp3",
    "manifest": "ch040.json",
    "duration": 474.424,
-   "size": 2235319,
-   "rev": "d3dc76164553",
+   "size": 2867199,
+   "rev": "18b4edaa8c9e",
    "tw": {
     "manifest": "ch040.tw.json",
     "audio": "ch040.tw.mp3",
     "duration": 623.28,
     "size": 3759885,
     "rev": "7a0d5fb0970e"
+   },
+   "bm": {
+    "manifest": "ch040.bm.json",
+    "audio": "ch040.bm.mp3",
+    "duration": 603.18,
+    "size": 3639602,
+    "rev": "74c5f0372749"
    }
   },
   {
@@ -620,14 +872,21 @@
    "audio": "ch041.mp3",
    "manifest": "ch041.json",
    "duration": 69.666,
-   "size": 354450,
-   "rev": "69e12cd4e597",
+   "size": 421164,
+   "rev": "005409e93bd1",
    "tw": {
     "manifest": "ch041.tw.json",
     "audio": "ch041.tw.mp3",
     "duration": 94.98,
     "size": 573333,
     "rev": "923f275bfe40"
+   },
+   "bm": {
+    "manifest": "ch041.bm.json",
+    "audio": "ch041.bm.mp3",
+    "duration": 92.18,
+    "size": 556449,
+    "rev": "555ad5a85e09"
    }
   },
   {
@@ -637,14 +896,21 @@
    "audio": "ch042.mp3",
    "manifest": "ch042.json",
    "duration": 140.026,
-   "size": 696588,
-   "rev": "77b11b276497",
+   "size": 845468,
+   "rev": "b61feb1600c9",
    "tw": {
     "manifest": "ch042.tw.json",
     "audio": "ch042.tw.mp3",
     "duration": 183.6,
     "size": 1106940,
     "rev": "9d8336ddb129"
+   },
+   "bm": {
+    "manifest": "ch042.bm.json",
+    "audio": "ch042.bm.mp3",
+    "duration": 178.52,
+    "size": 1076462,
+    "rev": "a5a0f17a64ea"
    }
   },
   {
@@ -653,15 +919,22 @@
    "title": "無忍品第三十九",
    "audio": "ch043.mp3",
    "manifest": "ch043.json",
-   "duration": 319.432,
-   "size": 1522031,
-   "rev": "635eeef750a5",
+   "duration": 319.424,
+   "size": 1929747,
+   "rev": "421e0d365d4c",
    "tw": {
     "manifest": "ch043.tw.json",
     "audio": "ch043.tw.mp3",
     "duration": 403.2,
     "size": 2432058,
     "rev": "2075663abe88"
+   },
+   "bm": {
+    "manifest": "ch043.bm.json",
+    "audio": "ch043.bm.mp3",
+    "duration": 395.04,
+    "size": 2383596,
+    "rev": "18d15a7d3c44"
    }
   },
   {
@@ -671,14 +944,21 @@
    "audio": "ch044.mp3",
    "manifest": "ch044.json",
    "duration": 495.767,
-   "size": 2326536,
-   "rev": "92f714f0e2f4",
+   "size": 2994397,
+   "rev": "92cccecb5e49",
    "tw": {
     "manifest": "ch044.tw.json",
     "audio": "ch044.tw.mp3",
     "duration": 616.76,
     "size": 3720264,
     "rev": "3bd567c224fe"
+   },
+   "bm": {
+    "manifest": "ch044.bm.json",
+    "audio": "ch044.bm.mp3",
+    "duration": 622.26,
+    "size": 3753214,
+    "rev": "5889c3cd8dec"
    }
   },
   {
@@ -687,15 +967,22 @@
    "title": "無為品第四十一",
    "audio": "ch045.mp3",
    "manifest": "ch045.json",
-   "duration": 188.713,
-   "size": 928981,
-   "rev": "f99dffec4538",
+   "duration": 188.686,
+   "size": 1140021,
+   "rev": "0d65e6b3368a",
    "tw": {
     "manifest": "ch045.tw.json",
     "audio": "ch045.tw.mp3",
     "duration": 244.72,
     "size": 1476103,
     "rev": "b4fdf3529c30"
+   },
+   "bm": {
+    "manifest": "ch045.bm.json",
+    "audio": "ch045.bm.mp3",
+    "duration": 234.8,
+    "size": 1416829,
+    "rev": "a076def079d4"
    }
   },
   {
@@ -705,14 +992,21 @@
    "audio": "ch046.mp3",
    "manifest": "ch046.json",
    "duration": 547.315,
-   "size": 2698823,
-   "rev": "1781f6faa428",
+   "size": 3303191,
+   "rev": "dff52819e499",
    "tw": {
     "manifest": "ch046.tw.json",
     "audio": "ch046.tw.mp3",
     "duration": 717.38,
     "size": 4323634,
     "rev": "6f3bc0b0fe21"
+   },
+   "bm": {
+    "manifest": "ch046.bm.json",
+    "audio": "ch046.bm.mp3",
+    "duration": 697.84,
+    "size": 4206405,
+    "rev": "b8d440bc9276"
    }
   },
   {
@@ -722,14 +1016,21 @@
    "audio": "ch047.mp3",
    "manifest": "ch047.json",
    "duration": 158.923,
-   "size": 807968,
-   "rev": "a1f9caf2b68c",
+   "size": 958940,
+   "rev": "655080dac931",
    "tw": {
     "manifest": "ch047.tw.json",
     "audio": "ch047.tw.mp3",
     "duration": 216.68,
     "size": 1305596,
     "rev": "9c05202eba9f"
+   },
+   "bm": {
+    "manifest": "ch047.bm.json",
+    "audio": "ch047.bm.mp3",
+    "duration": 212.18,
+    "size": 1278590,
+    "rev": "5077ff9765a9"
    }
   },
   {
@@ -739,14 +1040,21 @@
    "audio": "ch048.mp3",
    "manifest": "ch048.json",
    "duration": 255.425,
-   "size": 1206520,
-   "rev": "9d092a71a21b",
+   "size": 1542822,
+   "rev": "53896e4c269c",
    "tw": {
     "manifest": "ch048.tw.json",
     "audio": "ch048.tw.mp3",
     "duration": 326.56,
     "size": 1969846,
     "rev": "58377976c52f"
+   },
+   "bm": {
+    "manifest": "ch048.bm.json",
+    "audio": "ch048.bm.mp3",
+    "duration": 315.46,
+    "size": 1903121,
+    "rev": "139312b2e024"
    }
   },
   {
@@ -755,15 +1063,22 @@
    "title": "陰陽經絡品第四十五",
    "audio": "ch049.mp3",
    "manifest": "ch049.json",
-   "duration": 346.183,
-   "size": 1716706,
-   "rev": "ddf4b6f58fcc",
+   "duration": 346.16,
+   "size": 2089754,
+   "rev": "f41c7d4a68b5",
    "tw": {
     "manifest": "ch049.tw.json",
     "audio": "ch049.tw.mp3",
     "duration": 453.06,
     "size": 2731005,
     "rev": "326ad84eba9b"
+   },
+   "bm": {
+    "manifest": "ch049.bm.json",
+    "audio": "ch049.bm.mp3",
+    "duration": 452.96,
+    "size": 2730672,
+    "rev": "805d053714cc"
    }
   },
   {
@@ -773,14 +1088,21 @@
    "audio": "ch050.mp3",
    "manifest": "ch050.json",
    "duration": 185.078,
-   "size": 932855,
-   "rev": "6da58c3d94fc",
+   "size": 1116730,
+   "rev": "72934ddb2a47",
    "tw": {
     "manifest": "ch050.tw.json",
     "audio": "ch050.tw.mp3",
     "duration": 249.56,
     "size": 1503905,
     "rev": "552aa564e958"
+   },
+   "bm": {
+    "manifest": "ch050.bm.json",
+    "audio": "ch050.bm.mp3",
+    "duration": 249.26,
+    "size": 1501951,
+    "rev": "6be630d08bfd"
    }
   },
   {
@@ -789,15 +1111,22 @@
    "title": "導正品第四十七",
    "audio": "ch051.mp3",
    "manifest": "ch051.json",
-   "duration": 146.249,
-   "size": 659930,
-   "rev": "713069d2150d",
+   "duration": 146.257,
+   "size": 884494,
+   "rev": "d9fcd61e9d9e",
    "tw": {
     "manifest": "ch051.tw.json",
     "audio": "ch051.tw.mp3",
     "duration": 181.14,
     "size": 1093932,
     "rev": "4bff6a5a5f6b"
+   },
+   "bm": {
+    "manifest": "ch051.bm.json",
+    "audio": "ch051.bm.mp3",
+    "duration": 184.5,
+    "size": 1114019,
+    "rev": "129db1c31750"
    }
   },
   {
@@ -807,14 +1136,21 @@
    "audio": "ch052.mp3",
    "manifest": "ch052.json",
    "duration": 357.558,
-   "size": 1644449,
-   "rev": "56c4da10b8ee",
+   "size": 2160864,
+   "rev": "375e043b747b",
    "tw": {
     "manifest": "ch052.tw.json",
     "audio": "ch052.tw.mp3",
     "duration": 440.18,
     "size": 2656751,
     "rev": "0c9ab85056ad"
+   },
+   "bm": {
+    "manifest": "ch052.bm.json",
+    "audio": "ch052.bm.mp3",
+    "duration": 442.94,
+    "size": 2673116,
+    "rev": "bda8ec39de9c"
    }
   },
   {
@@ -823,15 +1159,22 @@
    "title": "七赤形象品第四十九",
    "audio": "ch053.mp3",
    "manifest": "ch053.json",
-   "duration": 173.055,
-   "size": 783267,
-   "rev": "98050c51ffc4",
+   "duration": 173.029,
+   "size": 1046038,
+   "rev": "aa70fcdcbab9",
    "tw": {
     "manifest": "ch053.tw.json",
     "audio": "ch053.tw.mp3",
     "duration": 211.78,
     "size": 1278564,
     "rev": "0d2e3f0ca57e"
+   },
+   "bm": {
+    "manifest": "ch053.bm.json",
+    "audio": "ch053.bm.mp3",
+    "duration": 219.54,
+    "size": 1325288,
+    "rev": "9891446ef953"
    }
   },
   {
@@ -840,15 +1183,22 @@
    "title": "公道品第五十",
    "audio": "ch054.mp3",
    "manifest": "ch054.json",
-   "duration": 296.787,
-   "size": 1418205,
-   "rev": "cfbb760592bf",
+   "duration": 296.785,
+   "size": 1792610,
+   "rev": "aa04e6d2329f",
    "tw": {
     "manifest": "ch054.tw.json",
     "audio": "ch054.tw.mp3",
     "duration": 378.7,
     "size": 2283903,
     "rev": "fe84ce0c05e7"
+   },
+   "bm": {
+    "manifest": "ch054.bm.json",
+    "audio": "ch054.bm.mp3",
+    "duration": 376.96,
+    "size": 2273774,
+    "rev": "f59c32cb6012"
    }
   },
   {
@@ -858,14 +1208,21 @@
    "audio": "ch055.mp3",
    "manifest": "ch055.json",
    "duration": 107.764,
-   "size": 525523,
-   "rev": "90807740588a",
+   "size": 651381,
+   "rev": "a95cf4805a47",
    "tw": {
     "manifest": "ch055.tw.json",
     "audio": "ch055.tw.mp3",
     "duration": 143.84,
     "size": 867975,
     "rev": "a4302cebdb3d"
+   },
+   "bm": {
+    "manifest": "ch055.bm.json",
+    "audio": "ch055.bm.mp3",
+    "duration": 139.12,
+    "size": 839640,
+    "rev": "de6259a2e24d"
    }
   },
   {
@@ -875,14 +1232,21 @@
    "audio": "ch056.mp3",
    "manifest": "ch056.json",
    "duration": 208.253,
-   "size": 989853,
-   "rev": "45ac0acf1114",
+   "size": 1258941,
+   "rev": "35c34e8bd1d2",
    "tw": {
     "manifest": "ch056.tw.json",
     "audio": "ch056.tw.mp3",
     "duration": 267.62,
     "size": 1615198,
     "rev": "04120eb56ae9"
+   },
+   "bm": {
+    "manifest": "ch056.bm.json",
+    "audio": "ch056.bm.mp3",
+    "duration": 265.68,
+    "size": 1603428,
+    "rev": "8218a5e98e03"
    }
   },
   {
@@ -892,14 +1256,21 @@
    "audio": "ch057.mp3",
    "manifest": "ch057.json",
    "duration": 292.183,
-   "size": 1479201,
-   "rev": "0e7555f1dac1",
+   "size": 1763332,
+   "rev": "8a3736039c64",
    "tw": {
     "manifest": "ch057.tw.json",
     "audio": "ch057.tw.mp3",
     "duration": 376.14,
     "size": 2267142,
     "rev": "c3de1431ea28"
+   },
+   "bm": {
+    "manifest": "ch057.bm.json",
+    "audio": "ch057.bm.mp3",
+    "duration": 377.58,
+    "size": 2275770,
+    "rev": "e04c4b1b5f83"
    }
   },
   {
@@ -908,15 +1279,22 @@
    "title": "在家出家品第五十四",
    "audio": "ch058.mp3",
    "manifest": "ch058.json",
-   "duration": 76.324,
-   "size": 388041,
-   "rev": "104dcb9f854b",
+   "duration": 76.319,
+   "size": 461217,
+   "rev": "d1efc9e266e4",
    "tw": {
     "manifest": "ch058.tw.json",
     "audio": "ch058.tw.mp3",
     "duration": 100.18,
     "size": 604410,
     "rev": "c6533dd333a1"
+   },
+   "bm": {
+    "manifest": "ch058.bm.json",
+    "audio": "ch058.bm.mp3",
+    "duration": 96.86,
+    "size": 584615,
+    "rev": "e9727c6b9754"
    }
   },
   {
@@ -926,14 +1304,21 @@
    "audio": "ch059.mp3",
    "manifest": "ch059.json",
    "duration": 85.655,
-   "size": 428603,
-   "rev": "8986cb94ab25",
+   "size": 518008,
+   "rev": "36c06b453f94",
    "tw": {
     "manifest": "ch059.tw.json",
     "audio": "ch059.tw.mp3",
     "duration": 116.52,
     "size": 703364,
     "rev": "bef56632119f"
+   },
+   "bm": {
+    "manifest": "ch059.bm.json",
+    "audio": "ch059.bm.mp3",
+    "duration": 109.7,
+    "size": 662558,
+    "rev": "d86f9f40511a"
    }
   },
   {
@@ -943,14 +1328,21 @@
    "audio": "ch060.mp3",
    "manifest": "ch060.json",
    "duration": 104.446,
-   "size": 521974,
-   "rev": "5bd9e4288f89",
+   "size": 631153,
+   "rev": "2f2c8268f960",
    "tw": {
     "manifest": "ch060.tw.json",
     "audio": "ch060.tw.mp3",
     "duration": 137.2,
     "size": 827888,
     "rev": "fe132c83979d"
+   },
+   "bm": {
+    "manifest": "ch060.bm.json",
+    "audio": "ch060.bm.mp3",
+    "duration": 136.02,
+    "size": 820746,
+    "rev": "eb94d3b2354c"
    }
   },
   {
@@ -959,15 +1351,22 @@
    "title": "五眼品第五十七",
    "audio": "ch061.mp3",
    "manifest": "ch061.json",
-   "duration": 155.974,
-   "size": 745037,
-   "rev": "6e597e320bcb",
+   "duration": 156.049,
+   "size": 943267,
+   "rev": "6e674657a2c5",
    "tw": {
     "manifest": "ch061.tw.json",
     "audio": "ch061.tw.mp3",
     "duration": 198.48,
     "size": 1197990,
     "rev": "e7e8ceffdfcb"
+   },
+   "bm": {
+    "manifest": "ch061.bm.json",
+    "audio": "ch061.bm.mp3",
+    "duration": 195.02,
+    "size": 1177311,
+    "rev": "525925c7f151"
    }
   },
   {
@@ -976,15 +1375,22 @@
    "title": "觀心品第五十八",
    "audio": "ch062.mp3",
    "manifest": "ch062.json",
-   "duration": 204.236,
-   "size": 990596,
-   "rev": "81115e202929",
+   "duration": 204.203,
+   "size": 1233214,
+   "rev": "0028e1634769",
    "tw": {
     "manifest": "ch062.tw.json",
     "audio": "ch062.tw.mp3",
     "duration": 266.12,
     "size": 1604681,
     "rev": "11f237037ed3"
+   },
+   "bm": {
+    "manifest": "ch062.bm.json",
+    "audio": "ch062.bm.mp3",
+    "duration": 259.58,
+    "size": 1565518,
+    "rev": "666808ca0775"
    }
   },
   {
@@ -994,14 +1400,21 @@
    "audio": "ch063.mp3",
    "manifest": "ch063.json",
    "duration": 166.342,
-   "size": 822081,
-   "rev": "d6f467dea22b",
+   "size": 1004481,
+   "rev": "a8417b5a2b09",
    "tw": {
     "manifest": "ch063.tw.json",
     "audio": "ch063.tw.mp3",
     "duration": 223.76,
     "size": 1349159,
     "rev": "bb24c6dc3ef8"
+   },
+   "bm": {
+    "manifest": "ch063.bm.json",
+    "audio": "ch063.bm.mp3",
+    "duration": 211.58,
+    "size": 1276138,
+    "rev": "f8e1822544c0"
    }
   },
   {
@@ -1010,15 +1423,22 @@
    "title": "普光功德山王如來品第六十",
    "audio": "ch064.mp3",
    "manifest": "ch064.json",
-   "duration": 397.521,
-   "size": 1883216,
-   "rev": "030f72da9bc2",
+   "duration": 397.532,
+   "size": 2400897,
+   "rev": "13602a1c4090",
    "tw": {
     "manifest": "ch064.tw.json",
     "audio": "ch064.tw.mp3",
     "duration": 500.0,
     "size": 3015520,
     "rev": "8758d902160a"
+   },
+   "bm": {
+    "manifest": "ch064.bm.json",
+    "audio": "ch064.bm.mp3",
+    "duration": 497.42,
+    "size": 3000374,
+    "rev": "bb1109fc76e8"
    }
   },
   {
@@ -1027,15 +1447,22 @@
    "title": "昭冥品第六十一",
    "audio": "ch065.mp3",
    "manifest": "ch065.json",
-   "duration": 355.443,
-   "size": 1621679,
-   "rev": "4f45f3706bde",
+   "duration": 355.432,
+   "size": 2149006,
+   "rev": "88bf054854be",
    "tw": {
     "manifest": "ch065.tw.json",
     "audio": "ch065.tw.mp3",
     "duration": 433.56,
     "size": 2617583,
     "rev": "b8cf2291d061"
+   },
+   "bm": {
+    "manifest": "ch065.bm.json",
+    "audio": "ch065.bm.mp3",
+    "duration": 438.5,
+    "size": 2647382,
+    "rev": "d805f7149d4f"
    }
   },
   {
@@ -1044,15 +1471,22 @@
    "title": "非說非理品第六十二",
    "audio": "ch066.mp3",
    "manifest": "ch066.json",
-   "duration": 323.647,
-   "size": 1637248,
-   "rev": "e1278bebf512",
+   "duration": 323.655,
+   "size": 1952815,
+   "rev": "f082114fb5d7",
    "tw": {
     "manifest": "ch066.tw.json",
     "audio": "ch066.tw.mp3",
     "duration": 432.08,
     "size": 2603150,
     "rev": "e4849e05befd"
+   },
+   "bm": {
+    "manifest": "ch066.bm.json",
+    "audio": "ch066.bm.mp3",
+    "duration": 417.3,
+    "size": 2514791,
+    "rev": "70e783804528"
    }
   },
   {
@@ -1062,14 +1496,21 @@
    "audio": "ch067.mp3",
    "manifest": "ch067.json",
    "duration": 281.184,
-   "size": 1427599,
-   "rev": "571e8f10a775",
+   "size": 1696134,
+   "rev": "b496c60e9730",
    "tw": {
     "manifest": "ch067.tw.json",
     "audio": "ch067.tw.mp3",
     "duration": 377.98,
     "size": 2276955,
     "rev": "6fcf01de1869"
+   },
+   "bm": {
+    "manifest": "ch067.bm.json",
+    "audio": "ch067.bm.mp3",
+    "duration": 364.44,
+    "size": 2195739,
+    "rev": "bead3a691dfd"
    }
   },
   {
@@ -1079,14 +1520,21 @@
    "audio": "ch068.mp3",
    "manifest": "ch068.json",
    "duration": 241.566,
-   "size": 1204008,
-   "rev": "5a9515a1a166",
+   "size": 1457904,
+   "rev": "50756689997f",
    "tw": {
     "manifest": "ch068.tw.json",
     "audio": "ch068.tw.mp3",
     "duration": 314.34,
     "size": 1894644,
     "rev": "7d04e426a427"
+   },
+   "bm": {
+    "manifest": "ch068.bm.json",
+    "audio": "ch068.bm.mp3",
+    "duration": 305.74,
+    "size": 1842992,
+    "rev": "ef4ede3b2f5a"
    }
   },
   {
@@ -1096,14 +1544,21 @@
    "audio": "ch069.mp3",
    "manifest": "ch069.json",
    "duration": 202.429,
-   "size": 1105253,
-   "rev": "ccbf18b66ce0",
+   "size": 1221065,
+   "rev": "0c0c03167c6e",
    "tw": {
     "manifest": "ch069.tw.json",
     "audio": "ch069.tw.mp3",
     "duration": 291.92,
     "size": 1758055,
     "rev": "d3bcdb7e4533"
+   },
+   "bm": {
+    "manifest": "ch069.bm.json",
+    "audio": "ch069.bm.mp3",
+    "duration": 266.04,
+    "size": 1602726,
+    "rev": "ad0fe3ccae9f"
    }
   },
   {
@@ -1113,14 +1568,21 @@
    "audio": "ch070.mp3",
    "manifest": "ch070.json",
    "duration": 173.468,
-   "size": 829266,
-   "rev": "211cd75c9e86",
+   "size": 1047735,
+   "rev": "d6ece908a627",
    "tw": {
     "manifest": "ch070.tw.json",
     "audio": "ch070.tw.mp3",
     "duration": 223.58,
     "size": 1348537,
     "rev": "b96b345d1eb5"
+   },
+   "bm": {
+    "manifest": "ch070.bm.json",
+    "audio": "ch070.bm.mp3",
+    "duration": 219.06,
+    "size": 1321309,
+    "rev": "70b6036e3d1e"
    }
   },
   {
@@ -1129,15 +1591,22 @@
    "title": "時機通化品第六十七",
    "audio": "ch071.mp3",
    "manifest": "ch071.json",
-   "duration": 216.017,
-   "size": 1129904,
-   "rev": "4d7367d99d24",
+   "duration": 215.997,
+   "size": 1303575,
+   "rev": "4a63ca0f6ccb",
    "tw": {
     "manifest": "ch071.tw.json",
     "audio": "ch071.tw.mp3",
     "duration": 292.98,
     "size": 1765743,
     "rev": "7b06d4e0161d"
+   },
+   "bm": {
+    "manifest": "ch071.bm.json",
+    "audio": "ch071.bm.mp3",
+    "duration": 276.52,
+    "size": 1666949,
+    "rev": "de2c0d51d74e"
    }
   },
   {
@@ -1146,15 +1615,22 @@
    "title": "取捨自然品第六十八",
    "audio": "ch072.mp3",
    "manifest": "ch072.json",
-   "duration": 314.814,
-   "size": 1516418,
-   "rev": "8ea82c17bab6",
+   "duration": 314.789,
+   "size": 1901339,
+   "rev": "32b2542dd5a2",
    "tw": {
     "manifest": "ch072.tw.json",
     "audio": "ch072.tw.mp3",
     "duration": 396.76,
     "size": 2393134,
     "rev": "37eb282536ba"
+   },
+   "bm": {
+    "manifest": "ch072.bm.json",
+    "audio": "ch072.bm.mp3",
+    "duration": 392.08,
+    "size": 2365210,
+    "rev": "7221cec009c0"
    }
   },
   {
@@ -1163,15 +1639,22 @@
    "title": "菩薩八覺品第六十九",
    "audio": "ch073.mp3",
    "manifest": "ch073.json",
-   "duration": 177.823,
-   "size": 849858,
-   "rev": "7a327ec5398e",
+   "duration": 177.805,
+   "size": 1074575,
+   "rev": "700669678494",
    "tw": {
     "manifest": "ch073.tw.json",
     "audio": "ch073.tw.mp3",
     "duration": 225.26,
     "size": 1359413,
     "rev": "0e83d55168d4"
+   },
+   "bm": {
+    "manifest": "ch073.bm.json",
+    "audio": "ch073.bm.mp3",
+    "duration": 222.06,
+    "size": 1340273,
+    "rev": "7a45e0884e20"
    }
   },
   {
@@ -1180,15 +1663,22 @@
    "title": "五化品第七十",
    "audio": "ch074.mp3",
    "manifest": "ch074.json",
-   "duration": 348.913,
-   "size": 1756070,
-   "rev": "4ad7189b4b8a",
+   "duration": 348.908,
+   "size": 2105308,
+   "rev": "a5c124780b70",
    "tw": {
     "manifest": "ch074.tw.json",
     "audio": "ch074.tw.mp3",
     "duration": 474.12,
     "size": 2856359,
     "rev": "f518a601e529"
+   },
+   "bm": {
+    "manifest": "ch074.bm.json",
+    "audio": "ch074.bm.mp3",
+    "duration": 455.58,
+    "size": 2745329,
+    "rev": "0eb36de57f43"
    }
   },
   {
@@ -1198,14 +1688,21 @@
    "audio": "ch075.mp3",
    "manifest": "ch075.json",
    "duration": 133.001,
-   "size": 621595,
-   "rev": "c5ff23689d8d",
+   "size": 804034,
+   "rev": "5c997edc3e53",
    "tw": {
     "manifest": "ch075.tw.json",
     "audio": "ch075.tw.mp3",
     "duration": 164.74,
     "size": 994680,
     "rev": "df5a4ab711bb"
+   },
+   "bm": {
+    "manifest": "ch075.bm.json",
+    "audio": "ch075.bm.mp3",
+    "duration": 161.36,
+    "size": 974363,
+    "rev": "71b129f1e4af"
    }
   },
   {
@@ -1215,14 +1712,21 @@
    "audio": "ch076.mp3",
    "manifest": "ch076.json",
    "duration": 326.696,
-   "size": 1617184,
-   "rev": "6fe18a4bafc3",
+   "size": 1972064,
+   "rev": "4f80d5923ec1",
    "tw": {
     "manifest": "ch076.tw.json",
     "audio": "ch076.tw.mp3",
     "duration": 426.64,
     "size": 2571765,
     "rev": "40235cf6989d"
+   },
+   "bm": {
+    "manifest": "ch076.bm.json",
+    "audio": "ch076.bm.mp3",
+    "duration": 413.2,
+    "size": 2491066,
+    "rev": "01e7290b729c"
    }
   },
   {
@@ -1232,14 +1736,21 @@
    "audio": "ch077.mp3",
    "manifest": "ch077.json",
    "duration": 253.472,
-   "size": 1234506,
-   "rev": "0e21a8d3a0ad",
+   "size": 1530601,
+   "rev": "fea1dfec9df7",
    "tw": {
     "manifest": "ch077.tw.json",
     "audio": "ch077.tw.mp3",
     "duration": 331.8,
     "size": 2000590,
     "rev": "2b3e89b3afcf"
+   },
+   "bm": {
+    "manifest": "ch077.bm.json",
+    "audio": "ch077.bm.mp3",
+    "duration": 322.04,
+    "size": 1942045,
+    "rev": "a49e3dc4bfcd"
    }
   },
   {
@@ -1248,15 +1759,22 @@
    "title": "鼎卦普釋品第七十四",
    "audio": "ch078.mp3",
    "manifest": "ch078.json",
-   "duration": 167.194,
-   "size": 822282,
-   "rev": "b5660a2c31df",
+   "duration": 167.181,
+   "size": 1009339,
+   "rev": "1e35e518943c",
    "tw": {
     "manifest": "ch078.tw.json",
     "audio": "ch078.tw.mp3",
     "duration": 219.06,
     "size": 1320587,
     "rev": "055e9501f118"
+   },
+   "bm": {
+    "manifest": "ch078.bm.json",
+    "audio": "ch078.bm.mp3",
+    "duration": 215.58,
+    "size": 1299956,
+    "rev": "0cf711f6d8b3"
    }
   },
   {
@@ -1266,14 +1784,21 @@
    "audio": "ch079.mp3",
    "manifest": "ch079.json",
    "duration": 401.966,
-   "size": 2032636,
-   "rev": "d250cfe6ee3c",
+   "size": 2424761,
+   "rev": "3705e409561b",
    "tw": {
     "manifest": "ch079.tw.json",
     "audio": "ch079.tw.mp3",
     "duration": 536.6,
     "size": 3232422,
     "rev": "a1caf4ac9755"
+   },
+   "bm": {
+    "manifest": "ch079.bm.json",
+    "audio": "ch079.bm.mp3",
+    "duration": 519.24,
+    "size": 3128550,
+    "rev": "dd48c61ea3ae"
    }
   },
   {
@@ -1282,15 +1807,22 @@
    "title": "變數品第七十六",
    "audio": "ch080.mp3",
    "manifest": "ch080.json",
-   "duration": 294.344,
-   "size": 1495035,
-   "rev": "3edc591b63da",
+   "duration": 294.295,
+   "size": 1775355,
+   "rev": "b46d7c660414",
    "tw": {
     "manifest": "ch080.tw.json",
     "audio": "ch080.tw.mp3",
     "duration": 394.66,
     "size": 2377440,
     "rev": "2c5b2d4b9c79"
+   },
+   "bm": {
+    "manifest": "ch080.bm.json",
+    "audio": "ch080.bm.mp3",
+    "duration": 389.96,
+    "size": 2349576,
+    "rev": "31791f40ff39"
    }
   },
   {
@@ -1300,14 +1832,21 @@
    "audio": "ch081.mp3",
    "manifest": "ch081.json",
    "duration": 293.518,
-   "size": 1486016,
-   "rev": "1af0d7928d0e",
+   "size": 1771069,
+   "rev": "0c0d86dcde77",
    "tw": {
     "manifest": "ch081.tw.json",
     "audio": "ch081.tw.mp3",
     "duration": 386.56,
     "size": 2329316,
     "rev": "af5f0a0bca52"
+   },
+   "bm": {
+    "manifest": "ch081.bm.json",
+    "audio": "ch081.bm.mp3",
+    "duration": 381.8,
+    "size": 2300794,
+    "rev": "6322e0d2ae33"
    }
   },
   {
@@ -1317,14 +1856,21 @@
    "audio": "ch082.mp3",
    "manifest": "ch082.json",
    "duration": 305.147,
-   "size": 1560392,
-   "rev": "dc0b74a4773a",
+   "size": 1840707,
+   "rev": "4d9646da5a75",
    "tw": {
     "manifest": "ch082.tw.json",
     "audio": "ch082.tw.mp3",
     "duration": 404.58,
     "size": 2437442,
     "rev": "3bb16c675767"
+   },
+   "bm": {
+    "manifest": "ch082.bm.json",
+    "audio": "ch082.bm.mp3",
+    "duration": 393.32,
+    "size": 2369799,
+    "rev": "17ac21a96821"
    }
   },
   {
@@ -1333,15 +1879,22 @@
    "title": "頓悟品第七十九",
    "audio": "ch083.mp3",
    "manifest": "ch083.json",
-   "duration": 306.898,
-   "size": 1528403,
-   "rev": "3d7026613886",
+   "duration": 306.901,
+   "size": 1852420,
+   "rev": "ba83cf364f99",
    "tw": {
     "manifest": "ch083.tw.json",
     "audio": "ch083.tw.mp3",
     "duration": 403.22,
     "size": 2430275,
     "rev": "5bc419bcb74e"
+   },
+   "bm": {
+    "manifest": "ch083.bm.json",
+    "audio": "ch083.bm.mp3",
+    "duration": 388.66,
+    "size": 2343160,
+    "rev": "7d08905747b4"
    }
   },
   {
@@ -1351,14 +1904,21 @@
    "audio": "ch084.mp3",
    "manifest": "ch084.json",
    "duration": 214.4,
-   "size": 1035054,
-   "rev": "689fe70ae42c",
+   "size": 1294819,
+   "rev": "94ac855f23c2",
    "tw": {
     "manifest": "ch084.tw.json",
     "audio": "ch084.tw.mp3",
     "duration": 270.3,
     "size": 1630356,
     "rev": "8c3551f75bb6"
+   },
+   "bm": {
+    "manifest": "ch084.bm.json",
+    "audio": "ch084.bm.mp3",
+    "duration": 269.54,
+    "size": 1625816,
+    "rev": "4cefd15ce354"
    }
   },
   {
@@ -1367,15 +1927,22 @@
    "title": "道賊品第八十一",
    "audio": "ch085.mp3",
    "manifest": "ch085.json",
-   "duration": 314.543,
-   "size": 1584471,
-   "rev": "3d98219fad13",
+   "duration": 314.548,
+   "size": 1898203,
+   "rev": "10da56d3c35d",
    "tw": {
     "manifest": "ch085.tw.json",
     "audio": "ch085.tw.mp3",
     "duration": 414.08,
     "size": 2495447,
     "rev": "b5dcd4d9f1d0"
+   },
+   "bm": {
+    "manifest": "ch085.bm.json",
+    "audio": "ch085.bm.mp3",
+    "duration": 405.66,
+    "size": 2444959,
+    "rev": "0196682deeee"
    }
   },
   {
@@ -1384,15 +1951,22 @@
    "title": "神通品第八十二",
    "audio": "ch086.mp3",
    "manifest": "ch086.json",
-   "duration": 342.739,
-   "size": 1724331,
-   "rev": "6b82b38e6e4d",
+   "duration": 342.703,
+   "size": 2067999,
+   "rev": "da9824ebc5f2",
    "tw": {
     "manifest": "ch086.tw.json",
     "audio": "ch086.tw.mp3",
     "duration": 447.92,
     "size": 2699254,
     "rev": "1bac1af29970"
+   },
+   "bm": {
+    "manifest": "ch086.bm.json",
+    "audio": "ch086.bm.mp3",
+    "duration": 434.44,
+    "size": 2618373,
+    "rev": "55d9f448a05b"
    }
   },
   {
@@ -1402,14 +1976,21 @@
    "audio": "ch087.mp3",
    "manifest": "ch087.json",
    "duration": 265.657,
-   "size": 1335262,
-   "rev": "25f70412e839",
+   "size": 1602928,
+   "rev": "aa89608f702d",
    "tw": {
     "manifest": "ch087.tw.json",
     "audio": "ch087.tw.mp3",
     "duration": 355.5,
     "size": 2141916,
     "rev": "5ced4c93e606"
+   },
+   "bm": {
+    "manifest": "ch087.bm.json",
+    "audio": "ch087.bm.mp3",
+    "duration": 341.02,
+    "size": 2055177,
+    "rev": "fb223cd9edf4"
    }
   },
   {
@@ -1418,15 +1999,22 @@
    "title": "構成品第八十四",
    "audio": "ch088.mp3",
    "manifest": "ch088.json",
-   "duration": 211.591,
-   "size": 1044455,
-   "rev": "dea7e2a77d78",
+   "duration": 211.624,
+   "size": 1277623,
+   "rev": "737bc33ebdfc",
    "tw": {
     "manifest": "ch088.tw.json",
     "audio": "ch088.tw.mp3",
     "duration": 275.58,
     "size": 1661198,
     "rev": "ea2eaf4761c5"
+   },
+   "bm": {
+    "manifest": "ch088.bm.json",
+    "audio": "ch088.bm.mp3",
+    "duration": 264.9,
+    "size": 1597387,
+    "rev": "94f4c021bad4"
    }
   },
   {
@@ -1435,15 +2023,22 @@
    "title": "月光品第八十五",
    "audio": "ch089.mp3",
    "manifest": "ch089.json",
-   "duration": 725.321,
-   "size": 3575705,
-   "rev": "06739f561a3f",
+   "duration": 725.339,
+   "size": 4377484,
+   "rev": "85d0997fd6ed",
    "tw": {
     "manifest": "ch089.tw.json",
     "audio": "ch089.tw.mp3",
     "duration": 940.08,
     "size": 5665691,
     "rev": "dcfcf389c1db"
+   },
+   "bm": {
+    "manifest": "ch089.bm.json",
+    "audio": "ch089.bm.mp3",
+    "duration": 911.32,
+    "size": 5493388,
+    "rev": "61b88e9a5463"
    }
   },
   {
@@ -1453,14 +2048,21 @@
    "audio": "ch090.mp3",
    "manifest": "ch090.json",
    "duration": 329.856,
-   "size": 1641716,
-   "rev": "2c4e93d0d227",
+   "size": 1991404,
+   "rev": "d5abf7508162",
    "tw": {
     "manifest": "ch090.tw.json",
     "audio": "ch090.tw.mp3",
     "duration": 432.02,
     "size": 2604211,
     "rev": "29c31380e07f"
+   },
+   "bm": {
+    "manifest": "ch090.bm.json",
+    "audio": "ch090.bm.mp3",
+    "duration": 422.42,
+    "size": 2546744,
+    "rev": "f986f4b31835"
    }
   },
   {
@@ -1470,14 +2072,21 @@
    "audio": "ch091.mp3",
    "manifest": "ch091.json",
    "duration": 368.903,
-   "size": 1860571,
-   "rev": "2b53182eb393",
+   "size": 2226427,
+   "rev": "e92fb436026d",
    "tw": {
     "manifest": "ch091.tw.json",
     "audio": "ch091.tw.mp3",
     "duration": 482.58,
     "size": 2908541,
     "rev": "bfdf29445581"
+   },
+   "bm": {
+    "manifest": "ch091.bm.json",
+    "audio": "ch091.bm.mp3",
+    "duration": 472.42,
+    "size": 2847587,
+    "rev": "afbb5ead58bd"
    }
   },
   {
@@ -1487,14 +2096,21 @@
    "audio": "ch092.mp3",
    "manifest": "ch092.json",
    "duration": 475.002,
-   "size": 2352412,
-   "rev": "8258ea5a8883",
+   "size": 2866668,
+   "rev": "dcd24d7d616e",
    "tw": {
     "manifest": "ch092.tw.json",
     "audio": "ch092.tw.mp3",
     "duration": 613.24,
     "size": 3696219,
     "rev": "0df488f073b7"
+   },
+   "bm": {
+    "manifest": "ch092.bm.json",
+    "audio": "ch092.bm.mp3",
+    "duration": 604.8,
+    "size": 3645387,
+    "rev": "69d89ec10473"
    }
   },
   {
@@ -1503,15 +2119,22 @@
    "title": "醬油品第八十九",
    "audio": "ch093.mp3",
    "manifest": "ch093.json",
-   "duration": 405.1,
-   "size": 1963112,
-   "rev": "761e0c98430b",
+   "duration": 405.08,
+   "size": 2445878,
+   "rev": "eb62988ff0ec",
    "tw": {
     "manifest": "ch093.tw.json",
     "audio": "ch093.tw.mp3",
     "duration": 515.4,
     "size": 3107710,
     "rev": "08a2f40c795a"
+   },
+   "bm": {
+    "manifest": "ch093.bm.json",
+    "audio": "ch093.bm.mp3",
+    "duration": 510.36,
+    "size": 3077654,
+    "rev": "9617d6badbb3"
    }
   },
   {
@@ -1521,14 +2144,21 @@
    "audio": "ch094.mp3",
    "manifest": "ch094.json",
    "duration": 352.116,
-   "size": 1723812,
-   "rev": "371e13bb4981",
+   "size": 2125787,
+   "rev": "78163561bbda",
    "tw": {
     "manifest": "ch094.tw.json",
     "audio": "ch094.tw.mp3",
     "duration": 446.58,
     "size": 2692536,
     "rev": "ff8e70555c48"
+   },
+   "bm": {
+    "manifest": "ch094.bm.json",
+    "audio": "ch094.bm.mp3",
+    "duration": 445.52,
+    "size": 2686254,
+    "rev": "a4eb9b9d7a9b"
    }
   },
   {
@@ -1538,14 +2168,21 @@
    "audio": "ch095.mp3",
    "manifest": "ch095.json",
    "duration": 408.439,
-   "size": 2033972,
-   "rev": "dbb87a77cb06",
+   "size": 2464665,
+   "rev": "a0aae2bcec0f",
    "tw": {
     "manifest": "ch095.tw.json",
     "audio": "ch095.tw.mp3",
     "duration": 531.9,
     "size": 3205381,
     "rev": "ce7f4b61e261"
+   },
+   "bm": {
+    "manifest": "ch095.bm.json",
+    "audio": "ch095.bm.mp3",
+    "duration": 511.32,
+    "size": 3082043,
+    "rev": "a2ccf9917803"
    }
   },
   {
@@ -1554,15 +2191,22 @@
    "title": "天使舒羽紫禁城無戒嚴品第九十二",
    "audio": "ch096.mp3",
    "manifest": "ch096.json",
-   "duration": 550.359,
-   "size": 2689349,
-   "rev": "4d87e2b04739",
+   "duration": 550.352,
+   "size": 3323135,
+   "rev": "52ab908e7cec",
    "tw": {
     "manifest": "ch096.tw.json",
     "audio": "ch096.tw.mp3",
     "duration": 708.58,
     "size": 4272361,
     "rev": "4d9910b8b514"
+   },
+   "bm": {
+    "manifest": "ch096.bm.json",
+    "audio": "ch096.bm.mp3",
+    "duration": 690.16,
+    "size": 4161938,
+    "rev": "26702d2d12e6"
    }
   },
   {
@@ -1572,14 +2216,21 @@
    "audio": "ch097.mp3",
    "manifest": "ch097.json",
    "duration": 548.181,
-   "size": 2691885,
-   "rev": "9f712049d6f9",
+   "size": 3309157,
+   "rev": "006fa8a73236",
    "tw": {
     "manifest": "ch097.tw.json",
     "audio": "ch097.tw.mp3",
     "duration": 705.84,
     "size": 4255078,
     "rev": "83f7d5dd2677"
+   },
+   "bm": {
+    "manifest": "ch097.bm.json",
+    "audio": "ch097.bm.mp3",
+    "duration": 692.66,
+    "size": 4176082,
+    "rev": "97893cb87825"
    }
   },
   {
@@ -1588,15 +2239,22 @@
    "title": "善中邪品第九十四",
    "audio": "ch098.mp3",
    "manifest": "ch098.json",
-   "duration": 873.332,
-   "size": 4403675,
-   "rev": "4a955729bd89",
+   "duration": 873.484,
+   "size": 5270029,
+   "rev": "440fcd338c37",
    "tw": {
     "manifest": "ch098.tw.json",
     "audio": "ch098.tw.mp3",
     "duration": 1164.98,
     "size": 7018310,
     "rev": "98aeef6b747e"
+   },
+   "bm": {
+    "manifest": "ch098.bm.json",
+    "audio": "ch098.bm.mp3",
+    "duration": 1117.6,
+    "size": 6734772,
+    "rev": "12498cb44275"
    }
   },
   {
@@ -1605,15 +2263,22 @@
    "title": "周遊列國品第九十五",
    "audio": "ch099.mp3",
    "manifest": "ch099.json",
-   "duration": 1045.596,
-   "size": 5210670,
-   "rev": "061b57359d92",
+   "duration": 1045.638,
+   "size": 6309703,
+   "rev": "cc952954533b",
    "tw": {
     "manifest": "ch099.tw.json",
     "audio": "ch099.tw.mp3",
     "duration": 1381.18,
     "size": 8321847,
     "rev": "af135f45edcc"
+   },
+   "bm": {
+    "manifest": "ch099.bm.json",
+    "audio": "ch099.bm.mp3",
+    "duration": 1336.56,
+    "size": 8055106,
+    "rev": "6573e349b7d0"
    }
   },
   {
@@ -1622,15 +2287,22 @@
    "title": "妙如品第九十六",
    "audio": "ch1113.mp3",
    "manifest": "ch1113.json",
-   "duration": 1060.757,
-   "size": 6401346,
-   "rev": "8fc1e6520cd8",
+   "duration": 1060.752,
+   "size": 6401485,
+   "rev": "198eb381bc56",
    "tw": {
     "manifest": "ch1113.tw.json",
     "audio": "ch1113.tw.mp3",
     "duration": 1371.76,
     "size": 8267214,
     "rev": "ed9cd85e3aff"
+   },
+   "bm": {
+    "manifest": "ch1113.bm.json",
+    "audio": "ch1113.bm.mp3",
+    "duration": 1353.76,
+    "size": 8159498,
+    "rev": "65292036a55d"
    }
   },
   {
@@ -1648,6 +2320,13 @@
     "duration": 770.9,
     "size": 4648863,
     "rev": "2d8d34cad551"
+   },
+   "bm": {
+    "manifest": "ch1129.bm.json",
+    "audio": "ch1129.bm.mp3",
+    "duration": 755.22,
+    "size": 4554903,
+    "rev": "11143cf08242"
    }
   },
   {
@@ -1656,15 +2335,22 @@
    "title": "大千收縮品第九十八",
    "audio": "ch1166.mp3",
    "manifest": "ch1166.json",
-   "duration": 385.371,
-   "size": 2324060,
-   "rev": "a17bb4b1db5f",
+   "duration": 385.365,
+   "size": 2324292,
+   "rev": "84a2771b7dd0",
    "tw": {
     "manifest": "ch1166.tw.json",
     "audio": "ch1166.tw.mp3",
     "duration": 522.06,
     "size": 3144251,
     "rev": "40d822bad26d"
+   },
+   "bm": {
+    "manifest": "ch1166.bm.json",
+    "audio": "ch1166.bm.mp3",
+    "duration": 497.74,
+    "size": 2998661,
+    "rev": "c3eb378c185d"
    }
   },
   {
@@ -1682,6 +2368,13 @@
     "duration": 531.9,
     "size": 3205225,
     "rev": "b4e084e7aaf4"
+   },
+   "bm": {
+    "manifest": "ch1167.bm.json",
+    "audio": "ch1167.bm.mp3",
+    "duration": 503.52,
+    "size": 3035179,
+    "rev": "405f02b72c21"
    }
   },
   {
@@ -1699,6 +2392,13 @@
     "duration": 879.8,
     "size": 5299182,
     "rev": "4a9f74c388a1"
+   },
+   "bm": {
+    "manifest": "ch1186.bm.json",
+    "audio": "ch1186.bm.mp3",
+    "duration": 854.9,
+    "size": 5150063,
+    "rev": "1d5234d04495"
    }
   },
   {
@@ -1707,15 +2407,22 @@
    "title": "總和品第一○一",
    "audio": "ch1221.mp3",
    "manifest": "ch1221.json",
-   "duration": 955.671,
-   "size": 5763551,
-   "rev": "f5988a652ec8",
+   "duration": 955.638,
+   "size": 5763235,
+   "rev": "f01c9549cbd0",
    "tw": {
     "manifest": "ch1221.tw.json",
     "audio": "ch1221.tw.mp3",
     "duration": 1292.12,
     "size": 7781840,
     "rev": "a11662665f35"
+   },
+   "bm": {
+    "manifest": "ch1221.bm.json",
+    "audio": "ch1221.bm.mp3",
+    "duration": 1234.22,
+    "size": 7434700,
+    "rev": "c0776e947a75"
    }
   },
   {
@@ -1724,15 +2431,22 @@
    "title": "觀止品一○二",
    "audio": "ch1235.mp3",
    "manifest": "ch1235.json",
-   "duration": 481.082,
-   "size": 2901321,
-   "rev": "58c83327b8f2",
+   "duration": 481.075,
+   "size": 2901467,
+   "rev": "7710c15dbdde",
    "tw": {
     "manifest": "ch1235.tw.json",
     "audio": "ch1235.tw.mp3",
     "duration": 640.18,
     "size": 3855813,
     "rev": "7a1d37edb3fc"
+   },
+   "bm": {
+    "manifest": "ch1235.bm.json",
+    "audio": "ch1235.bm.mp3",
+    "duration": 622.24,
+    "size": 3748467,
+    "rev": "a9425fe80fc1"
    }
   }
  ],
