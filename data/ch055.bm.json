@@ -1,0 +1,206 @@
+{
+ "order": 51,
+ "id": 55,
+ "title": "頓漸品第五十一",
+ "audio": "ch055.bm.mp3",
+ "duration": 139.12,
+ "engine": "bluemagpie-v2",
+ "voice": "嚴肅低沉",
+ "lang": "bm",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "頓漸品第五十一",
+     "speech": null,
+     "start": 0.0,
+     "end": 2.44
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：聖子！",
+     "speech": null,
+     "start": 3.14,
+     "end": 5.58
+    },
+    {
+     "text": "超生了死之道與左道旁門何異？",
+     "speech": "超生暸死之道與左道旁門何異？",
+     "start": 5.88,
+     "end": 10.54
+    },
+    {
+     "text": "張月鶯！",
+     "speech": null,
+     "start": 10.84,
+     "end": 12.3
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鶯曰：頓漸殊也。",
+     "speech": null,
+     "start": 13.0,
+     "end": 15.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：道脈祖師，直指人心而見性者名頓法，非由祖師而自悟自修者名漸法。",
+     "speech": null,
+     "start": 16.5,
+     "end": 28.08
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "頓，名之為道，漸，名之為教，不以正法者名為左道，不立中心祖師而修者名旁門。",
+     "speech": null,
+     "start": 28.78,
+     "end": 40.8
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "母曰：人與天地同性，蕩蕩無私，不隨物變。",
+     "speech": null,
+     "start": 41.5,
+     "end": 48.1
+    },
+    {
+     "text": "其性現則無超生了死之道。",
+     "speech": "其性現則無超生暸死之道。",
+     "start": 48.4,
+     "end": 52.66
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "緣於聲色，即性不現，理有等差，故聖凡出矣！",
+     "speech": null,
+     "start": 53.36,
+     "end": 60.82
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "有聖凡所以有超生，聖人說法，不得已也。",
+     "speech": null,
+     "start": 61.52,
+     "end": 67.58
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "人若坦坦循然，法無可道，超生無名，因有聖凡，所以正法旁門立焉！",
+     "speech": null,
+     "start": 68.28,
+     "end": 78.7
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "流於法者，則有正法，相法，末法。",
+     "speech": null,
+     "start": 79.4,
+     "end": 85.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖師法天地之則，立命於修子，是名正法。",
+     "speech": null,
+     "start": 85.82,
+     "end": 91.52
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無有祖師而立相教化，名相法，末法，雖是正教，却是旁門。",
+     "speech": null,
+     "start": 92.22,
+     "end": 102.32
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "違乎正法，更遠旁門者，名左道也。",
+     "speech": null,
+     "start": 103.02,
+     "end": 107.72
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "天道正法，繼往聖一指正竅，若非祖師住世，遠流入相，形式雖同，仍是旁門。",
+     "speech": null,
+     "start": 108.42,
+     "end": 119.94
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "修子志於道，立命傳道，根不繫祖師，皆名旁門，如是者斷諸慧根，滅佛種性，誤己誤人。",
+     "speech": null,
+     "start": 120.64,
+     "end": 133.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "頓漸之法，悟者實非矣！",
+     "speech": null,
+     "start": 134.66,
+     "end": 138.42
+    }
+   ]
+  }
+ ]
+}

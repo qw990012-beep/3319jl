@@ -1,0 +1,123 @@
+{
+ "order": 54,
+ "id": 58,
+ "title": "在家出家品第五十四",
+ "audio": "ch058.bm.mp3",
+ "duration": 96.86,
+ "engine": "bluemagpie-v2",
+ "voice": "嚴肅低沉",
+ "lang": "bm",
+ "blocks": [
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "在家出家品第五十四",
+     "speech": null,
+     "start": 0.0,
+     "end": 3.38
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "赤兔法會圓滿，三明四暗全，明成火虎，暗立赤兔，理數至而三四全也。",
+     "speech": null,
+     "start": 4.08,
+     "end": 15.18
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "聖職人事，各就崗位而司其責，為生死事大，普度群生。",
+     "speech": null,
+     "start": 15.88,
+     "end": 24.46
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "樞機院率主理，集三明修子六組，在堯黌聖道院，將身歷法會之見證，沐浴同道，開證覺班二天。",
+     "speech": null,
+     "start": 25.16,
+     "end": 38.96
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "鼎光禹德開荒泰北，北辰闇然而日章於寶島，一季未盡，拓開佛堂十多。",
+     "speech": null,
+     "start": 39.66,
+     "end": 49.12
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "明命主理德雄，為證覺同道，越洋電請祖師以覺修子，在家出家之道。",
+     "speech": null,
+     "start": 49.82,
+     "end": 59.88
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "祖曰：修子執縛，所以歸家無期，自古修者以為出家無家，執縛也。",
+     "speech": "祖曰：修子執扶，所以歸家無期，自古修者以為出家無家，執扶也。",
+     "start": 60.58,
+     "end": 70.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "在家出家猶然，出家是乎？",
+     "speech": null,
+     "start": 71.1,
+     "end": 75.0
+    },
+    {
+     "text": "在家是乎？",
+     "speech": null,
+     "start": 75.3,
+     "end": 77.24
+    },
+    {
+     "text": "明乎佛聖不出家，亦不在家，佛聖無家，天下皆我家，所以無域。",
+     "speech": null,
+     "start": 77.54,
+     "end": 87.28
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "sentences": [
+    {
+     "text": "無域是域，無三界，何處出家，是故佛聖不出家，亦不在家。",
+     "speech": null,
+     "start": 87.98,
+     "end": 96.16
+    }
+   ]
+  }
+ ]
+}
