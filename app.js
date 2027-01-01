@@ -9,6 +9,7 @@ const CONFIG = {
   DATA_CACHE: 'jiulian-data-v1',
 };
 const RATES = [0.75, 1, 1.25, 1.5, 2];
+const LANGS = { zh: '國語', tw: '台語', bm: '測試版' }; // zh 是正式版；tw、bm 是章節裡的附加版本
 const hasCache = typeof caches !== 'undefined';
 
 /* ---------- 小工具 ---------- */
@@ -39,9 +40,10 @@ const R = { token: 0, base: null, keep: null, meta: null, data: null, flat: [], 
 const audio = $('#player');
 const app = $('#app');
 
-/* 依語言設定取出這一章要用的檔案：台語版（有的話）或國語版 */
+/* 依語音設定取出這一章要用的檔案：台語版／測試版（有的話），否則國語版 */
 function V(m) {
-  if (S.settings.lang === 'tw' && m.tw) return { ...m, ...m.tw, lang: 'tw' };
+  const l = S.settings.lang;
+  if (l !== 'zh' && m[l]) return { ...m, ...m[l], lang: l };
   return { ...m, lang: 'zh' };
 }
 
@@ -58,8 +60,8 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', applyThe
 
 /* ---------- 資料層 ---------- */
 const issueUrl = (chapter, sentence, speech, lang) => {
-  const body = [`品別：${chapter}`, `語言：${lang === 'tw' ? '台語' : '國語'}`, `句子：${sentence}`, `目前朗讀文字：${speech || sentence}`, '', '有問題的字（或詞）：', '正確讀音（注音）：', '補充說明：'].join('\n');
-  return `https://github.com/${CONFIG.GITHUB_REPO}/issues/new?title=${encodeURIComponent('字音回報：' + chapter + (lang === 'tw' ? '（台語）' : ''))}&body=${encodeURIComponent(body)}&labels=${encodeURIComponent('字音回報')}`;
+  const body = [`品別：${chapter}`, `語言：${LANGS[lang] || LANGS.zh}`, `句子：${sentence}`, `目前朗讀文字：${speech || sentence}`, '', '有問題的字（或詞）：', '正確讀音（注音）：', '補充說明：'].join('\n');
+  return `https://github.com/${CONFIG.GITHUB_REPO}/issues/new?title=${encodeURIComponent('字音回報：' + chapter + (lang && lang !== 'zh' ? `（${LANGS[lang]}）` : ''))}&body=${encodeURIComponent(body)}&labels=${encodeURIComponent('字音回報')}`;
 };
 const dataUrl = (name) => CONFIG.DATA_BASE + name;
 const imgUrl = (name) => CONFIG.DATA_BASE + 'images/' + name;
@@ -155,7 +157,7 @@ async function deleteChapter(m) {
 async function verifyDownloads() {
   if (!hasCache || !S.index) return;
   const c = await openCache(); const rm = revMap(); let changed = false;
-  for (const base of S.index.chapters) for (const m of [base, base.tw && { ...base, ...base.tw }].filter(Boolean)) {
+  for (const base of S.index.chapters) for (const m of [base, base.tw && { ...base, ...base.tw }, base.bm && { ...base, ...base.bm }].filter(Boolean)) {
     if (rm[m.manifest] && !(await c.match(dataUrl(m.audio)))) { delete rm[m.manifest]; changed = true; }
   }
   if (changed) { lsSet('jl.rev', rm); if (!location.hash.startsWith('#/ch/')) route(); }
@@ -249,7 +251,7 @@ function showList() {
     return h('li', { class: 'row', onclick: () => { location.hash = '#/ch/' + m.id; } },
       h('div', { class: 'main' },
         h('div', { class: 't', text: m.title }),
-        h('div', { class: 's' }, fmtDur(v.duration), v.size ? `　${mb(v.size)}` : '', S.settings.lang === 'tw' && !m.tw ? h('span', { text: '　‧ 尚無台語（播國語）' }) : null, last && last.id === m.id ? h('span', { class: 'last', text: '　‧ 上次聽到這裡' }) : null)),
+        h('div', { class: 's' }, fmtDur(v.duration), v.size ? `　${mb(v.size)}` : '', v.lang !== S.settings.lang ? h('span', { text: `　‧ 尚無${LANGS[S.settings.lang]}（播國語）` }) : null, last && last.id === m.id ? h('span', { class: 'last', text: '　‧ 上次聽到這裡' }) : null)),
       st !== 'none' ? h('button', { class: 'del', onclick: async (e) => { e.stopPropagation(); if (confirm(`刪除「${m.title}」已下載的內容？`)) { await deleteChapter(v); showList(); } } }, '刪除') : null,
       h('button', { class: 'tag' + (st === 'ok' ? ' ok' : st === 'stale' ? ' stale' : ''), data: { tag: m.id },
         onclick: (e) => { e.stopPropagation(); if (chapterState(V(m)) !== 'ok') doDownload(m); } }, tagText(m)));
@@ -259,7 +261,7 @@ function showList() {
       h('div', { class: 'btns' },
         window.JL_SITE?.homeUrl ? h('a', { class: 'pill', href: window.JL_SITE.homeUrl }, '← 主選單') : null,
         last ? h('button', { class: 'pill solid', onclick: () => { location.hash = '#/ch/' + last.id; } }, '繼續：' + last.title) : null,
-        h('button', { class: 'pill', onclick: toggleLang }, S.settings.lang === 'tw' ? '語言：台語' : '語言：國語'),
+        h('button', { class: 'pill', onclick: toggleLang }, '語音：' + LANGS[S.settings.lang]),
         h('button', { class: 'pill', onclick: downloadAll }, '全部下載'),
         h('button', { class: 'pill', onclick: reloadIndex }, '更新目錄'),
         h('button', { class: 'pill', onclick: () => { location.hash = '#/settings'; } }, '設定'))),
@@ -285,7 +287,7 @@ function readerShell(m) {
     h('div', { class: 'top' },
       h('div', { class: 'l' }, h('button', { class: 'link', onclick: () => { location.hash = '#/'; } }, '‹ 目錄')),
       h('div', { class: 'r' },
-        h('button', { class: 'link', id: 'langBtn', title: '切換國語／台語', onclick: toggleLang }, S.settings.lang === 'tw' ? '台語' : '國語'),
+        h('button', { class: 'link', id: 'langBtn', title: '切換語音', onclick: toggleLang }, LANGS[S.settings.lang]),
         h('button', { class: 'link', title: '縮小文字', onclick: () => setFont(-2) }, 'A−'),
         h('button', { class: 'link', title: '放大文字', onclick: () => setFont(2) }, 'A＋'),
         h('button', { class: 'link', id: 'rareBtn', onclick: toggleRare }, S.settings.rareAsImage ? '罕用字:圖' : '罕用字:字'))),
@@ -349,7 +351,7 @@ function buildReading(data) {
 function reportSentence(i) {
   const s = R.flat[i]; if (!s || $('dialog[open]')) return;
   const url = window.JL_SITE?.reportUrl;
-  if (url) { openReport(url, R.base.title + (R.meta.lang === 'tw' ? '（台語）' : ''), plain(s.text), s.speech); return; }
+  if (url) { openReport(url, R.base.title + (R.meta.lang !== 'zh' ? `（${LANGS[R.meta.lang]}）` : ''), plain(s.text), s.speech); return; }
   if (confirm(`這句有字音問題嗎？\n\n${plain(s.text)}\n\n按「確定」會開啟 GitHub 回報頁面。`)) window.open(issueUrl(R.base.title, plain(s.text), s.speech, R.meta.lang), '_blank', 'noopener');
 }
 /* 網站內回報表單：使用者不需要任何帳號 */
@@ -458,7 +460,7 @@ async function openChapter(id) {
   audio.src = src.url; audio.playbackRate = S.settings.rate;
   const keep = R.keep; R.keep = null;
   audio.addEventListener('loadedmetadata', () => {
-    if (keep) { // 切換國語／台語：回到同一句
+    if (keep) { // 切換語音：回到同一句
       const f = R.flat[keep.idx]; if (f) audio.currentTime = f.start;
       if (keep.playing) audio.play().catch(() => {});
     } else if (!R.autoplay && pos && pos.id === id && pos.t > 5 && pos.t < (audio.duration || m.duration) - 5) audio.currentTime = pos.t;
@@ -469,13 +471,14 @@ async function openChapter(id) {
 }
 
 function aiLabel(m) {
-  const want = S.settings.lang === 'tw';
-  return (m.lang === 'tw' ? '台語' : '國語') + '・AI 合成語音' + (want && m.lang !== 'tw' ? '（此章尚無台語）' : '');
+  const want = S.settings.lang;
+  return LANGS[m.lang] + '・AI 合成語音' + (m.lang !== want ? `（此章尚無${LANGS[want]}）` : '');
 }
 
-/* 切換國語／台語（目錄頁與朗讀頁共用） */
+/* 輪流切換語音（目錄頁與朗讀頁共用）；目錄裡完全沒有的版本會跳過 */
 function toggleLang() {
-  S.settings.lang = S.settings.lang === 'tw' ? 'zh' : 'tw'; saveSettings();
+  const has = Object.keys(LANGS).filter((l) => l === 'zh' || S.index?.chapters.some((c) => c[l]));
+  S.settings.lang = has[(has.indexOf(S.settings.lang) + 1) % has.length]; saveSettings();
   if (location.hash.startsWith('#/ch/') && R.base) {
     R.keep = { idx: Math.max(R.cur, 0), playing: !audio.paused };
     openChapter(R.base.id);
@@ -500,7 +503,7 @@ audio.addEventListener('ended', () => {
 
 function setMediaSession(m) {
   if (!('mediaSession' in navigator)) return;
-  navigator.mediaSession.metadata = new MediaMetadata({ title: m.title, artist: m.lang === 'tw' ? '九蓮聖經（台語）' : '九蓮聖經', artwork: [{ src: new URL('icons/icon-512.png', location.href).href, sizes: '512x512', type: 'image/png' }] });
+  navigator.mediaSession.metadata = new MediaMetadata({ title: m.title, artist: m.lang !== 'zh' ? `九蓮聖經（${LANGS[m.lang]}）` : '九蓮聖經', artwork: [{ src: new URL('icons/icon-512.png', location.href).href, sizes: '512x512', type: 'image/png' }] });
   const set = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch { /* 部分瀏覽器不支援 */ } };
   set('play', () => audio.play()); set('pause', () => audio.pause());
   set('previoustrack', () => goChapter(-1)); set('nexttrack', () => goChapter(1));
@@ -525,8 +528,8 @@ async function showSettings() {
   render(h('div', { class: 'wrap' }, h('div', { class: 'panel' },
     h('button', { class: 'link', onclick: () => { location.hash = '#/'; } }, '‹ 返回'),
     h('h2', { text: '設定' }),
-    row('朗讀語言', '台語版為 AI 合成語音；沒有台語版的章節會播國語。', h('select', { onchange: (e) => { S.settings.lang = e.target.value; saveSettings(); } },
-      ...[['zh', '國語'], ['tw', '台語']].map(([v, t]) => h('option', { value: v, selected: S.settings.lang === v }, t)))),
+    row('朗讀語音', '台語版與測試版為 AI 合成語音；沒有該版本的章節會播國語。', h('select', { onchange: (e) => { S.settings.lang = e.target.value; saveSettings(); } },
+      ...Object.entries(LANGS).map(([v, t]) => h('option', { value: v, selected: S.settings.lang === v }, t)))),
     row('外觀', null, h('select', { onchange: (e) => { S.settings.theme = e.target.value; saveSettings(); applyTheme(); } },
       ...[['auto', '跟隨系統'], ['light', '淺色'], ['dark', '夜間']].map(([v, t]) => h('option', { value: v, selected: S.settings.theme === v }, t)))),
     row('播完自動接下一章', null, h('input', { type: 'checkbox', checked: S.settings.autoNext, onchange: (e) => { S.settings.autoNext = e.target.checked; saveSettings(); } })),
