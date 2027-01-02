@@ -1,5 +1,5 @@
 {
- "version": "2027-01-02T15:33:46",
+ "version": "2027-01-02T16:14:37",
  "chapters": [
   {
    "order": 1,
@@ -75,9 +75,9 @@
    "title": "三寶品第五",
    "audio": "ch009.mp3",
    "manifest": "ch009.json",
-   "duration": 226.213,
-   "size": 1366124,
-   "rev": "460beab92c9d",
+   "duration": 226.225,
+   "size": 1366284,
+   "rev": "3de9bf07a3a0",
    "tw": {
     "manifest": "ch009.tw.json",
     "audio": "ch009.tw.mp3",
@@ -126,9 +126,9 @@
    "title": "談心品第八",
    "audio": "ch012.mp3",
    "manifest": "ch012.json",
-   "duration": 207.074,
-   "size": 1252250,
-   "rev": "5c75ecba752d",
+   "duration": 207.067,
+   "size": 1252247,
+   "rev": "1852d069944d",
    "tw": {
     "manifest": "ch012.tw.json",
     "audio": "ch012.tw.mp3",
