@@ -1,5 +1,5 @@
 {
- "version": "2027-01-02T16:58:47",
+ "version": "2027-01-02T17:01:13",
  "chapters": [
   {
    "order": 1,
@@ -143,9 +143,9 @@
    "title": "三心品第九",
    "audio": "ch013.mp3",
    "manifest": "ch013.json",
-   "duration": 222.403,
-   "size": 1342847,
-   "rev": "a476cce4eab4",
+   "duration": 222.413,
+   "size": 1343152,
+   "rev": "f71a0f6399f7",
    "tw": {
     "manifest": "ch013.tw.json",
     "audio": "ch013.tw.mp3",
@@ -1469,9 +1469,9 @@
    "title": "無字品第八十七",
    "audio": "ch091.mp3",
    "manifest": "ch091.json",
-   "duration": 368.954,
-   "size": 2227298,
-   "rev": "0d7c9db978e0",
+   "duration": 368.962,
+   "size": 2227557,
+   "rev": "d1e971f906b7",
    "tw": {
     "manifest": "ch091.tw.json",
     "audio": "ch091.tw.mp3",
@@ -1539,7 +1539,7 @@
    "manifest": "ch095.json",
    "duration": 408.444,
    "size": 2466101,
-   "rev": "dd3880761d74",
+   "rev": "61a749014b0e",
    "tw": {
     "manifest": "ch095.tw.json",
     "audio": "ch095.tw.mp3",
