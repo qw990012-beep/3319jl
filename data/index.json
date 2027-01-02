@@ -1,5 +1,5 @@
 {
- "version": "2027-01-02T16:14:37",
+ "version": "2027-01-02T16:58:47",
  "chapters": [
   {
    "order": 1,
@@ -75,9 +75,9 @@
    "title": "三寶品第五",
    "audio": "ch009.mp3",
    "manifest": "ch009.json",
-   "duration": 226.225,
-   "size": 1366284,
-   "rev": "3de9bf07a3a0",
+   "duration": 226.255,
+   "size": 1366461,
+   "rev": "470398effbed",
    "tw": {
     "manifest": "ch009.tw.json",
     "audio": "ch009.tw.mp3",
