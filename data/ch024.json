@@ -3,7 +3,7 @@
  "id": 24,
  "title": "知命品第二十",
  "audio": "ch024.mp3",
- "duration": 356.924,
+ "duration": 356.899,
  "engine": "sapi",
  "voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)|rate=0",
  "blocks": [
@@ -320,7 +320,7 @@
    "sentences": [
     {
      "text": "為求超生了死，則造生死業。",
-     "speech": "為求超生暸死，則造生死業。",
+     "speech": "位求超生暸死，則造生死業。",
      "start": 188.855,
      "end": 192.599
     }
@@ -562,9 +562,9 @@
    "sentences": [
     {
      "text": "跪誓今後決為群生，決為三盤，不遺餘力，以報上天，以報祖師。",
-     "speech": null,
+     "speech": "跪誓今後決惟群生，決惟三盤，不遺餘力，以報上天，以報祖師。",
      "start": 348.955,
-     "end": 356.324
+     "end": 356.299
     }
    ]
   }
